@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useEffect, useMemo, useState } from 'react';
 import type { Language } from './types';
 
@@ -168,7 +169,7 @@ export default function BusinessHygieneViolationCases({ language }: { language: 
   const exportCsv = () => {
     const header = ['Source sequence number', 'Source date', 'Gregorian date (derived)', 'Violation circumstances', 'Derived category', 'Fine TWD', 'Penalty note', 'Extracted references', 'Data quality'];
     const content = [header, ...rows.map((record) => [record.sourceSequenceNumber, record.dateRaw, record.date ?? '', record.violationDescription, record.violationKeywords.join('; '), record.fineAmountTwd ?? '', record.penaltyNote, record.penaltyReferences.join('; '), record.dataQualityWarnings.join('; ')])]
-      .map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(','))
+      .map((row) => row.map(safeCsvCell).join(','))
       .join('\n');
     const link = document.createElement('a');
     link.href = URL.createObjectURL(new Blob(['\uFEFF' + content], { type: 'text/csv;charset=utf-8' }));

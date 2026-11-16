@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useEffect, useMemo, useState } from 'react';
 import type { Language } from './types';
 
@@ -115,7 +116,7 @@ export default function AlcoholTobaccoBusinessInspections({ language }: { langua
   const exportCsv = () => {
     const header = ['Month', 'Monthly inspections', 'Annual cumulative', 'Manufacturers', 'Importers', 'Retailers', 'Undenatured alcohol', 'Calculated category total', 'Validation'];
     const csv = [header, ...rows.map((record) => [record.period ?? '', record.monthlyInspectedBusinesses ?? '', record.annualCumulativeInspections ?? '', record.manufacturers ?? '', record.importers ?? '', record.retailers ?? '', record.undenaturedAlcoholBusinesses ?? '', record.calculatedCategoryTotal ?? '', record.dataQualityWarnings.join(';')])]
-      .map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(','))
+      .map((row) => row.map(safeCsvCell).join(','))
       .join('\n');
     const anchor = document.createElement('a');
     anchor.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv' }));

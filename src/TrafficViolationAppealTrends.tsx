@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useEffect, useMemo, useState } from 'react';
 import type { Language } from './types';
 
@@ -195,7 +196,7 @@ export default function TrafficViolationAppealTrends({ language }: { language: L
     const blob = new Blob(
       [
         `\uFEFF${[header, ...rows.map((record) => [record.rocYearMonthRaw, record.period ?? '', record.rank ?? '', record.clauseCode, record.clauseDescription, record.appealCount ?? ''])]
-          .map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(','))
+          .map((row) => row.map(safeCsvCell).join(','))
           .join('\n')}`,
       ],
       { type: 'text/csv;charset=utf-8' },

@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useEffect, useMemo, useState } from 'react';
 import type { Language } from './types';
 
@@ -114,7 +115,7 @@ export default function SwimmingBusinessHygieneAssessments({ language }: { langu
       ['Business', 'Category', 'Result', 'Valid until', 'Status', 'District', 'Address'],
       ...rows.map((record) => [record.businessName, record.applicationCategory, record.assessmentResult, record.validUntilRaw, validityLabels[record.validityStatus][1], record.districtName, record.businessAddress]),
     ]
-      .map((row) => row.map((value) => `"${value.replaceAll('"', '""')}"`).join(','))
+      .map((row) => row.map(safeCsvCell).join(','))
       .join('\n');
     const anchor = document.createElement('a');
     anchor.href = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv' }));

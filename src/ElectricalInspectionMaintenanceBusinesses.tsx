@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useMemo, useState } from 'react';
 import { MapContainer, Marker, Popup, TileLayer } from 'react-leaflet';
 import type { ElectricalInspectionMaintenanceBusinessRecord, Language } from './types';
@@ -10,13 +11,12 @@ const statusLabel: Record<string, Record<Language, string>> = {
   unknown: { zh: '來源登載：未分類', en: 'Source-recorded unknown' },
 };
 const missing = (value: string | null | undefined) => value || '—';
-const csvCell = (value: unknown) => `"${String(value ?? '').replaceAll('"', '""')}"`;
 
 function download(rows: ElectricalInspectionMaintenanceBusinessRecord[], includeSource: boolean) {
   const header = ['Business', 'Certificate number', 'Business registration number', 'Source-recorded status', 'District', 'Business address', 'Approval date', 'Approval document', 'Longitude raw', 'Latitude raw'];
   const body = rows.map((record) => [record.businessName, record.certificateNumber, record.businessRegistrationNumber, record.registrationStatusRaw, record.districtName, record.businessAddress, record.approvalDateRaw, record.approvalDocumentNumber, record.longitudeRaw, record.latitudeRaw]);
   const sourceColumns = includeSource ? [...new Set(rows.flatMap((record) => Object.keys(record.originalValues)))].filter((column) => column !== '負責人姓名') : [];
-  const content = [header.concat(sourceColumns), ...body.map((row, index) => row.concat(sourceColumns.map((column) => rows[index].originalValues[column] ?? '')))].map((row) => row.map(csvCell).join(',')).join('\n');
+  const content = [header.concat(sourceColumns), ...body.map((row, index) => row.concat(sourceColumns.map((column) => rows[index].originalValues[column] ?? '')))].map((row) => row.map(safeCsvCell).join(',')).join('\n');
   const url = URL.createObjectURL(new Blob([`\uFEFF${content}`], { type: 'text/csv;charset=utf-8' }));
   const link = document.createElement('a'); link.href = url; link.download = 'taipei-electrical-inspection-maintenance-businesses.csv'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 0);
 }

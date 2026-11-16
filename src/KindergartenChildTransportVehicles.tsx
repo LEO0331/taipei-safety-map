@@ -1,3 +1,4 @@
+import { safeCsvCell } from './lib/csv';
 import { useEffect, useMemo, useState } from 'react';
 import type { Language } from './types';
 
@@ -123,7 +124,7 @@ export default function KindergartenChildTransportVehicles({ language }: { langu
     const blob = new Blob(
       [
         `\uFEFF${[head, ...rows.map((record) => [record.sourceSequenceNumber, record.districtName, record.ownershipRaw, record.kindergartenName, record.licensePlateDisplay, record.manufacturerModel, record.manufacturePeriod ?? '', record.vehicleAgeYears ?? '', record.dataQualityWarnings.join(';')])]
-          .map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(','))
+          .map((row) => row.map(safeCsvCell).join(','))
           .join('\n')}`,
       ],
       { type: 'text/csv' },
