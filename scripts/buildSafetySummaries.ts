@@ -649,3 +649,7 @@ await writeJson('public/data/conversion-report.json', {
 
 console.log('Built safety dashboard summaries.');
 
+// Keep selected retained-edition attribution and dependent summaries in sync on full rebuilds.
+const { refreshDashboardSummaries } = await import('./refreshDashboardSummaries.ts');
+await refreshDashboardSummaries();
+

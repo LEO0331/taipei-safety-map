@@ -125,6 +125,16 @@
       ],
       "status": "done",
       "evidence": "2026-10-29: optional lazy five-hub catalogue; 45 destinations, original 44 mappings retained; init.sh passes (140 tests), 151 production browser checks, audit 0, protected scope 358 unchanged files. Desktop/mobile bilingual screenshots, state/focus/privacy/performance evidence in docs/civic-explorer-delivery.md. Manual Draft PR review/merge only. Status verified 2026-11-02: PR #10 merged at 5f6a04f."
+    },
+    {
+      "id": "feat-016",
+      "name": "December public-safety dataset additions and refresh",
+      "description": "Add independent hospital-bed, monthly-fire and monthly-air-quality modules; refresh dengue and historical disaster suspensions using retained official editions.",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "evidence": "2026-12-03: 36 hospital rows; two complementary fire tables (120 published rows each, 862 fires counted once); one October air observation; 263 October dengue surveys; 128 suspension decisions through 2026-10-24. init.sh passes (17 files / 180 tests); 34 real Edge checks including bilingual/mobile/filter/retry and real offline install/unvisited modules/reload. All 14 JSON outputs reproduce exactly; unrelated summary/source metadata unchanged. See docs/dashboard-update-2026-12.md."
     }
   ]
 }

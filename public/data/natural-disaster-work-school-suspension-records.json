@@ -33,7 +33,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "1998-瑞伯颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "87",
+      "月": "10",
+      "日": "16",
+      "天然災害名稱": "瑞伯颱風",
+      "臺北市停止上班上課情形": "10月16日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-2",
@@ -72,7 +79,14 @@
     ],
     "eventGroupKey": "1998-芭比絲颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "87",
+      "月": "10",
+      "日": "27",
+      "天然災害名稱": "芭比絲颱風",
+      "臺北市停止上班上課情形": "10月27日臺北市轄區內高中（含）以下學校停止上課1天，公務人員（含學校行政人員）仍應照常辦公。"
+    }
   },
   {
     "id": "natural-disaster-suspension-3",
@@ -108,7 +122,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "1999-九二一大地震",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "88",
+      "月": "9",
+      "日": "21",
+      "天然災害名稱": "九二一大地震",
+      "臺北市停止上班上課情形": "9月21日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-4",
@@ -145,7 +166,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2000-碧利斯颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "8",
+      "日": "22",
+      "天然災害名稱": "碧利斯颱風",
+      "臺北市停止上班上課情形": "8月22日下午停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-5",
@@ -181,7 +209,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2000-碧利斯颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "8",
+      "日": "23",
+      "天然災害名稱": "碧利斯颱風",
+      "臺北市停止上班上課情形": "8月23日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-6",
@@ -220,7 +255,14 @@
     ],
     "eventGroupKey": "2000-象神颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "11",
+      "日": "1",
+      "天然災害名稱": "象神颱風",
+      "臺北市停止上班上課情形": "11月1日高中（含）以下學校停止上課，下午淹水地區停止辦公。"
+    }
   },
   {
     "id": "natural-disaster-suspension-7",
@@ -258,7 +300,14 @@
     ],
     "eventGroupKey": "2000-象神颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "11",
+      "日": "2",
+      "天然災害名稱": "象神颱風",
+      "臺北市停止上班上課情形": "11月2日淹水地區停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-8",
@@ -296,7 +345,14 @@
     ],
     "eventGroupKey": "2000-象神颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "11",
+      "日": "3",
+      "天然災害名稱": "象神颱風",
+      "臺北市停止上班上課情形": "11月3日淹水地區停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-9",
@@ -334,7 +390,14 @@
     ],
     "eventGroupKey": "2000-象神颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "89",
+      "月": "11",
+      "日": "4",
+      "天然災害名稱": "象神颱風",
+      "臺北市停止上班上課情形": "11月4日淹水地區停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-10",
@@ -370,7 +433,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2001-桃芝颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "90",
+      "月": "7",
+      "日": "30",
+      "天然災害名稱": "桃芝颱風",
+      "臺北市停止上班上課情形": "7月30日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-11",
@@ -406,7 +476,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2001-納莉颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "90",
+      "月": "9",
+      "日": "17",
+      "天然災害名稱": "納莉颱風",
+      "臺北市停止上班上課情形": "9月17日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-12",
@@ -442,7 +519,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2001-納莉颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "90",
+      "月": "9",
+      "日": "18",
+      "天然災害名稱": "納莉颱風",
+      "臺北市停止上班上課情形": "9月18日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-13",
@@ -478,7 +562,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2002-辛樂克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "91",
+      "月": "9",
+      "日": "6",
+      "天然災害名稱": "辛樂克颱風",
+      "臺北市停止上班上課情形": "9月6日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-14",
@@ -514,7 +605,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2004-艾利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "93",
+      "月": "8",
+      "日": "24",
+      "天然災害名稱": "艾利颱風",
+      "臺北市停止上班上課情形": "8月24日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-15",
@@ -550,7 +648,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2004-艾利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "93",
+      "月": "8",
+      "日": "25",
+      "天然災害名稱": "艾利颱風",
+      "臺北市停止上班上課情形": "8月25日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-16",
@@ -586,7 +691,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2004-納坦颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "93",
+      "月": "10",
+      "日": "25",
+      "天然災害名稱": "納坦颱風",
+      "臺北市停止上班上課情形": "10月25日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-17",
@@ -622,7 +734,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2005-海棠颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "94",
+      "月": "7",
+      "日": "18",
+      "天然災害名稱": "海棠颱風",
+      "臺北市停止上班上課情形": "7月18日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-18",
@@ -658,7 +777,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2006-馬莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "95",
+      "月": "8",
+      "日": "5",
+      "天然災害名稱": "馬莎颱風",
+      "臺北市停止上班上課情形": "8月5日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-21",
@@ -695,7 +821,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-聖帕颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "8",
+      "日": "17",
+      "天然災害名稱": "聖帕颱風",
+      "臺北市停止上班上課情形": "8月17日晚上停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-22",
@@ -731,7 +864,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-聖帕颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "8",
+      "日": "18",
+      "天然災害名稱": "聖帕颱風",
+      "臺北市停止上班上課情形": "8月18日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-19",
@@ -768,7 +908,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-泰利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "8",
+      "日": "31",
+      "天然災害名稱": "泰利颱風",
+      "臺北市停止上班上課情形": "8月31日下午4時停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-23",
@@ -804,7 +951,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-韋帕颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "9",
+      "日": "18",
+      "天然災害名稱": "韋帕颱風",
+      "臺北市停止上班上課情形": "9月18日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-24",
@@ -840,7 +994,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-柯羅莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "10",
+      "日": "6",
+      "天然災害名稱": "柯羅莎颱風",
+      "臺北市停止上班上課情形": "10月6日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-25",
@@ -876,7 +1037,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2007-柯羅莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "96",
+      "月": "10",
+      "日": "7",
+      "天然災害名稱": "柯羅莎颱風",
+      "臺北市停止上班上課情形": "10月7日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-26",
@@ -912,7 +1080,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-鳳凰颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "7",
+      "日": "28",
+      "天然災害名稱": "鳳凰颱風",
+      "臺北市停止上班上課情形": "7月28日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-20",
@@ -948,7 +1123,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-泰利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "1",
+      "天然災害名稱": "泰利颱風",
+      "臺北市停止上班上課情形": "9月1日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-27",
@@ -985,7 +1167,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-辛樂克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "12",
+      "天然災害名稱": "辛樂克颱風",
+      "臺北市停止上班上課情形": "9月12日晚上停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-28",
@@ -1021,7 +1210,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-辛樂克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "13",
+      "天然災害名稱": "辛樂克颱風",
+      "臺北市停止上班上課情形": "9月13日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-29",
@@ -1057,7 +1253,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-辛樂克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "14",
+      "天然災害名稱": "辛樂克颱風",
+      "臺北市停止上班上課情形": "9月14日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-30",
@@ -1093,7 +1296,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-薔蜜颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "28",
+      "天然災害名稱": "薔蜜颱風",
+      "臺北市停止上班上課情形": "9月28日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-31",
@@ -1129,7 +1339,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2008-薔蜜颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "97",
+      "月": "9",
+      "日": "29",
+      "天然災害名稱": "薔蜜颱風",
+      "臺北市停止上班上課情形": "9月29日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-32",
@@ -1165,7 +1382,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2009-莫拉克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "98",
+      "月": "8",
+      "日": "7",
+      "天然災害名稱": "莫拉克颱風",
+      "臺北市停止上班上課情形": "8月7日停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-33",
@@ -1201,7 +1425,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2009-莫拉克颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "98",
+      "月": "8",
+      "日": "8",
+      "天然災害名稱": "莫拉克颱風",
+      "臺北市停止上班上課情形": "8月8日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-34",
@@ -1237,7 +1468,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2010-凡那比颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "99",
+      "月": "9",
+      "日": "19",
+      "天然災害名稱": "凡那比颱風",
+      "臺北市停止上班上課情形": "9月19日已達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-35",
@@ -1276,7 +1514,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2010-梅姬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "99",
+      "月": "10",
+      "日": "22",
+      "天然災害名稱": "梅姬颱風",
+      "臺北市停止上班上課情形": "10月22日照常辦公上課，山區學校停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-36",
@@ -1315,7 +1560,14 @@
     ],
     "eventGroupKey": "2011-海嘯警報",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "100",
+      "月": "3",
+      "日": "11",
+      "天然災害名稱": "海嘯警報",
+      "臺北市停止上班上課情形": "3月11日下午4時30分社子地區停止辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-37",
@@ -1351,7 +1603,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2011-南瑪都颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "100",
+      "月": "8",
+      "日": "28",
+      "天然災害名稱": "南瑪都颱風",
+      "臺北市停止上班上課情形": "8月28日未達停止辦公及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-38",
@@ -1387,7 +1646,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2011-南瑪都颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "100",
+      "月": "8",
+      "日": "29",
+      "天然災害名稱": "南瑪都颱風",
+      "臺北市停止上班上課情形": "8月29日照常辦公，停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-39",
@@ -1421,7 +1687,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2011-南瑪都颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "100",
+      "月": "8",
+      "日": "30",
+      "天然災害名稱": "南瑪都颱風",
+      "臺北市停止上班上課情形": "8月30日照常辦公上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-40",
@@ -1457,7 +1730,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-本市超大豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "6",
+      "日": "12",
+      "天然災害名稱": "本市超大豪雨",
+      "臺北市停止上班上課情形": "6月12日即時停止辦公、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-41",
@@ -1491,7 +1771,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-本市超大豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "6",
+      "日": "13",
+      "天然災害名稱": "本市超大豪雨",
+      "臺北市停止上班上課情形": "6月13日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-42",
@@ -1528,7 +1815,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-泰利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "6",
+      "日": "20",
+      "天然災害名稱": "泰利颱風",
+      "臺北市停止上班上課情形": "6月20日晚上停止辦公、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-43",
@@ -1562,7 +1856,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-泰利颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "6",
+      "日": "21",
+      "天然災害名稱": "泰利颱風",
+      "臺北市停止上班上課情形": "6月21日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-44",
@@ -1599,7 +1900,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-蘇拉颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "1",
+      "天然災害名稱": "蘇拉颱風",
+      "臺北市停止上班上課情形": "8月1日晚上停止辦公、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-45",
@@ -1635,7 +1943,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-蘇拉颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "2",
+      "天然災害名稱": "蘇拉颱風",
+      "臺北市停止上班上課情形": "8月2日停止辦公、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-46",
@@ -1669,7 +1984,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-蘇拉颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "3",
+      "天然災害名稱": "蘇拉颱風",
+      "臺北市停止上班上課情形": "8月3日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-47",
@@ -1703,7 +2025,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-天秤颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "23",
+      "天然災害名稱": "天秤颱風",
+      "臺北市停止上班上課情形": "8月23日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-48",
@@ -1737,7 +2066,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-天秤颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "24",
+      "天然災害名稱": "天秤颱風",
+      "臺北市停止上班上課情形": "8月24日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-49",
@@ -1771,7 +2107,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2012-天秤颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "101",
+      "月": "8",
+      "日": "28",
+      "天然災害名稱": "天秤颱風",
+      "臺北市停止上班上課情形": "8月28日照常辦公、照常上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-50",
@@ -1808,7 +2151,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-蘇力颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "7",
+      "日": "12",
+      "天然災害名稱": "蘇力颱風",
+      "臺北市停止上班上課情形": "7月12日下午2時起停止上班上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-51",
@@ -1844,7 +2194,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-蘇力颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "7",
+      "日": "13",
+      "天然災害名稱": "蘇力颱風",
+      "臺北市停止上班上課情形": "7月13日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-52",
@@ -1880,7 +2237,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-潭美颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "8",
+      "日": "21",
+      "天然災害名稱": "潭美颱風",
+      "臺北市停止上班上課情形": "8月21日停止上班上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-53",
@@ -1914,7 +2278,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-潭美颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "8",
+      "日": "22",
+      "天然災害名稱": "潭美颱風",
+      "臺北市停止上班上課情形": "8月22日照常上班上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-54",
@@ -1948,7 +2319,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-康芮颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "8",
+      "日": "29",
+      "天然災害名稱": "康芮颱風",
+      "臺北市停止上班上課情形": "8月29日照常上班上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-55",
@@ -1984,7 +2362,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-菲特颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "10",
+      "日": "6",
+      "天然災害名稱": "菲特颱風",
+      "臺北市停止上班上課情形": "10月6日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-56",
@@ -2018,7 +2403,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2013-菲特颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "102",
+      "月": "10",
+      "日": "7",
+      "天然災害名稱": "菲特颱風",
+      "臺北市停止上班上課情形": "10月7日照常上班上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-57",
@@ -2054,7 +2446,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2014-麥德姆颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "103",
+      "月": "7",
+      "日": "23",
+      "天然災害名稱": "麥德姆颱風",
+      "臺北市停止上班上課情形": "7月23日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-58",
@@ -2091,7 +2490,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2014-鳳凰颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "103",
+      "月": "9",
+      "日": "21",
+      "天然災害名稱": "鳳凰颱風",
+      "臺北市停止上班上課情形": "9月21日晚上已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-59",
@@ -2125,7 +2531,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2014-鳳凰颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "103",
+      "月": "9",
+      "日": "22",
+      "天然災害名稱": "鳳凰颱風",
+      "臺北市停止上班上課情形": "9月22日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-60",
@@ -2159,7 +2572,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-蓮花颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "7",
+      "日": "7",
+      "天然災害名稱": "蓮花颱風",
+      "臺北市停止上班上課情形": "7月7日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-61",
@@ -2195,7 +2615,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-昌鴻颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "7",
+      "日": "10",
+      "天然災害名稱": "昌鴻颱風",
+      "臺北市停止上班上課情形": "7月10日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-62",
@@ -2231,7 +2658,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-昌鴻颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "7",
+      "日": "11",
+      "天然災害名稱": "昌鴻颱風",
+      "臺北市停止上班上課情形": "7月11日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-63",
@@ -2268,7 +2702,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-蘇迪勒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "8",
+      "日": "7",
+      "天然災害名稱": "蘇迪勒颱風",
+      "臺北市停止上班上課情形": "8月7日晚上停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-64",
@@ -2304,7 +2745,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-蘇迪勒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "8",
+      "日": "8",
+      "天然災害名稱": "蘇迪勒颱風",
+      "臺北市停止上班上課情形": "8月8日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-65",
@@ -2340,7 +2788,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-蘇迪勒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "8",
+      "日": "9",
+      "天然災害名稱": "蘇迪勒颱風",
+      "臺北市停止上班上課情形": "8月9日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-66",
@@ -2376,7 +2831,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-天鵝颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "8",
+      "日": "22",
+      "天然災害名稱": "天鵝颱風",
+      "臺北市停止上班上課情形": "8月22日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-67",
@@ -2413,7 +2875,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-杜鵑颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "9",
+      "日": "27",
+      "天然災害名稱": "杜鵑颱風",
+      "臺北市停止上班上課情形": "9月27日晚上未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-68",
@@ -2449,7 +2918,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-杜鵑颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "9",
+      "日": "28",
+      "天然災害名稱": "杜鵑颱風",
+      "臺北市停止上班上課情形": "9月28日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-69",
@@ -2485,7 +2961,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2015-杜鵑颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "104",
+      "月": "9",
+      "日": "29",
+      "天然災害名稱": "杜鵑颱風",
+      "臺北市停止上班上課情形": "9月29日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-70",
@@ -2519,7 +3002,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-尼伯特颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "7",
+      "日": "7",
+      "天然災害名稱": "尼伯特颱風",
+      "臺北市停止上班上課情形": "7月7日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-71",
@@ -2555,7 +3045,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-尼伯特颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "7",
+      "日": "8",
+      "天然災害名稱": "尼伯特颱風",
+      "臺北市停止上班上課情形": "7月8日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-72",
@@ -2591,7 +3088,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-尼伯特颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "7",
+      "日": "9",
+      "天然災害名稱": "尼伯特颱風",
+      "臺北市停止上班上課情形": "7月9日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-73",
@@ -2625,7 +3129,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-莫蘭蒂颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "13",
+      "天然災害名稱": "莫蘭蒂颱風",
+      "臺北市停止上班上課情形": "9月13日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-74",
@@ -2659,7 +3170,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-莫蘭蒂颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "14",
+      "天然災害名稱": "莫蘭蒂颱風",
+      "臺北市停止上班上課情形": "9月14日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-75",
@@ -2695,7 +3213,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-莫蘭蒂颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "15",
+      "天然災害名稱": "莫蘭蒂颱風",
+      "臺北市停止上班上課情形": "9月15日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-76",
@@ -2731,7 +3256,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-馬勒卡颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "16",
+      "天然災害名稱": "馬勒卡颱風",
+      "臺北市停止上班上課情形": "9月16日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-77",
@@ -2767,7 +3299,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-馬勒卡颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "17",
+      "天然災害名稱": "馬勒卡颱風",
+      "臺北市停止上班上課情形": "9月17日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-78",
@@ -2803,7 +3342,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-馬勒卡颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "18",
+      "天然災害名稱": "馬勒卡颱風",
+      "臺北市停止上班上課情形": "9月18日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-79",
@@ -2837,7 +3383,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-梅姬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "26",
+      "天然災害名稱": "梅姬颱風",
+      "臺北市停止上班上課情形": "9月26日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-80",
@@ -2873,7 +3426,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-梅姬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "27",
+      "天然災害名稱": "梅姬颱風",
+      "臺北市停止上班上課情形": "9月27日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-81",
@@ -2909,7 +3469,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2016-梅姬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "105",
+      "月": "9",
+      "日": "28",
+      "天然災害名稱": "梅姬颱風",
+      "臺北市停止上班上課情形": "9月28日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-82",
@@ -2954,7 +3521,14 @@
     ],
     "eventGroupKey": "2017-本市大豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "6",
+      "日": "2",
+      "天然災害名稱": "本市大豪雨",
+      "臺北市停止上班上課情形": "6月2日清江國小附設幼兒園、華岡藝校中午12時起照常上班、停止上課。大佳國小、溪山國小下午1時起照常上班、停止上課。格致國中下午2時起照常上班、停止上課。協和祐德高中下午3時起照常上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-83",
@@ -2988,7 +3562,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-尼莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "7",
+      "日": "28",
+      "天然災害名稱": "尼莎颱風",
+      "臺北市停止上班上課情形": "7月28日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-84",
@@ -3025,7 +3606,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-尼莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "7",
+      "日": "29",
+      "天然災害名稱": "尼莎颱風",
+      "臺北市停止上班上課情形": "7月29日晚上已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-85",
@@ -3061,7 +3649,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-尼莎颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "7",
+      "日": "30",
+      "天然災害名稱": "尼莎颱風",
+      "臺北市停止上班上課情形": "7月30日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-86",
@@ -3095,7 +3690,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-海棠颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "7",
+      "日": "31",
+      "天然災害名稱": "海棠颱風",
+      "臺北市停止上班上課情形": "7月31日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-87",
@@ -3129,7 +3731,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-天鴿颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "8",
+      "日": "21",
+      "天然災害名稱": "天鴿颱風",
+      "臺北市停止上班上課情形": "8月21日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-88",
@@ -3163,7 +3772,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2017-天鴿颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "106",
+      "月": "8",
+      "日": "22",
+      "天然災害名稱": "天鴿颱風",
+      "臺北市停止上班上課情形": "8月22日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-89",
@@ -3200,7 +3816,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2018-瑪莉亞颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "107",
+      "月": "7",
+      "日": "10",
+      "天然災害名稱": "瑪莉亞颱風",
+      "臺北市停止上班上課情形": "7月10日下午4時起停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-90",
@@ -3234,7 +3857,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2018-瑪莉亞颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "107",
+      "月": "7",
+      "日": "11",
+      "天然災害名稱": "瑪莉亞颱風",
+      "臺北市停止上班上課情形": "7月11日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-91",
@@ -3268,7 +3898,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-丹娜絲颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "7",
+      "日": "18",
+      "天然災害名稱": "丹娜絲颱風",
+      "臺北市停止上班上課情形": "7月18日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-92",
@@ -3302,7 +3939,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-利奇馬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "8",
+      "日": "8",
+      "天然災害名稱": "利奇馬颱風",
+      "臺北市停止上班上課情形": "8月8日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-93",
@@ -3337,7 +3981,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-利奇馬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "8",
+      "日": "8",
+      "天然災害名稱": "利奇馬颱風",
+      "臺北市停止上班上課情形": "8月8日晚上照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-94",
@@ -3373,7 +4024,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-利奇馬颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "8",
+      "日": "9",
+      "天然災害名稱": "利奇馬颱風",
+      "臺北市停止上班上課情形": "8月9日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-95",
@@ -3409,7 +4067,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-白鹿颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "8",
+      "日": "24",
+      "天然災害名稱": "白鹿颱風",
+      "臺北市停止上班上課情形": "8月24日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-96",
@@ -3445,7 +4110,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-白鹿颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "8",
+      "日": "25",
+      "天然災害名稱": "白鹿颱風",
+      "臺北市停止上班上課情形": "8月25日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-97",
@@ -3481,7 +4153,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-米塔颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "9",
+      "日": "30",
+      "天然災害名稱": "米塔颱風",
+      "臺北市停止上班上課情形": "9月30日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-98",
@@ -3515,7 +4194,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2019-米塔颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "108",
+      "月": "10",
+      "日": "1",
+      "天然災害名稱": "米塔颱風",
+      "臺北市停止上班上課情形": "10月1日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-99",
@@ -3551,7 +4237,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2020-閃電颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "109",
+      "月": "11",
+      "日": "7",
+      "天然災害名稱": "閃電颱風",
+      "臺北市停止上班上課情形": "11月7日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-100",
@@ -3585,7 +4278,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2021-璨樹颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "110",
+      "月": "9",
+      "日": "11",
+      "天然災害名稱": "璨樹颱風",
+      "臺北市停止上班上課情形": "9月11日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-101",
@@ -3621,7 +4321,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2021-璨樹颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "110",
+      "月": "9",
+      "日": "12",
+      "天然災害名稱": "璨樹颱風",
+      "臺北市停止上班上課情形": "9月12日已達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-102",
@@ -3655,7 +4362,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2021-璨樹颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "110",
+      "月": "9",
+      "日": "13",
+      "天然災害名稱": "璨樹颱風",
+      "臺北市停止上班上課情形": "9月13日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-103",
@@ -3691,7 +4405,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2022-軒嵐諾颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "111",
+      "月": "9",
+      "日": "3",
+      "天然災害名稱": "軒嵐諾颱風",
+      "臺北市停止上班上課情形": "9月3日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-104",
@@ -3727,7 +4448,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2022-軒嵐諾颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "111",
+      "月": "9",
+      "日": "4",
+      "天然災害名稱": "軒嵐諾颱風",
+      "臺北市停止上班上課情形": "9月4日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-105",
@@ -3763,7 +4491,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2023-卡努颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "112",
+      "月": "8",
+      "日": "3",
+      "天然災害名稱": "卡努颱風",
+      "臺北市停止上班上課情形": "8月3日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-106",
@@ -3797,7 +4532,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2023-卡努颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "112",
+      "月": "8",
+      "日": "4",
+      "天然災害名稱": "卡努颱風",
+      "臺北市停止上班上課情形": "8月4日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-107",
@@ -3839,7 +4581,14 @@
     ],
     "eventGroupKey": "2024-0403花蓮地震",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "4",
+      "日": "3",
+      "天然災害名稱": "0403花蓮地震",
+      "臺北市停止上班上課情形": "4月3日照常上班及上課。\n臺北市立民族實驗國民中學、臺北市私立稻江高級商業職業學校及臺北市立景美女子高級中學（三年級）全天照常上班、停止上課；臺北市立大安高工及臺北市立誠正國民中學下午照常上班、停止上課；國立臺灣師範大學附屬高級中學（高中部一年級）上午11：00起照常上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-108",
@@ -3875,7 +4624,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-凱米颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "7",
+      "日": "24",
+      "天然災害名稱": "凱米颱風",
+      "臺北市停止上班上課情形": "\t7月24日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-109",
@@ -3911,7 +4667,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-凱米颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "7",
+      "日": "25",
+      "天然災害名稱": "凱米颱風",
+      "臺北市停止上班上課情形": "7月25日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-110",
@@ -3945,7 +4708,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-凱米颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "7",
+      "日": "26",
+      "天然災害名稱": "凱米颱風",
+      "臺北市停止上班上課情形": "7月26日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-111",
@@ -3981,7 +4751,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-山陀兒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "10",
+      "日": "2",
+      "天然災害名稱": "山陀兒颱風",
+      "臺北市停止上班上課情形": "10月2日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-112",
@@ -4017,7 +4794,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-山陀兒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "10",
+      "日": "3",
+      "天然災害名稱": "山陀兒颱風",
+      "臺北市停止上班上課情形": "10月3日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-113",
@@ -4051,7 +4835,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-山陀兒颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "10",
+      "日": "4",
+      "天然災害名稱": "山陀兒颱風",
+      "臺北市停止上班上課情形": "10月4日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-114",
@@ -4097,7 +4888,14 @@
     ],
     "eventGroupKey": "2024-1023豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "10",
+      "日": "25",
+      "天然災害名稱": "1023豪雨",
+      "臺北市停止上班上課情形": "10月25日照常上班及上課。臺北市北投區湖田里、臺北市士林區陽明山國民小學、臺北市湖田實驗國民小學、臺北市立格致國民中學、臺北市華岡藝術學校停止上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-115",
@@ -4133,7 +4931,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2024-康芮颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "10",
+      "日": "31",
+      "天然災害名稱": "康芮颱風",
+      "臺北市停止上班上課情形": "10月31日停止上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-116",
@@ -4172,7 +4977,14 @@
     ],
     "eventGroupKey": "2024-康芮颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "113",
+      "月": "11",
+      "日": "1",
+      "天然災害名稱": "康芮颱風",
+      "臺北市停止上班上課情形": "11月1日照常上班及上課。臺北市私立立人國際國民中小學 （小學部）停止上班、停止上課。臺北市指南實驗國民小學附設幼兒園照常上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-117",
@@ -4208,7 +5020,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2025-丹娜絲颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "7",
+      "日": "6",
+      "天然災害名稱": "丹娜絲颱風",
+      "臺北市停止上班上課情形": "7月6日未達停止上班及上課標準。"
+    }
   },
   {
     "id": "natural-disaster-suspension-118",
@@ -4242,7 +5061,14 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2025-丹娜絲颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "7",
+      "日": "7",
+      "天然災害名稱": "丹娜絲颱風",
+      "臺北市停止上班上課情形": "7月7日照常上班及上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-119",
@@ -4288,7 +5114,14 @@
     ],
     "eventGroupKey": "2025-1020豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "10",
+      "日": "21",
+      "天然災害名稱": "1020豪雨",
+      "臺北市停止上班上課情形": "10月21日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、臺北市士林區雙溪國民小學停止上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-120",
@@ -4333,7 +5166,14 @@
     ],
     "eventGroupKey": "2025-1020豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "10",
+      "日": "22",
+      "天然災害名稱": "1020豪雨",
+      "臺北市停止上班上課情形": "10月22日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、台北復臨美國學校停止上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-121",
@@ -4375,7 +5215,14 @@
     ],
     "eventGroupKey": "2025-1020豪雨",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "10",
+      "日": "23",
+      "天然災害名稱": "1020豪雨",
+      "臺北市停止上班上課情形": "10月23日照常上班及上課。臺北市士林區陽明山國民小學停止上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-122",
@@ -4428,7 +5275,14 @@
     ],
     "eventGroupKey": "2025-鳳凰颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "11",
+      "日": "11",
+      "天然災害名稱": "鳳凰颱風",
+      "臺北市停止上班上課情形": "11月11日照常上班及上課。臺北市士林區永福里、新安里、陽明里、公館里、菁山里、平等里、溪山里、翠山里及臺北市北投區湖田里、湖山里、大屯里、泉源里停止上班、停止上課。"
+    }
   },
   {
     "id": "natural-disaster-suspension-123",
@@ -4462,6 +5316,226 @@
     "mentionedSchoolsOrAreas": [],
     "eventGroupKey": "2025-鳳凰颱風",
     "source": "臺北市歷次天然災害停止上班上課訊息",
-    "sourceAgency": "臺北市政府人事處"
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "114",
+      "月": "11",
+      "日": "12",
+      "天然災害名稱": "鳳凰颱風",
+      "臺北市停止上班上課情形": "11月12日照常上班及上課。"
+    }
+  },
+  {
+    "id": "natural-disaster-suspension-124",
+    "module": "natural_disaster_work_school_suspension_records",
+    "rocYear": 115,
+    "year": 2026,
+    "month": 7,
+    "day": 10,
+    "date": "2026-07-10",
+    "dateDisplay": "2026-07-10",
+    "monthKey": "2026-07",
+    "quarter": "2026-Q3",
+    "disasterName": "巴威颱風",
+    "disasterNameNormalized": "巴威颱風",
+    "disasterType": "typhoon",
+    "suspensionMessageRaw": "7月10日停止上班及上課。",
+    "decisionCategory": "citywide_full_suspension",
+    "workSuspensionStatus": "suspended",
+    "schoolSuspensionStatus": "suspended",
+    "isCitywide": true,
+    "isPartialDay": false,
+    "hasLocalException": false,
+    "hasSchoolOnlyException": false,
+    "hasMountainAreaException": false,
+    "hasNormalWorkSchool": false,
+    "hasSuspension": true,
+    "messageKeywordTags": [
+      "work_suspension",
+      "school_suspension",
+      "citywide"
+    ],
+    "mentionedDistricts": [],
+    "mentionedSchoolsOrAreas": [],
+    "eventGroupKey": "2026-巴威颱風",
+    "source": "臺北市歷次天然災害停止上班上課訊息",
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "115",
+      "月": "7",
+      "日": "10",
+      "天然災害名稱": "巴威颱風",
+      "臺北市停止上班上課情形": "7月10日停止上班及上課。"
+    }
+  },
+  {
+    "id": "natural-disaster-suspension-125",
+    "module": "natural_disaster_work_school_suspension_records",
+    "rocYear": 115,
+    "year": 2026,
+    "month": 7,
+    "day": 11,
+    "date": "2026-07-11",
+    "dateDisplay": "2026-07-11",
+    "monthKey": "2026-07",
+    "quarter": "2026-Q3",
+    "disasterName": "巴威颱風",
+    "disasterNameNormalized": "巴威颱風",
+    "disasterType": "typhoon",
+    "suspensionMessageRaw": "7月11日停止上班及上課。",
+    "decisionCategory": "citywide_full_suspension",
+    "workSuspensionStatus": "suspended",
+    "schoolSuspensionStatus": "suspended",
+    "isCitywide": true,
+    "isPartialDay": false,
+    "hasLocalException": false,
+    "hasSchoolOnlyException": false,
+    "hasMountainAreaException": false,
+    "hasNormalWorkSchool": false,
+    "hasSuspension": true,
+    "messageKeywordTags": [
+      "work_suspension",
+      "school_suspension",
+      "citywide"
+    ],
+    "mentionedDistricts": [],
+    "mentionedSchoolsOrAreas": [],
+    "eventGroupKey": "2026-巴威颱風",
+    "source": "臺北市歷次天然災害停止上班上課訊息",
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "115",
+      "月": "7",
+      "日": "11",
+      "天然災害名稱": "巴威颱風",
+      "臺北市停止上班上課情形": "7月11日停止上班及上課。"
+    }
+  },
+  {
+    "id": "natural-disaster-suspension-126",
+    "module": "natural_disaster_work_school_suspension_records",
+    "rocYear": 115,
+    "year": 2026,
+    "month": 7,
+    "day": 12,
+    "date": "2026-07-12",
+    "dateDisplay": "2026-07-12",
+    "monthKey": "2026-07",
+    "quarter": "2026-Q3",
+    "disasterName": "巴威颱風",
+    "disasterNameNormalized": "巴威颱風",
+    "disasterType": "typhoon",
+    "suspensionMessageRaw": "7月12日照常上班及上課。",
+    "decisionCategory": "normal_work_school",
+    "workSuspensionStatus": "normal",
+    "schoolSuspensionStatus": "normal",
+    "isCitywide": false,
+    "isPartialDay": false,
+    "hasLocalException": false,
+    "hasSchoolOnlyException": false,
+    "hasMountainAreaException": false,
+    "hasNormalWorkSchool": true,
+    "hasSuspension": false,
+    "messageKeywordTags": [
+      "normal"
+    ],
+    "mentionedDistricts": [],
+    "mentionedSchoolsOrAreas": [],
+    "eventGroupKey": "2026-巴威颱風",
+    "source": "臺北市歷次天然災害停止上班上課訊息",
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "115",
+      "月": "7",
+      "日": "12",
+      "天然災害名稱": "巴威颱風",
+      "臺北市停止上班上課情形": "7月12日照常上班及上課。"
+    }
+  },
+  {
+    "id": "natural-disaster-suspension-127",
+    "module": "natural_disaster_work_school_suspension_records",
+    "rocYear": 115,
+    "year": 2026,
+    "month": 10,
+    "day": 23,
+    "date": "2026-10-23",
+    "dateDisplay": "2026-10-23",
+    "monthKey": "2026-10",
+    "quarter": "2026-Q4",
+    "disasterName": "薔琵颱風",
+    "disasterNameNormalized": "薔琵颱風",
+    "disasterType": "typhoon",
+    "suspensionMessageRaw": "10月23日停止上班及上課。",
+    "decisionCategory": "citywide_full_suspension",
+    "workSuspensionStatus": "suspended",
+    "schoolSuspensionStatus": "suspended",
+    "isCitywide": true,
+    "isPartialDay": false,
+    "hasLocalException": false,
+    "hasSchoolOnlyException": false,
+    "hasMountainAreaException": false,
+    "hasNormalWorkSchool": false,
+    "hasSuspension": true,
+    "messageKeywordTags": [
+      "work_suspension",
+      "school_suspension",
+      "citywide"
+    ],
+    "mentionedDistricts": [],
+    "mentionedSchoolsOrAreas": [],
+    "eventGroupKey": "2026-薔琵颱風",
+    "source": "臺北市歷次天然災害停止上班上課訊息",
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "115",
+      "月": "10",
+      "日": "23",
+      "天然災害名稱": "薔琵颱風",
+      "臺北市停止上班上課情形": "10月23日停止上班及上課。"
+    }
+  },
+  {
+    "id": "natural-disaster-suspension-128",
+    "module": "natural_disaster_work_school_suspension_records",
+    "rocYear": 115,
+    "year": 2026,
+    "month": 10,
+    "day": 24,
+    "date": "2026-10-24",
+    "dateDisplay": "2026-10-24",
+    "monthKey": "2026-10",
+    "quarter": "2026-Q4",
+    "disasterName": "薔琵颱風",
+    "disasterNameNormalized": "薔琵颱風",
+    "disasterType": "typhoon",
+    "suspensionMessageRaw": "10月24日已達停止上班及上課標準。",
+    "decisionCategory": "standard_met",
+    "workSuspensionStatus": "standard_met",
+    "schoolSuspensionStatus": "standard_met",
+    "isCitywide": false,
+    "isPartialDay": false,
+    "hasLocalException": false,
+    "hasSchoolOnlyException": false,
+    "hasMountainAreaException": false,
+    "hasNormalWorkSchool": false,
+    "hasSuspension": true,
+    "messageKeywordTags": [
+      "work_suspension",
+      "school_suspension",
+      "standard_met"
+    ],
+    "mentionedDistricts": [],
+    "mentionedSchoolsOrAreas": [],
+    "eventGroupKey": "2026-薔琵颱風",
+    "source": "臺北市歷次天然災害停止上班上課訊息",
+    "sourceAgency": "臺北市政府人事處",
+    "raw": {
+      "民國年": "115",
+      "月": "10",
+      "日": "24",
+      "天然災害名稱": "薔琵颱風",
+      "臺北市停止上班上課情形": "10月24日已達停止上班及上課標準。"
+    }
   }
 ]

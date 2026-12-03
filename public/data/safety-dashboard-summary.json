@@ -368,37 +368,40 @@
       "district": "中正區",
       "latitude": 25.0324,
       "longitude": 121.5199,
-      "recordCount": 28,
-      "surveyedHouseholds": 1697,
-      "positiveHouseholds": 4,
-      "inspectedContainersTotal": 162,
-      "positiveContainersTotal": 5,
-      "averageBreteauIndex": 0.32142857142857145,
-      "maxBreteauIndex": 4,
-      "maxBreteauLevel": 1,
+      "recordCount": 46,
+      "surveyedHouseholds": 1494,
+      "positiveHouseholds": 1,
+      "inspectedContainersTotal": 247,
+      "positiveContainersTotal": 1,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
+      "averageContainerIndex": 1.5,
+      "maxContainerIndex": 33,
+      "maxContainerLevel": 8,
       "topVillagesByBreteauIndex": [
         {
-          "village": "新營里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "螢圃里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "永功里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "螢雪里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "幸市里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "龍福里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "水源里",
-          "breteauIndex": 1,
-          "breteauLevel": 1
+          "village": "梅花里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "文祥里",
+          "village": "網溪里",
           "breteauIndex": 0,
           "breteauLevel": 0
         }
@@ -406,7 +409,23 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 28
+          "count": 24
+        },
+        {
+          "surveyType": "市場",
+          "count": 11
+        },
+        {
+          "surveyType": "機關",
+          "count": 6
+        },
+        {
+          "surveyType": "其他",
+          "count": 3
+        },
+        {
+          "surveyType": "公園",
+          "count": 2
         }
       ]
     },
@@ -414,52 +433,45 @@
       "district": "大同區",
       "latitude": 25.0634,
       "longitude": 121.513,
-      "recordCount": 22,
-      "surveyedHouseholds": 1022,
-      "positiveHouseholds": 8,
-      "inspectedContainersTotal": 188,
-      "positiveContainersTotal": 8,
-      "averageBreteauIndex": 0.8888888888888888,
-      "maxBreteauIndex": 4,
+      "recordCount": 18,
+      "surveyedHouseholds": 936,
+      "positiveHouseholds": 1,
+      "inspectedContainersTotal": 114,
+      "positiveContainersTotal": 1,
+      "averageBreteauIndex": 0.1111111111111111,
+      "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "重慶里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "鄰江里",
+          "village": "玉泉里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "老師里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "國順里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "國慶里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
           "village": "保安里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "揚雅里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "至聖里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
           "count": 18
-        },
-        {
-          "surveyType": "市場",
-          "count": 4
         }
       ]
     },
@@ -467,17 +479,17 @@
       "district": "中山區",
       "latitude": 25.0642,
       "longitude": 121.5335,
-      "recordCount": 14,
-      "surveyedHouseholds": 980,
-      "positiveHouseholds": 16,
-      "inspectedContainersTotal": 282,
-      "positiveContainersTotal": 16,
-      "averageBreteauIndex": 1.5714285714285714,
+      "recordCount": 21,
+      "surveyedHouseholds": 1114,
+      "positiveHouseholds": 9,
+      "inspectedContainersTotal": 150,
+      "positiveContainersTotal": 9,
+      "averageBreteauIndex": 0.5238095238095238,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
       "topVillagesByBreteauIndex": [
         {
-          "village": "正義里",
+          "village": "行仁里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
@@ -487,25 +499,25 @@
           "breteauLevel": 1
         },
         {
-          "village": "興亞里",
-          "breteauIndex": 3,
+          "village": "北安里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         },
         {
-          "village": "金泰里",
-          "breteauIndex": 3,
+          "village": "朱馥里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         },
         {
-          "village": "新庄里",
-          "breteauIndex": 3,
+          "village": "集英里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 14
+          "count": 21
         }
       ]
     },
@@ -513,25 +525,30 @@
       "district": "松山區",
       "latitude": 25.0497,
       "longitude": 121.5778,
-      "recordCount": 21,
-      "surveyedHouseholds": 684,
-      "positiveHouseholds": 1,
-      "inspectedContainersTotal": 123,
-      "positiveContainersTotal": 1,
-      "averageBreteauIndex": 0.25,
-      "maxBreteauIndex": 3,
-      "maxBreteauLevel": 1,
+      "recordCount": 19,
+      "surveyedHouseholds": 927,
+      "positiveHouseholds": 0,
+      "inspectedContainersTotal": 96,
+      "positiveContainersTotal": 0,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
       "averageContainerIndex": 0,
       "maxContainerIndex": 0,
       "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "敦化里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
+          "village": "民福里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "民有里",
+          "village": "三民里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "東勢里",
           "breteauIndex": 0,
           "breteauLevel": 0
         },
@@ -541,12 +558,7 @@
           "breteauLevel": 0
         },
         {
-          "village": "莊敬里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
-        },
-        {
-          "village": "安平里",
+          "village": "介壽里",
           "breteauIndex": 0,
           "breteauLevel": 0
         }
@@ -554,22 +566,22 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 12
+          "count": 11
         },
         {
           "surveyType": "學校",
           "count": 3
         },
         {
-          "surveyType": "菜園",
-          "count": 3
-        },
-        {
-          "surveyType": "其他",
+          "surveyType": "機關",
           "count": 2
         },
         {
-          "surveyType": "機關",
+          "surveyType": "菜園",
+          "count": 2
+        },
+        {
+          "surveyType": "公園",
           "count": 1
         }
       ]
@@ -578,58 +590,12 @@
       "district": "大安區",
       "latitude": 25.0268,
       "longitude": 121.543,
-      "recordCount": 33,
-      "surveyedHouseholds": 1857,
-      "positiveHouseholds": 44,
-      "inspectedContainersTotal": 297,
-      "positiveContainersTotal": 50,
-      "averageBreteauIndex": 2.5454545454545454,
-      "maxBreteauIndex": 7,
-      "maxBreteauLevel": 2,
-      "topVillagesByBreteauIndex": [
-        {
-          "village": "和安里",
-          "breteauIndex": 7,
-          "breteauLevel": 2
-        },
-        {
-          "village": "群英里",
-          "breteauIndex": 7,
-          "breteauLevel": 2
-        },
-        {
-          "village": "錦泰里",
-          "breteauIndex": 6,
-          "breteauLevel": 2
-        },
-        {
-          "village": "大學里",
-          "breteauIndex": 5,
-          "breteauLevel": 2
-        },
-        {
-          "village": "昌隆里",
-          "breteauIndex": 5,
-          "breteauLevel": 2
-        }
-      ],
-      "bySurveyType": [
-        {
-          "surveyType": "住宅",
-          "count": 33
-        }
-      ]
-    },
-    {
-      "district": "萬華區",
-      "latitude": 25.033,
-      "longitude": 121.497,
-      "recordCount": 13,
-      "surveyedHouseholds": 601,
-      "positiveHouseholds": 12,
-      "inspectedContainersTotal": 387,
-      "positiveContainersTotal": 12,
-      "averageBreteauIndex": 2,
+      "recordCount": 27,
+      "surveyedHouseholds": 545,
+      "positiveHouseholds": 4,
+      "inspectedContainersTotal": 133,
+      "positiveContainersTotal": 4,
+      "averageBreteauIndex": 0.6363636363636364,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
       "averageContainerIndex": 0,
@@ -637,35 +603,100 @@
       "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "糖廍里",
+          "village": "芳和里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "日善里",
-          "breteauIndex": 4,
+          "village": "臨江里",
+          "breteauIndex": 3,
           "breteauLevel": 1
         },
         {
-          "village": "全德里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "通化里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "保德里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "民炤里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "雙園里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "龍坡里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 12
+          "count": 11
+        },
+        {
+          "surveyType": "其他",
+          "count": 6
+        },
+        {
+          "surveyType": "機關",
+          "count": 5
+        },
+        {
+          "surveyType": "市場",
+          "count": 4
+        },
+        {
+          "surveyType": "菜園",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "district": "萬華區",
+      "latitude": 25.033,
+      "longitude": 121.497,
+      "recordCount": 16,
+      "surveyedHouseholds": 751,
+      "positiveHouseholds": 0,
+      "inspectedContainersTotal": 262,
+      "positiveContainersTotal": 0,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
+      "topVillagesByBreteauIndex": [
+        {
+          "village": "福星里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "萬壽里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "西門里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "菜園里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "新起里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        }
+      ],
+      "bySurveyType": [
+        {
+          "surveyType": "住宅",
+          "count": 15
         },
         {
           "surveyType": "學校",
@@ -677,40 +708,37 @@
       "district": "信義區",
       "latitude": 25.033,
       "longitude": 121.5668,
-      "recordCount": 19,
-      "surveyedHouseholds": 2632,
-      "positiveHouseholds": 12,
-      "inspectedContainersTotal": 506,
-      "positiveContainersTotal": 12,
-      "averageBreteauIndex": 0.5555555555555556,
+      "recordCount": 16,
+      "surveyedHouseholds": 2177,
+      "positiveHouseholds": 14,
+      "inspectedContainersTotal": 266,
+      "positiveContainersTotal": 14,
+      "averageBreteauIndex": 0.75,
       "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
-        {
-          "village": "三犁里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
-        },
         {
           "village": "興隆里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "六合里",
+          "village": "富台里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "中行里",
+          "village": "惠安里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "泰和里",
+          "village": "松隆里",
+          "breteauIndex": 1,
+          "breteauLevel": 1
+        },
+        {
+          "village": "國業里",
           "breteauIndex": 1,
           "breteauLevel": 1
         }
@@ -718,11 +746,7 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 18
-        },
-        {
-          "surveyType": "其他",
-          "count": 1
+          "count": 16
         }
       ]
     },
@@ -730,56 +754,45 @@
       "district": "士林區",
       "latitude": 25.095,
       "longitude": 121.5246,
-      "recordCount": 33,
-      "surveyedHouseholds": 1630,
-      "positiveHouseholds": 4,
-      "inspectedContainersTotal": 207,
-      "positiveContainersTotal": 4,
-      "averageBreteauIndex": 0.25,
+      "recordCount": 30,
+      "surveyedHouseholds": 1624,
+      "positiveHouseholds": 5,
+      "inspectedContainersTotal": 292,
+      "positiveContainersTotal": 5,
+      "averageBreteauIndex": 0.3333333333333333,
       "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
-        {
-          "village": "蘭興里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
-        },
         {
           "village": "福安里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "新安里",
+          "village": "福佳里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "舊佳里",
-          "breteauIndex": 1,
+          "village": "富光里",
+          "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "岩山里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
+          "village": "翠山里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        },
+        {
+          "village": "菁山里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 28
-        },
-        {
-          "surveyType": "公園",
-          "count": 4
-        },
-        {
-          "surveyType": "菜園",
-          "count": 1
+          "count": 30
         }
       ]
     },
@@ -787,40 +800,40 @@
       "district": "北投區",
       "latitude": 25.131,
       "longitude": 121.501,
-      "recordCount": 19,
-      "surveyedHouseholds": 445,
-      "positiveHouseholds": 11,
-      "inspectedContainersTotal": 221,
-      "positiveContainersTotal": 11,
-      "averageBreteauIndex": 2.375,
+      "recordCount": 21,
+      "surveyedHouseholds": 810,
+      "positiveHouseholds": 15,
+      "inspectedContainersTotal": 305,
+      "positiveContainersTotal": 15,
+      "averageBreteauIndex": 1.875,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0.9090909090909091,
-      "maxContainerIndex": 5,
-      "maxContainerLevel": 2,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "文化里",
+          "village": "溫泉里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "湖田里",
-          "breteauIndex": 3,
+          "village": "中心里",
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
           "village": "湖山里",
-          "breteauIndex": 2,
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "溫泉里",
-          "breteauIndex": 2,
+          "village": "稻香里",
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "大屯里",
+          "village": "林泉里",
           "breteauIndex": 2,
           "breteauLevel": 1
         }
@@ -828,19 +841,19 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 8
-        },
-        {
-          "surveyType": "學校",
-          "count": 6
+          "count": 16
         },
         {
           "surveyType": "其他",
-          "count": 3
+          "count": 2
         },
         {
           "surveyType": "菜園",
           "count": 2
+        },
+        {
+          "surveyType": "公園",
+          "count": 1
         }
       ]
     },
@@ -848,35 +861,51 @@
       "district": "內湖區",
       "latitude": 25.0837,
       "longitude": 121.5924,
-      "recordCount": 17,
-      "surveyedHouseholds": 43,
-      "positiveHouseholds": 8,
-      "inspectedContainersTotal": 194,
-      "positiveContainersTotal": 21,
-      "averageBreteauIndex": 0,
-      "maxBreteauIndex": 0,
-      "maxBreteauLevel": 0,
-      "averageContainerIndex": 9.5,
-      "maxContainerIndex": 33,
-      "maxContainerLevel": 8,
+      "recordCount": 22,
+      "surveyedHouseholds": 1536,
+      "positiveHouseholds": 27,
+      "inspectedContainersTotal": 280,
+      "positiveContainersTotal": 27,
+      "averageBreteauIndex": 1.9047619047619047,
+      "maxBreteauIndex": 4,
+      "maxBreteauLevel": 1,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "湖濱里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
+          "village": "港墘里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "湖元里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "寶湖里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "金瑞里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "港富里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
-          "surveyType": "學校",
-          "count": 14
-        },
-        {
-          "surveyType": "菜園",
-          "count": 2
-        },
-        {
           "surveyType": "住宅",
+          "count": 21
+        },
+        {
+          "surveyType": "機關",
           "count": 1
         }
       ]
@@ -885,93 +914,37 @@
       "district": "南港區",
       "latitude": 25.0327,
       "longitude": 121.6112,
-      "recordCount": 13,
-      "surveyedHouseholds": 1733,
-      "positiveHouseholds": 19,
-      "inspectedContainersTotal": 276,
-      "positiveContainersTotal": 40,
-      "averageBreteauIndex": 1.8333333333333333,
-      "maxBreteauIndex": 8,
-      "maxBreteauLevel": 2,
-      "averageContainerIndex": 17,
-      "maxContainerIndex": 17,
-      "maxContainerLevel": 5,
+      "recordCount": 8,
+      "surveyedHouseholds": 1116,
+      "positiveHouseholds": 11,
+      "inspectedContainersTotal": 192,
+      "positiveContainersTotal": 14,
+      "averageBreteauIndex": 1.25,
+      "maxBreteauIndex": 3,
+      "maxBreteauLevel": 1,
       "topVillagesByBreteauIndex": [
         {
-          "village": "東新里",
-          "breteauIndex": 8,
-          "breteauLevel": 2
-        },
-        {
-          "village": "百福里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "中研里",
+          "village": "東明里",
           "breteauIndex": 3,
           "breteauLevel": 1
         },
         {
           "village": "鴻福里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        },
-        {
-          "village": "聯成里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        }
-      ],
-      "bySurveyType": [
-        {
-          "surveyType": "住宅",
-          "count": 12
-        },
-        {
-          "surveyType": "菜園",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "district": "文山區",
-      "latitude": 24.9886,
-      "longitude": 121.5736,
-      "recordCount": 22,
-      "surveyedHouseholds": 1727,
-      "positiveHouseholds": 14,
-      "inspectedContainersTotal": 176,
-      "positiveContainersTotal": 14,
-      "averageBreteauIndex": 0.7368421052631579,
-      "maxBreteauIndex": 4,
-      "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
-      "topVillagesByBreteauIndex": [
-        {
-          "village": "樟新里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "萬美里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        },
-        {
-          "village": "萬芳里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "樟林里",
+          "village": "仁福里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "興旺里",
+          "village": "玉成里",
+          "breteauIndex": 1,
+          "breteauLevel": 1
+        },
+        {
+          "village": "西新里",
           "breteauIndex": 1,
           "breteauLevel": 1
         }
@@ -979,14 +952,63 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 19
+          "count": 8
+        }
+      ]
+    },
+    {
+      "district": "文山區",
+      "latitude": 24.9886,
+      "longitude": 121.5736,
+      "recordCount": 19,
+      "surveyedHouseholds": 1640,
+      "positiveHouseholds": 20,
+      "inspectedContainersTotal": 513,
+      "positiveContainersTotal": 21,
+      "averageBreteauIndex": 1.0588235294117647,
+      "maxBreteauIndex": 3,
+      "maxBreteauLevel": 1,
+      "averageContainerIndex": 2.5,
+      "maxContainerIndex": 5,
+      "maxContainerLevel": 2,
+      "topVillagesByBreteauIndex": [
+        {
+          "village": "樟林里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
         },
         {
-          "surveyType": "學校",
-          "count": 2
+          "village": "博嘉里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
         },
         {
-          "surveyType": "菜園",
+          "village": "木新里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
+        },
+        {
+          "village": "興泰里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        },
+        {
+          "village": "萬美里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        }
+      ],
+      "bySurveyType": [
+        {
+          "surveyType": "住宅",
+          "count": 17
+        },
+        {
+          "surveyType": "山區",
+          "count": 1
+        },
+        {
+          "surveyType": "機關",
           "count": 1
         }
       ]
@@ -68480,13 +68502,34 @@
     ]
   },
   "naturalDisasterSuspensionSummary": {
-    "totalRecords": 123,
-    "uniqueDisasterNameCount": 56,
-    "eventGroupCount": 65,
+    "sourceEdition": {
+      "key": "disaster-suspensions-refresh",
+      "datasetId": "83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "resourceId": "7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "title": "臺北市歷次天然災害停止上班上課訊息",
+      "resourceTitle": "臺北市歷次天然災害停止上班上課訊息",
+      "publisher": "臺北市政府人事處",
+      "catalogueUrl": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "encoding": "UTF-8",
+      "resourceUpdatedAt": "2026-10-29 09:48:28",
+      "catalogueUpdatedAt": "2026-11-24 10:32:55",
+      "coverageStart": "1998-10-16",
+      "coverageEnd": "2026-10-24",
+      "originalFilename": "臺北市歷次天然災害停止上班上課訊息1151024.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "acquiredAt": "2026-12-03T06:05:17.834Z",
+      "path": "data/raw/dashboard-update-2026-12/disaster-suspensions-refresh/7a0b00b7-988e-4a45-9f4b-c1f910fea57c.csv",
+      "bytes": 9843,
+      "sha256": "17374d0331f207ea4d7c9d41fbb2fe16a7708a4ecc2fc0b4f6a0b554d407e9eb"
+    },
+    "totalRecords": 128,
+    "uniqueDisasterNameCount": 58,
+    "eventGroupCount": 67,
     "minDate": "1998-10-16",
-    "maxDate": "2025-11-12",
+    "maxDate": "2026-10-24",
     "minYear": 1998,
-    "maxYear": 2025,
+    "maxYear": 2026,
     "byYear": [
       {
         "year": 1998,
@@ -68703,6 +68746,14 @@
         "citywideFullSuspensionCount": 0,
         "normalWorkSchoolCount": 2,
         "localExceptionCount": 4
+      },
+      {
+        "year": 2026,
+        "recordCount": 5,
+        "eventGroupCount": 2,
+        "citywideFullSuspensionCount": 3,
+        "normalWorkSchoolCount": 1,
+        "localExceptionCount": 0
       }
     ],
     "byMonth": [
@@ -68720,7 +68771,7 @@
       },
       {
         "month": 7,
-        "recordCount": 24
+        "recordCount": 27
       },
       {
         "month": 8,
@@ -68732,7 +68783,7 @@
       },
       {
         "month": 10,
-        "recordCount": 17
+        "recordCount": 19
       },
       {
         "month": 11,
@@ -68742,8 +68793,8 @@
     "byDisasterType": [
       {
         "disasterType": "typhoon",
-        "count": 113,
-        "eventGroupCount": 58
+        "count": 118,
+        "eventGroupCount": 60
       },
       {
         "disasterType": "earthquake",
@@ -68764,7 +68815,7 @@
     "byDecisionCategory": [
       {
         "decisionCategory": "citywide_full_suspension",
-        "count": 35
+        "count": 38
       },
       {
         "decisionCategory": "school_only_suspension",
@@ -68780,7 +68831,7 @@
       },
       {
         "decisionCategory": "standard_met",
-        "count": 15
+        "count": 16
       },
       {
         "decisionCategory": "normal_with_local_exceptions",
@@ -68792,7 +68843,7 @@
       },
       {
         "decisionCategory": "normal_work_school",
-        "count": 32
+        "count": 33
       }
     ],
     "byDisasterName": [
@@ -68944,6 +68995,13 @@
         "lastDate": "2025-10-23"
       },
       {
+        "disasterName": "巴威颱風",
+        "disasterType": "typhoon",
+        "count": 3,
+        "firstDate": "2026-07-10",
+        "lastDate": "2026-07-12"
+      },
+      {
         "disasterName": "碧利斯颱風",
         "disasterType": "typhoon",
         "count": 2,
@@ -69077,6 +69135,13 @@
         "lastDate": "2023-08-04"
       },
       {
+        "disasterName": "薔琵颱風",
+        "disasterType": "typhoon",
+        "count": 2,
+        "firstDate": "2026-10-23",
+        "lastDate": "2026-10-24"
+      },
+      {
         "disasterName": "瑞伯颱風",
         "disasterType": "typhoon",
         "count": 1,
@@ -69201,6 +69266,219 @@
     ],
     "latestRecords": [
       {
+        "id": "natural-disaster-suspension-128",
+        "module": "natural_disaster_work_school_suspension_records",
+        "rocYear": 115,
+        "year": 2026,
+        "month": 10,
+        "day": 24,
+        "date": "2026-10-24",
+        "dateDisplay": "2026-10-24",
+        "monthKey": "2026-10",
+        "quarter": "2026-Q4",
+        "disasterName": "薔琵颱風",
+        "disasterNameNormalized": "薔琵颱風",
+        "disasterType": "typhoon",
+        "suspensionMessageRaw": "10月24日已達停止上班及上課標準。",
+        "decisionCategory": "standard_met",
+        "workSuspensionStatus": "standard_met",
+        "schoolSuspensionStatus": "standard_met",
+        "isCitywide": false,
+        "isPartialDay": false,
+        "hasLocalException": false,
+        "hasSchoolOnlyException": false,
+        "hasMountainAreaException": false,
+        "hasNormalWorkSchool": false,
+        "hasSuspension": true,
+        "messageKeywordTags": [
+          "work_suspension",
+          "school_suspension",
+          "standard_met"
+        ],
+        "mentionedDistricts": [],
+        "mentionedSchoolsOrAreas": [],
+        "eventGroupKey": "2026-薔琵颱風",
+        "source": "臺北市歷次天然災害停止上班上課訊息",
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "115",
+          "月": "10",
+          "日": "24",
+          "天然災害名稱": "薔琵颱風",
+          "臺北市停止上班上課情形": "10月24日已達停止上班及上課標準。"
+        }
+      },
+      {
+        "id": "natural-disaster-suspension-127",
+        "module": "natural_disaster_work_school_suspension_records",
+        "rocYear": 115,
+        "year": 2026,
+        "month": 10,
+        "day": 23,
+        "date": "2026-10-23",
+        "dateDisplay": "2026-10-23",
+        "monthKey": "2026-10",
+        "quarter": "2026-Q4",
+        "disasterName": "薔琵颱風",
+        "disasterNameNormalized": "薔琵颱風",
+        "disasterType": "typhoon",
+        "suspensionMessageRaw": "10月23日停止上班及上課。",
+        "decisionCategory": "citywide_full_suspension",
+        "workSuspensionStatus": "suspended",
+        "schoolSuspensionStatus": "suspended",
+        "isCitywide": true,
+        "isPartialDay": false,
+        "hasLocalException": false,
+        "hasSchoolOnlyException": false,
+        "hasMountainAreaException": false,
+        "hasNormalWorkSchool": false,
+        "hasSuspension": true,
+        "messageKeywordTags": [
+          "work_suspension",
+          "school_suspension",
+          "citywide"
+        ],
+        "mentionedDistricts": [],
+        "mentionedSchoolsOrAreas": [],
+        "eventGroupKey": "2026-薔琵颱風",
+        "source": "臺北市歷次天然災害停止上班上課訊息",
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "115",
+          "月": "10",
+          "日": "23",
+          "天然災害名稱": "薔琵颱風",
+          "臺北市停止上班上課情形": "10月23日停止上班及上課。"
+        }
+      },
+      {
+        "id": "natural-disaster-suspension-126",
+        "module": "natural_disaster_work_school_suspension_records",
+        "rocYear": 115,
+        "year": 2026,
+        "month": 7,
+        "day": 12,
+        "date": "2026-07-12",
+        "dateDisplay": "2026-07-12",
+        "monthKey": "2026-07",
+        "quarter": "2026-Q3",
+        "disasterName": "巴威颱風",
+        "disasterNameNormalized": "巴威颱風",
+        "disasterType": "typhoon",
+        "suspensionMessageRaw": "7月12日照常上班及上課。",
+        "decisionCategory": "normal_work_school",
+        "workSuspensionStatus": "normal",
+        "schoolSuspensionStatus": "normal",
+        "isCitywide": false,
+        "isPartialDay": false,
+        "hasLocalException": false,
+        "hasSchoolOnlyException": false,
+        "hasMountainAreaException": false,
+        "hasNormalWorkSchool": true,
+        "hasSuspension": false,
+        "messageKeywordTags": [
+          "normal"
+        ],
+        "mentionedDistricts": [],
+        "mentionedSchoolsOrAreas": [],
+        "eventGroupKey": "2026-巴威颱風",
+        "source": "臺北市歷次天然災害停止上班上課訊息",
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "115",
+          "月": "7",
+          "日": "12",
+          "天然災害名稱": "巴威颱風",
+          "臺北市停止上班上課情形": "7月12日照常上班及上課。"
+        }
+      },
+      {
+        "id": "natural-disaster-suspension-125",
+        "module": "natural_disaster_work_school_suspension_records",
+        "rocYear": 115,
+        "year": 2026,
+        "month": 7,
+        "day": 11,
+        "date": "2026-07-11",
+        "dateDisplay": "2026-07-11",
+        "monthKey": "2026-07",
+        "quarter": "2026-Q3",
+        "disasterName": "巴威颱風",
+        "disasterNameNormalized": "巴威颱風",
+        "disasterType": "typhoon",
+        "suspensionMessageRaw": "7月11日停止上班及上課。",
+        "decisionCategory": "citywide_full_suspension",
+        "workSuspensionStatus": "suspended",
+        "schoolSuspensionStatus": "suspended",
+        "isCitywide": true,
+        "isPartialDay": false,
+        "hasLocalException": false,
+        "hasSchoolOnlyException": false,
+        "hasMountainAreaException": false,
+        "hasNormalWorkSchool": false,
+        "hasSuspension": true,
+        "messageKeywordTags": [
+          "work_suspension",
+          "school_suspension",
+          "citywide"
+        ],
+        "mentionedDistricts": [],
+        "mentionedSchoolsOrAreas": [],
+        "eventGroupKey": "2026-巴威颱風",
+        "source": "臺北市歷次天然災害停止上班上課訊息",
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "115",
+          "月": "7",
+          "日": "11",
+          "天然災害名稱": "巴威颱風",
+          "臺北市停止上班上課情形": "7月11日停止上班及上課。"
+        }
+      },
+      {
+        "id": "natural-disaster-suspension-124",
+        "module": "natural_disaster_work_school_suspension_records",
+        "rocYear": 115,
+        "year": 2026,
+        "month": 7,
+        "day": 10,
+        "date": "2026-07-10",
+        "dateDisplay": "2026-07-10",
+        "monthKey": "2026-07",
+        "quarter": "2026-Q3",
+        "disasterName": "巴威颱風",
+        "disasterNameNormalized": "巴威颱風",
+        "disasterType": "typhoon",
+        "suspensionMessageRaw": "7月10日停止上班及上課。",
+        "decisionCategory": "citywide_full_suspension",
+        "workSuspensionStatus": "suspended",
+        "schoolSuspensionStatus": "suspended",
+        "isCitywide": true,
+        "isPartialDay": false,
+        "hasLocalException": false,
+        "hasSchoolOnlyException": false,
+        "hasMountainAreaException": false,
+        "hasNormalWorkSchool": false,
+        "hasSuspension": true,
+        "messageKeywordTags": [
+          "work_suspension",
+          "school_suspension",
+          "citywide"
+        ],
+        "mentionedDistricts": [],
+        "mentionedSchoolsOrAreas": [],
+        "eventGroupKey": "2026-巴威颱風",
+        "source": "臺北市歷次天然災害停止上班上課訊息",
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "115",
+          "月": "7",
+          "日": "10",
+          "天然災害名稱": "巴威颱風",
+          "臺北市停止上班上課情形": "7月10日停止上班及上課。"
+        }
+      },
+      {
         "id": "natural-disaster-suspension-123",
         "module": "natural_disaster_work_school_suspension_records",
         "rocYear": 114,
@@ -69232,7 +69510,14 @@
         "mentionedSchoolsOrAreas": [],
         "eventGroupKey": "2025-鳳凰颱風",
         "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "114",
+          "月": "11",
+          "日": "12",
+          "天然災害名稱": "鳳凰颱風",
+          "臺北市停止上班上課情形": "11月12日照常上班及上課。"
+        }
       },
       {
         "id": "natural-disaster-suspension-122",
@@ -69285,7 +69570,14 @@
         ],
         "eventGroupKey": "2025-鳳凰颱風",
         "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "114",
+          "月": "11",
+          "日": "11",
+          "天然災害名稱": "鳳凰颱風",
+          "臺北市停止上班上課情形": "11月11日照常上班及上課。臺北市士林區永福里、新安里、陽明里、公館里、菁山里、平等里、溪山里、翠山里及臺北市北投區湖田里、湖山里、大屯里、泉源里停止上班、停止上課。"
+        }
       },
       {
         "id": "natural-disaster-suspension-121",
@@ -69327,7 +69619,14 @@
         ],
         "eventGroupKey": "2025-1020豪雨",
         "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "114",
+          "月": "10",
+          "日": "23",
+          "天然災害名稱": "1020豪雨",
+          "臺北市停止上班上課情形": "10月23日照常上班及上課。臺北市士林區陽明山國民小學停止上班、停止上課。"
+        }
       },
       {
         "id": "natural-disaster-suspension-120",
@@ -69372,7 +69671,14 @@
         ],
         "eventGroupKey": "2025-1020豪雨",
         "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "114",
+          "月": "10",
+          "日": "22",
+          "天然災害名稱": "1020豪雨",
+          "臺北市停止上班上課情形": "10月22日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、台北復臨美國學校停止上班、停止上課。"
+        }
       },
       {
         "id": "natural-disaster-suspension-119",
@@ -69418,198 +69724,14 @@
         ],
         "eventGroupKey": "2025-1020豪雨",
         "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
-      },
-      {
-        "id": "natural-disaster-suspension-118",
-        "module": "natural_disaster_work_school_suspension_records",
-        "rocYear": 114,
-        "year": 2025,
-        "month": 7,
-        "day": 7,
-        "date": "2025-07-07",
-        "dateDisplay": "2025-07-07",
-        "monthKey": "2025-07",
-        "quarter": "2025-Q3",
-        "disasterName": "丹娜絲颱風",
-        "disasterNameNormalized": "丹娜絲颱風",
-        "disasterType": "typhoon",
-        "suspensionMessageRaw": "7月7日照常上班及上課。",
-        "decisionCategory": "normal_work_school",
-        "workSuspensionStatus": "normal",
-        "schoolSuspensionStatus": "normal",
-        "isCitywide": false,
-        "isPartialDay": false,
-        "hasLocalException": false,
-        "hasSchoolOnlyException": false,
-        "hasMountainAreaException": false,
-        "hasNormalWorkSchool": true,
-        "hasSuspension": false,
-        "messageKeywordTags": [
-          "normal"
-        ],
-        "mentionedDistricts": [],
-        "mentionedSchoolsOrAreas": [],
-        "eventGroupKey": "2025-丹娜絲颱風",
-        "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
-      },
-      {
-        "id": "natural-disaster-suspension-117",
-        "module": "natural_disaster_work_school_suspension_records",
-        "rocYear": 114,
-        "year": 2025,
-        "month": 7,
-        "day": 6,
-        "date": "2025-07-06",
-        "dateDisplay": "2025-07-06",
-        "monthKey": "2025-07",
-        "quarter": "2025-Q3",
-        "disasterName": "丹娜絲颱風",
-        "disasterNameNormalized": "丹娜絲颱風",
-        "disasterType": "typhoon",
-        "suspensionMessageRaw": "7月6日未達停止上班及上課標準。",
-        "decisionCategory": "standard_not_met",
-        "workSuspensionStatus": "standard_not_met",
-        "schoolSuspensionStatus": "standard_not_met",
-        "isCitywide": false,
-        "isPartialDay": false,
-        "hasLocalException": false,
-        "hasSchoolOnlyException": false,
-        "hasMountainAreaException": false,
-        "hasNormalWorkSchool": false,
-        "hasSuspension": true,
-        "messageKeywordTags": [
-          "work_suspension",
-          "school_suspension",
-          "standard_not_met"
-        ],
-        "mentionedDistricts": [],
-        "mentionedSchoolsOrAreas": [],
-        "eventGroupKey": "2025-丹娜絲颱風",
-        "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
-      },
-      {
-        "id": "natural-disaster-suspension-116",
-        "module": "natural_disaster_work_school_suspension_records",
-        "rocYear": 113,
-        "year": 2024,
-        "month": 11,
-        "day": 1,
-        "date": "2024-11-01",
-        "dateDisplay": "2024-11-01",
-        "monthKey": "2024-11",
-        "quarter": "2024-Q4",
-        "disasterName": "康芮颱風",
-        "disasterNameNormalized": "康芮颱風",
-        "disasterType": "typhoon",
-        "suspensionMessageRaw": "11月1日照常上班及上課。臺北市私立立人國際國民中小學 （小學部）停止上班、停止上課。臺北市指南實驗國民小學附設幼兒園照常上班、停止上課。",
-        "decisionCategory": "normal_with_local_exceptions",
-        "workSuspensionStatus": "local_exception",
-        "schoolSuspensionStatus": "local_exception",
-        "isCitywide": false,
-        "isPartialDay": false,
-        "hasLocalException": true,
-        "hasSchoolOnlyException": false,
-        "hasMountainAreaException": false,
-        "hasNormalWorkSchool": true,
-        "hasSuspension": true,
-        "messageKeywordTags": [
-          "work_suspension",
-          "school_suspension",
-          "normal",
-          "local_area"
-        ],
-        "mentionedDistricts": [],
-        "mentionedSchoolsOrAreas": [
-          "臺北市指南實驗國民小學"
-        ],
-        "eventGroupKey": "2024-康芮颱風",
-        "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
-      },
-      {
-        "id": "natural-disaster-suspension-115",
-        "module": "natural_disaster_work_school_suspension_records",
-        "rocYear": 113,
-        "year": 2024,
-        "month": 10,
-        "day": 31,
-        "date": "2024-10-31",
-        "dateDisplay": "2024-10-31",
-        "monthKey": "2024-10",
-        "quarter": "2024-Q4",
-        "disasterName": "康芮颱風",
-        "disasterNameNormalized": "康芮颱風",
-        "disasterType": "typhoon",
-        "suspensionMessageRaw": "10月31日停止上班及上課。",
-        "decisionCategory": "citywide_full_suspension",
-        "workSuspensionStatus": "suspended",
-        "schoolSuspensionStatus": "suspended",
-        "isCitywide": true,
-        "isPartialDay": false,
-        "hasLocalException": false,
-        "hasSchoolOnlyException": false,
-        "hasMountainAreaException": false,
-        "hasNormalWorkSchool": false,
-        "hasSuspension": true,
-        "messageKeywordTags": [
-          "work_suspension",
-          "school_suspension",
-          "citywide"
-        ],
-        "mentionedDistricts": [],
-        "mentionedSchoolsOrAreas": [],
-        "eventGroupKey": "2024-康芮颱風",
-        "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
-      },
-      {
-        "id": "natural-disaster-suspension-114",
-        "module": "natural_disaster_work_school_suspension_records",
-        "rocYear": 113,
-        "year": 2024,
-        "month": 10,
-        "day": 25,
-        "date": "2024-10-25",
-        "dateDisplay": "2024-10-25",
-        "monthKey": "2024-10",
-        "quarter": "2024-Q4",
-        "disasterName": "1023豪雨",
-        "disasterNameNormalized": "1023豪雨",
-        "disasterType": "heavy_rain",
-        "suspensionMessageRaw": "10月25日照常上班及上課。臺北市北投區湖田里、臺北市士林區陽明山國民小學、臺北市湖田實驗國民小學、臺北市立格致國民中學、臺北市華岡藝術學校停止上班、停止上課。",
-        "decisionCategory": "normal_with_local_exceptions",
-        "workSuspensionStatus": "local_exception",
-        "schoolSuspensionStatus": "local_exception",
-        "isCitywide": false,
-        "isPartialDay": false,
-        "hasLocalException": true,
-        "hasSchoolOnlyException": false,
-        "hasMountainAreaException": true,
-        "hasNormalWorkSchool": true,
-        "hasSuspension": true,
-        "messageKeywordTags": [
-          "work_suspension",
-          "school_suspension",
-          "normal",
-          "local_area",
-          "mountain_area"
-        ],
-        "mentionedDistricts": [
-          "士林區",
-          "北投區"
-        ],
-        "mentionedSchoolsOrAreas": [
-          "臺北市北投區湖田里",
-          "臺北市士林區陽明山國民小學",
-          "臺北市湖田實驗國民小學",
-          "臺北市立格致國民中學"
-        ],
-        "eventGroupKey": "2024-1023豪雨",
-        "source": "臺北市歷次天然災害停止上班上課訊息",
-        "sourceAgency": "臺北市政府人事處"
+        "sourceAgency": "臺北市政府人事處",
+        "raw": {
+          "民國年": "114",
+          "月": "10",
+          "日": "21",
+          "天然災害名稱": "1020豪雨",
+          "臺北市停止上班上課情形": "10月21日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、臺北市士林區雙溪國民小學停止上班、停止上課。"
+        }
       }
     ],
     "notableMultiDayEvents": [
@@ -69699,5 +69821,5 @@
       }
     ]
   },
-  "dengueRecordCount": 254
+  "dengueRecordCount": 263
 }

@@ -1,11 +1,32 @@
 {
-  "inputRows": 123,
-  "outputRows": 123,
-  "fileSize": 9542,
+  "inputRows": 128,
+  "outputRows": 128,
+  "fileSize": 9843,
   "encoding": "UTF-8-SIG with Big5 fallback",
   "dateParseWarnings": [],
   "invalidNumberExamples": [],
   "duplicateRows": 0,
   "duplicateExamples": [],
-  "mixedOrUnclearExamples": []
+  "mixedOrUnclearExamples": [],
+  "sourceEdition": {
+    "key": "disaster-suspensions-refresh",
+    "datasetId": "83b013c2-35f3-4470-98d7-03dd68a372cb",
+    "resourceId": "7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+    "title": "臺北市歷次天然災害停止上班上課訊息",
+    "resourceTitle": "臺北市歷次天然災害停止上班上課訊息",
+    "publisher": "臺北市政府人事處",
+    "catalogueUrl": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
+    "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+    "encoding": "UTF-8",
+    "resourceUpdatedAt": "2026-10-29 09:48:28",
+    "catalogueUpdatedAt": "2026-11-24 10:32:55",
+    "coverageStart": "1998-10-16",
+    "coverageEnd": "2026-10-24",
+    "originalFilename": "臺北市歷次天然災害停止上班上課訊息1151024.csv",
+    "license": "依政府資料開放授權條款-第1版",
+    "acquiredAt": "2026-12-03T06:05:17.834Z",
+    "path": "data/raw/dashboard-update-2026-12/disaster-suspensions-refresh/7a0b00b7-988e-4a45-9f4b-c1f910fea57c.csv",
+    "bytes": 9843,
+    "sha256": "17374d0331f207ea4d7c9d41fbb2fe16a7708a4ecc2fc0b4f6a0b554d407e9eb"
+  }
 }

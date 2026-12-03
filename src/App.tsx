@@ -46,6 +46,7 @@ const FireRescueAccessPolicyDashboard = lazy(() => import('./FireRescueAccessPol
 const CivicExplorer = lazy(() => import('./CivicExplorer'));
 const BridgePolicyDashboard = lazy(() => import('./BridgePolicyDashboard'));
 const BridgeInspectionMaintenance = lazy(() => import('./BridgeInspectionMaintenance'));
+const DashboardAdditions = lazy(() => import('./DashboardAdditions'));
 import type {
   AedLocation,
   AirRaidShelter,
@@ -1056,6 +1057,9 @@ function App() {
       {activeTab === 'motorcycle' && <BicycleTheftRecords data={data} language={language} mode="motorcycle" />}
       {activeTab === 'streetSnatch' && <BicycleTheftRecords data={data} language={language} mode="streetSnatch" />}
       {activeTab === 'policeCctv' && <PoliceCctvInstallationLocations data={data} language={language} />}
+      {activeTab === 'hospitalBeds' && <Suspense fallback={<p role="status">{language === 'zh' ? '載入…' : 'Loading…'}</p>}><DashboardAdditions dataset="hospital-beds" language={language} /></Suspense>}
+      {activeTab === 'monthlyFireStatistics' && <Suspense fallback={<p role="status">{language === 'zh' ? '載入…' : 'Loading…'}</p>}><DashboardAdditions dataset="monthly-fire-statistics" language={language} /></Suspense>}
+      {activeTab === 'monthlyAirQuality' && <Suspense fallback={<p role="status">{language === 'zh' ? '載入…' : 'Loading…'}</p>}><DashboardAdditions dataset="monthly-air-quality" language={language} /></Suspense>}
       {activeTab === 'smartTrafficEnforcement' && <SmartTrafficEnforcementEquipment data={data} language={language} />}
       {activeTab === 'vehicleTowing' && <VehicleTowingTopRoadSections data={data} language={language} />}
       {activeTab === 'doubleParking' && <Suspense fallback={<p role="status">{language === 'zh' ? '載入…' : 'Loading…'}</p>}><DoubleParkingEnforcementTopIntersections records={data.doubleParkingEnforcementTopIntersections} language={language} /></Suspense>}

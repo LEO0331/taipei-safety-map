@@ -1,11 +1,32 @@
 {
-  "totalRecords": 123,
-  "uniqueDisasterNameCount": 56,
-  "eventGroupCount": 65,
+  "sourceEdition": {
+    "key": "disaster-suspensions-refresh",
+    "datasetId": "83b013c2-35f3-4470-98d7-03dd68a372cb",
+    "resourceId": "7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+    "title": "臺北市歷次天然災害停止上班上課訊息",
+    "resourceTitle": "臺北市歷次天然災害停止上班上課訊息",
+    "publisher": "臺北市政府人事處",
+    "catalogueUrl": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
+    "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+    "encoding": "UTF-8",
+    "resourceUpdatedAt": "2026-10-29 09:48:28",
+    "catalogueUpdatedAt": "2026-11-24 10:32:55",
+    "coverageStart": "1998-10-16",
+    "coverageEnd": "2026-10-24",
+    "originalFilename": "臺北市歷次天然災害停止上班上課訊息1151024.csv",
+    "license": "依政府資料開放授權條款-第1版",
+    "acquiredAt": "2026-12-03T06:05:17.834Z",
+    "path": "data/raw/dashboard-update-2026-12/disaster-suspensions-refresh/7a0b00b7-988e-4a45-9f4b-c1f910fea57c.csv",
+    "bytes": 9843,
+    "sha256": "17374d0331f207ea4d7c9d41fbb2fe16a7708a4ecc2fc0b4f6a0b554d407e9eb"
+  },
+  "totalRecords": 128,
+  "uniqueDisasterNameCount": 58,
+  "eventGroupCount": 67,
   "minDate": "1998-10-16",
-  "maxDate": "2025-11-12",
+  "maxDate": "2026-10-24",
   "minYear": 1998,
-  "maxYear": 2025,
+  "maxYear": 2026,
   "byYear": [
     {
       "year": 1998,
@@ -222,6 +243,14 @@
       "citywideFullSuspensionCount": 0,
       "normalWorkSchoolCount": 2,
       "localExceptionCount": 4
+    },
+    {
+      "year": 2026,
+      "recordCount": 5,
+      "eventGroupCount": 2,
+      "citywideFullSuspensionCount": 3,
+      "normalWorkSchoolCount": 1,
+      "localExceptionCount": 0
     }
   ],
   "byMonth": [
@@ -239,7 +268,7 @@
     },
     {
       "month": 7,
-      "recordCount": 24
+      "recordCount": 27
     },
     {
       "month": 8,
@@ -251,7 +280,7 @@
     },
     {
       "month": 10,
-      "recordCount": 17
+      "recordCount": 19
     },
     {
       "month": 11,
@@ -261,8 +290,8 @@
   "byDisasterType": [
     {
       "disasterType": "typhoon",
-      "count": 113,
-      "eventGroupCount": 58
+      "count": 118,
+      "eventGroupCount": 60
     },
     {
       "disasterType": "earthquake",
@@ -283,7 +312,7 @@
   "byDecisionCategory": [
     {
       "decisionCategory": "citywide_full_suspension",
-      "count": 35
+      "count": 38
     },
     {
       "decisionCategory": "school_only_suspension",
@@ -299,7 +328,7 @@
     },
     {
       "decisionCategory": "standard_met",
-      "count": 15
+      "count": 16
     },
     {
       "decisionCategory": "normal_with_local_exceptions",
@@ -311,7 +340,7 @@
     },
     {
       "decisionCategory": "normal_work_school",
-      "count": 32
+      "count": 33
     }
   ],
   "byDisasterName": [
@@ -463,6 +492,13 @@
       "lastDate": "2025-10-23"
     },
     {
+      "disasterName": "巴威颱風",
+      "disasterType": "typhoon",
+      "count": 3,
+      "firstDate": "2026-07-10",
+      "lastDate": "2026-07-12"
+    },
+    {
       "disasterName": "碧利斯颱風",
       "disasterType": "typhoon",
       "count": 2,
@@ -596,6 +632,13 @@
       "lastDate": "2023-08-04"
     },
     {
+      "disasterName": "薔琵颱風",
+      "disasterType": "typhoon",
+      "count": 2,
+      "firstDate": "2026-10-23",
+      "lastDate": "2026-10-24"
+    },
+    {
       "disasterName": "瑞伯颱風",
       "disasterType": "typhoon",
       "count": 1,
@@ -720,6 +763,219 @@
   ],
   "latestRecords": [
     {
+      "id": "natural-disaster-suspension-128",
+      "module": "natural_disaster_work_school_suspension_records",
+      "rocYear": 115,
+      "year": 2026,
+      "month": 10,
+      "day": 24,
+      "date": "2026-10-24",
+      "dateDisplay": "2026-10-24",
+      "monthKey": "2026-10",
+      "quarter": "2026-Q4",
+      "disasterName": "薔琵颱風",
+      "disasterNameNormalized": "薔琵颱風",
+      "disasterType": "typhoon",
+      "suspensionMessageRaw": "10月24日已達停止上班及上課標準。",
+      "decisionCategory": "standard_met",
+      "workSuspensionStatus": "standard_met",
+      "schoolSuspensionStatus": "standard_met",
+      "isCitywide": false,
+      "isPartialDay": false,
+      "hasLocalException": false,
+      "hasSchoolOnlyException": false,
+      "hasMountainAreaException": false,
+      "hasNormalWorkSchool": false,
+      "hasSuspension": true,
+      "messageKeywordTags": [
+        "work_suspension",
+        "school_suspension",
+        "standard_met"
+      ],
+      "mentionedDistricts": [],
+      "mentionedSchoolsOrAreas": [],
+      "eventGroupKey": "2026-薔琵颱風",
+      "source": "臺北市歷次天然災害停止上班上課訊息",
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "115",
+        "月": "10",
+        "日": "24",
+        "天然災害名稱": "薔琵颱風",
+        "臺北市停止上班上課情形": "10月24日已達停止上班及上課標準。"
+      }
+    },
+    {
+      "id": "natural-disaster-suspension-127",
+      "module": "natural_disaster_work_school_suspension_records",
+      "rocYear": 115,
+      "year": 2026,
+      "month": 10,
+      "day": 23,
+      "date": "2026-10-23",
+      "dateDisplay": "2026-10-23",
+      "monthKey": "2026-10",
+      "quarter": "2026-Q4",
+      "disasterName": "薔琵颱風",
+      "disasterNameNormalized": "薔琵颱風",
+      "disasterType": "typhoon",
+      "suspensionMessageRaw": "10月23日停止上班及上課。",
+      "decisionCategory": "citywide_full_suspension",
+      "workSuspensionStatus": "suspended",
+      "schoolSuspensionStatus": "suspended",
+      "isCitywide": true,
+      "isPartialDay": false,
+      "hasLocalException": false,
+      "hasSchoolOnlyException": false,
+      "hasMountainAreaException": false,
+      "hasNormalWorkSchool": false,
+      "hasSuspension": true,
+      "messageKeywordTags": [
+        "work_suspension",
+        "school_suspension",
+        "citywide"
+      ],
+      "mentionedDistricts": [],
+      "mentionedSchoolsOrAreas": [],
+      "eventGroupKey": "2026-薔琵颱風",
+      "source": "臺北市歷次天然災害停止上班上課訊息",
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "115",
+        "月": "10",
+        "日": "23",
+        "天然災害名稱": "薔琵颱風",
+        "臺北市停止上班上課情形": "10月23日停止上班及上課。"
+      }
+    },
+    {
+      "id": "natural-disaster-suspension-126",
+      "module": "natural_disaster_work_school_suspension_records",
+      "rocYear": 115,
+      "year": 2026,
+      "month": 7,
+      "day": 12,
+      "date": "2026-07-12",
+      "dateDisplay": "2026-07-12",
+      "monthKey": "2026-07",
+      "quarter": "2026-Q3",
+      "disasterName": "巴威颱風",
+      "disasterNameNormalized": "巴威颱風",
+      "disasterType": "typhoon",
+      "suspensionMessageRaw": "7月12日照常上班及上課。",
+      "decisionCategory": "normal_work_school",
+      "workSuspensionStatus": "normal",
+      "schoolSuspensionStatus": "normal",
+      "isCitywide": false,
+      "isPartialDay": false,
+      "hasLocalException": false,
+      "hasSchoolOnlyException": false,
+      "hasMountainAreaException": false,
+      "hasNormalWorkSchool": true,
+      "hasSuspension": false,
+      "messageKeywordTags": [
+        "normal"
+      ],
+      "mentionedDistricts": [],
+      "mentionedSchoolsOrAreas": [],
+      "eventGroupKey": "2026-巴威颱風",
+      "source": "臺北市歷次天然災害停止上班上課訊息",
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "115",
+        "月": "7",
+        "日": "12",
+        "天然災害名稱": "巴威颱風",
+        "臺北市停止上班上課情形": "7月12日照常上班及上課。"
+      }
+    },
+    {
+      "id": "natural-disaster-suspension-125",
+      "module": "natural_disaster_work_school_suspension_records",
+      "rocYear": 115,
+      "year": 2026,
+      "month": 7,
+      "day": 11,
+      "date": "2026-07-11",
+      "dateDisplay": "2026-07-11",
+      "monthKey": "2026-07",
+      "quarter": "2026-Q3",
+      "disasterName": "巴威颱風",
+      "disasterNameNormalized": "巴威颱風",
+      "disasterType": "typhoon",
+      "suspensionMessageRaw": "7月11日停止上班及上課。",
+      "decisionCategory": "citywide_full_suspension",
+      "workSuspensionStatus": "suspended",
+      "schoolSuspensionStatus": "suspended",
+      "isCitywide": true,
+      "isPartialDay": false,
+      "hasLocalException": false,
+      "hasSchoolOnlyException": false,
+      "hasMountainAreaException": false,
+      "hasNormalWorkSchool": false,
+      "hasSuspension": true,
+      "messageKeywordTags": [
+        "work_suspension",
+        "school_suspension",
+        "citywide"
+      ],
+      "mentionedDistricts": [],
+      "mentionedSchoolsOrAreas": [],
+      "eventGroupKey": "2026-巴威颱風",
+      "source": "臺北市歷次天然災害停止上班上課訊息",
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "115",
+        "月": "7",
+        "日": "11",
+        "天然災害名稱": "巴威颱風",
+        "臺北市停止上班上課情形": "7月11日停止上班及上課。"
+      }
+    },
+    {
+      "id": "natural-disaster-suspension-124",
+      "module": "natural_disaster_work_school_suspension_records",
+      "rocYear": 115,
+      "year": 2026,
+      "month": 7,
+      "day": 10,
+      "date": "2026-07-10",
+      "dateDisplay": "2026-07-10",
+      "monthKey": "2026-07",
+      "quarter": "2026-Q3",
+      "disasterName": "巴威颱風",
+      "disasterNameNormalized": "巴威颱風",
+      "disasterType": "typhoon",
+      "suspensionMessageRaw": "7月10日停止上班及上課。",
+      "decisionCategory": "citywide_full_suspension",
+      "workSuspensionStatus": "suspended",
+      "schoolSuspensionStatus": "suspended",
+      "isCitywide": true,
+      "isPartialDay": false,
+      "hasLocalException": false,
+      "hasSchoolOnlyException": false,
+      "hasMountainAreaException": false,
+      "hasNormalWorkSchool": false,
+      "hasSuspension": true,
+      "messageKeywordTags": [
+        "work_suspension",
+        "school_suspension",
+        "citywide"
+      ],
+      "mentionedDistricts": [],
+      "mentionedSchoolsOrAreas": [],
+      "eventGroupKey": "2026-巴威颱風",
+      "source": "臺北市歷次天然災害停止上班上課訊息",
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "115",
+        "月": "7",
+        "日": "10",
+        "天然災害名稱": "巴威颱風",
+        "臺北市停止上班上課情形": "7月10日停止上班及上課。"
+      }
+    },
+    {
       "id": "natural-disaster-suspension-123",
       "module": "natural_disaster_work_school_suspension_records",
       "rocYear": 114,
@@ -751,7 +1007,14 @@
       "mentionedSchoolsOrAreas": [],
       "eventGroupKey": "2025-鳳凰颱風",
       "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "114",
+        "月": "11",
+        "日": "12",
+        "天然災害名稱": "鳳凰颱風",
+        "臺北市停止上班上課情形": "11月12日照常上班及上課。"
+      }
     },
     {
       "id": "natural-disaster-suspension-122",
@@ -804,7 +1067,14 @@
       ],
       "eventGroupKey": "2025-鳳凰颱風",
       "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "114",
+        "月": "11",
+        "日": "11",
+        "天然災害名稱": "鳳凰颱風",
+        "臺北市停止上班上課情形": "11月11日照常上班及上課。臺北市士林區永福里、新安里、陽明里、公館里、菁山里、平等里、溪山里、翠山里及臺北市北投區湖田里、湖山里、大屯里、泉源里停止上班、停止上課。"
+      }
     },
     {
       "id": "natural-disaster-suspension-121",
@@ -846,7 +1116,14 @@
       ],
       "eventGroupKey": "2025-1020豪雨",
       "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "114",
+        "月": "10",
+        "日": "23",
+        "天然災害名稱": "1020豪雨",
+        "臺北市停止上班上課情形": "10月23日照常上班及上課。臺北市士林區陽明山國民小學停止上班、停止上課。"
+      }
     },
     {
       "id": "natural-disaster-suspension-120",
@@ -891,7 +1168,14 @@
       ],
       "eventGroupKey": "2025-1020豪雨",
       "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "114",
+        "月": "10",
+        "日": "22",
+        "天然災害名稱": "1020豪雨",
+        "臺北市停止上班上課情形": "10月22日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、台北復臨美國學校停止上班、停止上課。"
+      }
     },
     {
       "id": "natural-disaster-suspension-119",
@@ -937,198 +1221,14 @@
       ],
       "eventGroupKey": "2025-1020豪雨",
       "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
-    },
-    {
-      "id": "natural-disaster-suspension-118",
-      "module": "natural_disaster_work_school_suspension_records",
-      "rocYear": 114,
-      "year": 2025,
-      "month": 7,
-      "day": 7,
-      "date": "2025-07-07",
-      "dateDisplay": "2025-07-07",
-      "monthKey": "2025-07",
-      "quarter": "2025-Q3",
-      "disasterName": "丹娜絲颱風",
-      "disasterNameNormalized": "丹娜絲颱風",
-      "disasterType": "typhoon",
-      "suspensionMessageRaw": "7月7日照常上班及上課。",
-      "decisionCategory": "normal_work_school",
-      "workSuspensionStatus": "normal",
-      "schoolSuspensionStatus": "normal",
-      "isCitywide": false,
-      "isPartialDay": false,
-      "hasLocalException": false,
-      "hasSchoolOnlyException": false,
-      "hasMountainAreaException": false,
-      "hasNormalWorkSchool": true,
-      "hasSuspension": false,
-      "messageKeywordTags": [
-        "normal"
-      ],
-      "mentionedDistricts": [],
-      "mentionedSchoolsOrAreas": [],
-      "eventGroupKey": "2025-丹娜絲颱風",
-      "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
-    },
-    {
-      "id": "natural-disaster-suspension-117",
-      "module": "natural_disaster_work_school_suspension_records",
-      "rocYear": 114,
-      "year": 2025,
-      "month": 7,
-      "day": 6,
-      "date": "2025-07-06",
-      "dateDisplay": "2025-07-06",
-      "monthKey": "2025-07",
-      "quarter": "2025-Q3",
-      "disasterName": "丹娜絲颱風",
-      "disasterNameNormalized": "丹娜絲颱風",
-      "disasterType": "typhoon",
-      "suspensionMessageRaw": "7月6日未達停止上班及上課標準。",
-      "decisionCategory": "standard_not_met",
-      "workSuspensionStatus": "standard_not_met",
-      "schoolSuspensionStatus": "standard_not_met",
-      "isCitywide": false,
-      "isPartialDay": false,
-      "hasLocalException": false,
-      "hasSchoolOnlyException": false,
-      "hasMountainAreaException": false,
-      "hasNormalWorkSchool": false,
-      "hasSuspension": true,
-      "messageKeywordTags": [
-        "work_suspension",
-        "school_suspension",
-        "standard_not_met"
-      ],
-      "mentionedDistricts": [],
-      "mentionedSchoolsOrAreas": [],
-      "eventGroupKey": "2025-丹娜絲颱風",
-      "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
-    },
-    {
-      "id": "natural-disaster-suspension-116",
-      "module": "natural_disaster_work_school_suspension_records",
-      "rocYear": 113,
-      "year": 2024,
-      "month": 11,
-      "day": 1,
-      "date": "2024-11-01",
-      "dateDisplay": "2024-11-01",
-      "monthKey": "2024-11",
-      "quarter": "2024-Q4",
-      "disasterName": "康芮颱風",
-      "disasterNameNormalized": "康芮颱風",
-      "disasterType": "typhoon",
-      "suspensionMessageRaw": "11月1日照常上班及上課。臺北市私立立人國際國民中小學 （小學部）停止上班、停止上課。臺北市指南實驗國民小學附設幼兒園照常上班、停止上課。",
-      "decisionCategory": "normal_with_local_exceptions",
-      "workSuspensionStatus": "local_exception",
-      "schoolSuspensionStatus": "local_exception",
-      "isCitywide": false,
-      "isPartialDay": false,
-      "hasLocalException": true,
-      "hasSchoolOnlyException": false,
-      "hasMountainAreaException": false,
-      "hasNormalWorkSchool": true,
-      "hasSuspension": true,
-      "messageKeywordTags": [
-        "work_suspension",
-        "school_suspension",
-        "normal",
-        "local_area"
-      ],
-      "mentionedDistricts": [],
-      "mentionedSchoolsOrAreas": [
-        "臺北市指南實驗國民小學"
-      ],
-      "eventGroupKey": "2024-康芮颱風",
-      "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
-    },
-    {
-      "id": "natural-disaster-suspension-115",
-      "module": "natural_disaster_work_school_suspension_records",
-      "rocYear": 113,
-      "year": 2024,
-      "month": 10,
-      "day": 31,
-      "date": "2024-10-31",
-      "dateDisplay": "2024-10-31",
-      "monthKey": "2024-10",
-      "quarter": "2024-Q4",
-      "disasterName": "康芮颱風",
-      "disasterNameNormalized": "康芮颱風",
-      "disasterType": "typhoon",
-      "suspensionMessageRaw": "10月31日停止上班及上課。",
-      "decisionCategory": "citywide_full_suspension",
-      "workSuspensionStatus": "suspended",
-      "schoolSuspensionStatus": "suspended",
-      "isCitywide": true,
-      "isPartialDay": false,
-      "hasLocalException": false,
-      "hasSchoolOnlyException": false,
-      "hasMountainAreaException": false,
-      "hasNormalWorkSchool": false,
-      "hasSuspension": true,
-      "messageKeywordTags": [
-        "work_suspension",
-        "school_suspension",
-        "citywide"
-      ],
-      "mentionedDistricts": [],
-      "mentionedSchoolsOrAreas": [],
-      "eventGroupKey": "2024-康芮颱風",
-      "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
-    },
-    {
-      "id": "natural-disaster-suspension-114",
-      "module": "natural_disaster_work_school_suspension_records",
-      "rocYear": 113,
-      "year": 2024,
-      "month": 10,
-      "day": 25,
-      "date": "2024-10-25",
-      "dateDisplay": "2024-10-25",
-      "monthKey": "2024-10",
-      "quarter": "2024-Q4",
-      "disasterName": "1023豪雨",
-      "disasterNameNormalized": "1023豪雨",
-      "disasterType": "heavy_rain",
-      "suspensionMessageRaw": "10月25日照常上班及上課。臺北市北投區湖田里、臺北市士林區陽明山國民小學、臺北市湖田實驗國民小學、臺北市立格致國民中學、臺北市華岡藝術學校停止上班、停止上課。",
-      "decisionCategory": "normal_with_local_exceptions",
-      "workSuspensionStatus": "local_exception",
-      "schoolSuspensionStatus": "local_exception",
-      "isCitywide": false,
-      "isPartialDay": false,
-      "hasLocalException": true,
-      "hasSchoolOnlyException": false,
-      "hasMountainAreaException": true,
-      "hasNormalWorkSchool": true,
-      "hasSuspension": true,
-      "messageKeywordTags": [
-        "work_suspension",
-        "school_suspension",
-        "normal",
-        "local_area",
-        "mountain_area"
-      ],
-      "mentionedDistricts": [
-        "士林區",
-        "北投區"
-      ],
-      "mentionedSchoolsOrAreas": [
-        "臺北市北投區湖田里",
-        "臺北市士林區陽明山國民小學",
-        "臺北市湖田實驗國民小學",
-        "臺北市立格致國民中學"
-      ],
-      "eventGroupKey": "2024-1023豪雨",
-      "source": "臺北市歷次天然災害停止上班上課訊息",
-      "sourceAgency": "臺北市政府人事處"
+      "sourceAgency": "臺北市政府人事處",
+      "raw": {
+        "民國年": "114",
+        "月": "10",
+        "日": "21",
+        "天然災害名稱": "1020豪雨",
+        "臺北市停止上班上課情形": "10月21日照常上班及上課。臺北市湖田實驗國民小學、臺北市士林區陽明山國民小學、臺北市士林區平等國民小學、臺北市溪山實驗國民小學、臺北市士林區雙溪國民小學停止上班、停止上課。"
+      }
     }
   ],
   "notableMultiDayEvents": [
