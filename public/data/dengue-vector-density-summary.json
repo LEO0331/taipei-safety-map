@@ -1,55 +1,59 @@
 {
-  "latestSurveyMonth": "2026-05",
-  "totalRecords": 254,
-  "surveyedHouseholds": 15051,
-  "positiveHouseholds": 153,
-  "inspectedContainersTotal": 3019,
-  "positiveContainersTotal": 194,
+  "latestSurveyMonth": "2026-10",
+  "totalRecords": 263,
+  "surveyedHouseholds": 14670,
+  "positiveHouseholds": 107,
+  "inspectedContainersTotal": 2850,
+  "positiveContainersTotal": 111,
   "bySurveyType": {
-    "住宅": 203,
-    "學校": 26,
-    "其他": 6,
-    "菜園": 10,
-    "市場": 4,
+    "住宅": 208,
+    "其他": 11,
+    "菜園": 5,
+    "市場": 15,
+    "機關": 15,
     "公園": 4,
-    "機關": 1
+    "學校": 4,
+    "山區": 1
   },
   "districtSummaries": [
     {
       "district": "中正區",
       "latitude": 25.0324,
       "longitude": 121.5199,
-      "recordCount": 28,
-      "surveyedHouseholds": 1697,
-      "positiveHouseholds": 4,
-      "inspectedContainersTotal": 162,
-      "positiveContainersTotal": 5,
-      "averageBreteauIndex": 0.32142857142857145,
-      "maxBreteauIndex": 4,
-      "maxBreteauLevel": 1,
+      "recordCount": 46,
+      "surveyedHouseholds": 1494,
+      "positiveHouseholds": 1,
+      "inspectedContainersTotal": 247,
+      "positiveContainersTotal": 1,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
+      "averageContainerIndex": 1.5,
+      "maxContainerIndex": 33,
+      "maxContainerLevel": 8,
       "topVillagesByBreteauIndex": [
         {
-          "village": "新營里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "螢圃里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "永功里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "螢雪里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "幸市里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "龍福里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "水源里",
-          "breteauIndex": 1,
-          "breteauLevel": 1
+          "village": "梅花里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "文祥里",
+          "village": "網溪里",
           "breteauIndex": 0,
           "breteauLevel": 0
         }
@@ -57,7 +61,23 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 28
+          "count": 24
+        },
+        {
+          "surveyType": "市場",
+          "count": 11
+        },
+        {
+          "surveyType": "機關",
+          "count": 6
+        },
+        {
+          "surveyType": "其他",
+          "count": 3
+        },
+        {
+          "surveyType": "公園",
+          "count": 2
         }
       ]
     },
@@ -65,52 +85,45 @@
       "district": "大同區",
       "latitude": 25.0634,
       "longitude": 121.513,
-      "recordCount": 22,
-      "surveyedHouseholds": 1022,
-      "positiveHouseholds": 8,
-      "inspectedContainersTotal": 188,
-      "positiveContainersTotal": 8,
-      "averageBreteauIndex": 0.8888888888888888,
-      "maxBreteauIndex": 4,
+      "recordCount": 18,
+      "surveyedHouseholds": 936,
+      "positiveHouseholds": 1,
+      "inspectedContainersTotal": 114,
+      "positiveContainersTotal": 1,
+      "averageBreteauIndex": 0.1111111111111111,
+      "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "重慶里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "鄰江里",
+          "village": "玉泉里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "老師里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "國順里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "國慶里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
           "village": "保安里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "揚雅里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "至聖里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
           "count": 18
-        },
-        {
-          "surveyType": "市場",
-          "count": 4
         }
       ]
     },
@@ -118,17 +131,17 @@
       "district": "中山區",
       "latitude": 25.0642,
       "longitude": 121.5335,
-      "recordCount": 14,
-      "surveyedHouseholds": 980,
-      "positiveHouseholds": 16,
-      "inspectedContainersTotal": 282,
-      "positiveContainersTotal": 16,
-      "averageBreteauIndex": 1.5714285714285714,
+      "recordCount": 21,
+      "surveyedHouseholds": 1114,
+      "positiveHouseholds": 9,
+      "inspectedContainersTotal": 150,
+      "positiveContainersTotal": 9,
+      "averageBreteauIndex": 0.5238095238095238,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
       "topVillagesByBreteauIndex": [
         {
-          "village": "正義里",
+          "village": "行仁里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
@@ -138,25 +151,25 @@
           "breteauLevel": 1
         },
         {
-          "village": "興亞里",
-          "breteauIndex": 3,
+          "village": "北安里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         },
         {
-          "village": "金泰里",
-          "breteauIndex": 3,
+          "village": "朱馥里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         },
         {
-          "village": "新庄里",
-          "breteauIndex": 3,
+          "village": "集英里",
+          "breteauIndex": 1,
           "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 14
+          "count": 21
         }
       ]
     },
@@ -164,25 +177,30 @@
       "district": "松山區",
       "latitude": 25.0497,
       "longitude": 121.5778,
-      "recordCount": 21,
-      "surveyedHouseholds": 684,
-      "positiveHouseholds": 1,
-      "inspectedContainersTotal": 123,
-      "positiveContainersTotal": 1,
-      "averageBreteauIndex": 0.25,
-      "maxBreteauIndex": 3,
-      "maxBreteauLevel": 1,
+      "recordCount": 19,
+      "surveyedHouseholds": 927,
+      "positiveHouseholds": 0,
+      "inspectedContainersTotal": 96,
+      "positiveContainersTotal": 0,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
       "averageContainerIndex": 0,
       "maxContainerIndex": 0,
       "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "敦化里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
+          "village": "民福里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "民有里",
+          "village": "三民里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "東勢里",
           "breteauIndex": 0,
           "breteauLevel": 0
         },
@@ -192,12 +210,7 @@
           "breteauLevel": 0
         },
         {
-          "village": "莊敬里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
-        },
-        {
-          "village": "安平里",
+          "village": "介壽里",
           "breteauIndex": 0,
           "breteauLevel": 0
         }
@@ -205,22 +218,22 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 12
+          "count": 11
         },
         {
           "surveyType": "學校",
           "count": 3
         },
         {
-          "surveyType": "菜園",
-          "count": 3
-        },
-        {
-          "surveyType": "其他",
+          "surveyType": "機關",
           "count": 2
         },
         {
-          "surveyType": "機關",
+          "surveyType": "菜園",
+          "count": 2
+        },
+        {
+          "surveyType": "公園",
           "count": 1
         }
       ]
@@ -229,58 +242,12 @@
       "district": "大安區",
       "latitude": 25.0268,
       "longitude": 121.543,
-      "recordCount": 33,
-      "surveyedHouseholds": 1857,
-      "positiveHouseholds": 44,
-      "inspectedContainersTotal": 297,
-      "positiveContainersTotal": 50,
-      "averageBreteauIndex": 2.5454545454545454,
-      "maxBreteauIndex": 7,
-      "maxBreteauLevel": 2,
-      "topVillagesByBreteauIndex": [
-        {
-          "village": "和安里",
-          "breteauIndex": 7,
-          "breteauLevel": 2
-        },
-        {
-          "village": "群英里",
-          "breteauIndex": 7,
-          "breteauLevel": 2
-        },
-        {
-          "village": "錦泰里",
-          "breteauIndex": 6,
-          "breteauLevel": 2
-        },
-        {
-          "village": "大學里",
-          "breteauIndex": 5,
-          "breteauLevel": 2
-        },
-        {
-          "village": "昌隆里",
-          "breteauIndex": 5,
-          "breteauLevel": 2
-        }
-      ],
-      "bySurveyType": [
-        {
-          "surveyType": "住宅",
-          "count": 33
-        }
-      ]
-    },
-    {
-      "district": "萬華區",
-      "latitude": 25.033,
-      "longitude": 121.497,
-      "recordCount": 13,
-      "surveyedHouseholds": 601,
-      "positiveHouseholds": 12,
-      "inspectedContainersTotal": 387,
-      "positiveContainersTotal": 12,
-      "averageBreteauIndex": 2,
+      "recordCount": 27,
+      "surveyedHouseholds": 545,
+      "positiveHouseholds": 4,
+      "inspectedContainersTotal": 133,
+      "positiveContainersTotal": 4,
+      "averageBreteauIndex": 0.6363636363636364,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
       "averageContainerIndex": 0,
@@ -288,35 +255,100 @@
       "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "糖廍里",
+          "village": "芳和里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "日善里",
-          "breteauIndex": 4,
+          "village": "臨江里",
+          "breteauIndex": 3,
           "breteauLevel": 1
         },
         {
-          "village": "全德里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "通化里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "保德里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
+          "village": "民炤里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         },
         {
-          "village": "雙園里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
+          "village": "龍坡里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 12
+          "count": 11
+        },
+        {
+          "surveyType": "其他",
+          "count": 6
+        },
+        {
+          "surveyType": "機關",
+          "count": 5
+        },
+        {
+          "surveyType": "市場",
+          "count": 4
+        },
+        {
+          "surveyType": "菜園",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "district": "萬華區",
+      "latitude": 25.033,
+      "longitude": 121.497,
+      "recordCount": 16,
+      "surveyedHouseholds": 751,
+      "positiveHouseholds": 0,
+      "inspectedContainersTotal": 262,
+      "positiveContainersTotal": 0,
+      "averageBreteauIndex": 0,
+      "maxBreteauIndex": 0,
+      "maxBreteauLevel": 0,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
+      "topVillagesByBreteauIndex": [
+        {
+          "village": "福星里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "萬壽里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "西門里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "菜園里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        },
+        {
+          "village": "新起里",
+          "breteauIndex": 0,
+          "breteauLevel": 0
+        }
+      ],
+      "bySurveyType": [
+        {
+          "surveyType": "住宅",
+          "count": 15
         },
         {
           "surveyType": "學校",
@@ -328,40 +360,37 @@
       "district": "信義區",
       "latitude": 25.033,
       "longitude": 121.5668,
-      "recordCount": 19,
-      "surveyedHouseholds": 2632,
-      "positiveHouseholds": 12,
-      "inspectedContainersTotal": 506,
-      "positiveContainersTotal": 12,
-      "averageBreteauIndex": 0.5555555555555556,
+      "recordCount": 16,
+      "surveyedHouseholds": 2177,
+      "positiveHouseholds": 14,
+      "inspectedContainersTotal": 266,
+      "positiveContainersTotal": 14,
+      "averageBreteauIndex": 0.75,
       "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
-        {
-          "village": "三犁里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
-        },
         {
           "village": "興隆里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "六合里",
+          "village": "富台里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "中行里",
+          "village": "惠安里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "泰和里",
+          "village": "松隆里",
+          "breteauIndex": 1,
+          "breteauLevel": 1
+        },
+        {
+          "village": "國業里",
           "breteauIndex": 1,
           "breteauLevel": 1
         }
@@ -369,11 +398,7 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 18
-        },
-        {
-          "surveyType": "其他",
-          "count": 1
+          "count": 16
         }
       ]
     },
@@ -381,56 +406,45 @@
       "district": "士林區",
       "latitude": 25.095,
       "longitude": 121.5246,
-      "recordCount": 33,
-      "surveyedHouseholds": 1630,
-      "positiveHouseholds": 4,
-      "inspectedContainersTotal": 207,
-      "positiveContainersTotal": 4,
-      "averageBreteauIndex": 0.25,
+      "recordCount": 30,
+      "surveyedHouseholds": 1624,
+      "positiveHouseholds": 5,
+      "inspectedContainersTotal": 292,
+      "positiveContainersTotal": 5,
+      "averageBreteauIndex": 0.3333333333333333,
       "maxBreteauIndex": 2,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
-        {
-          "village": "蘭興里",
-          "breteauIndex": 2,
-          "breteauLevel": 1
-        },
         {
           "village": "福安里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "新安里",
+          "village": "福佳里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "舊佳里",
-          "breteauIndex": 1,
+          "village": "富光里",
+          "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "岩山里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
+          "village": "翠山里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        },
+        {
+          "village": "菁山里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 28
-        },
-        {
-          "surveyType": "公園",
-          "count": 4
-        },
-        {
-          "surveyType": "菜園",
-          "count": 1
+          "count": 30
         }
       ]
     },
@@ -438,40 +452,40 @@
       "district": "北投區",
       "latitude": 25.131,
       "longitude": 121.501,
-      "recordCount": 19,
-      "surveyedHouseholds": 445,
-      "positiveHouseholds": 11,
-      "inspectedContainersTotal": 221,
-      "positiveContainersTotal": 11,
-      "averageBreteauIndex": 2.375,
+      "recordCount": 21,
+      "surveyedHouseholds": 810,
+      "positiveHouseholds": 15,
+      "inspectedContainersTotal": 305,
+      "positiveContainersTotal": 15,
+      "averageBreteauIndex": 1.875,
       "maxBreteauIndex": 4,
       "maxBreteauLevel": 1,
-      "averageContainerIndex": 0.9090909090909091,
-      "maxContainerIndex": 5,
-      "maxContainerLevel": 2,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "文化里",
+          "village": "溫泉里",
           "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "湖田里",
-          "breteauIndex": 3,
+          "village": "中心里",
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
           "village": "湖山里",
-          "breteauIndex": 2,
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "溫泉里",
-          "breteauIndex": 2,
+          "village": "稻香里",
+          "breteauIndex": 4,
           "breteauLevel": 1
         },
         {
-          "village": "大屯里",
+          "village": "林泉里",
           "breteauIndex": 2,
           "breteauLevel": 1
         }
@@ -479,19 +493,19 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 8
-        },
-        {
-          "surveyType": "學校",
-          "count": 6
+          "count": 16
         },
         {
           "surveyType": "其他",
-          "count": 3
+          "count": 2
         },
         {
           "surveyType": "菜園",
           "count": 2
+        },
+        {
+          "surveyType": "公園",
+          "count": 1
         }
       ]
     },
@@ -499,35 +513,51 @@
       "district": "內湖區",
       "latitude": 25.0837,
       "longitude": 121.5924,
-      "recordCount": 17,
-      "surveyedHouseholds": 43,
-      "positiveHouseholds": 8,
-      "inspectedContainersTotal": 194,
-      "positiveContainersTotal": 21,
-      "averageBreteauIndex": 0,
-      "maxBreteauIndex": 0,
-      "maxBreteauLevel": 0,
-      "averageContainerIndex": 9.5,
-      "maxContainerIndex": 33,
-      "maxContainerLevel": 8,
+      "recordCount": 22,
+      "surveyedHouseholds": 1536,
+      "positiveHouseholds": 27,
+      "inspectedContainersTotal": 280,
+      "positiveContainersTotal": 27,
+      "averageBreteauIndex": 1.9047619047619047,
+      "maxBreteauIndex": 4,
+      "maxBreteauLevel": 1,
+      "averageContainerIndex": 0,
+      "maxContainerIndex": 0,
+      "maxContainerLevel": 0,
       "topVillagesByBreteauIndex": [
         {
-          "village": "湖濱里",
-          "breteauIndex": 0,
-          "breteauLevel": 0
+          "village": "港墘里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "湖元里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "寶湖里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "金瑞里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
+        },
+        {
+          "village": "港富里",
+          "breteauIndex": 4,
+          "breteauLevel": 1
         }
       ],
       "bySurveyType": [
         {
-          "surveyType": "學校",
-          "count": 14
-        },
-        {
-          "surveyType": "菜園",
-          "count": 2
-        },
-        {
           "surveyType": "住宅",
+          "count": 21
+        },
+        {
+          "surveyType": "機關",
           "count": 1
         }
       ]
@@ -536,93 +566,37 @@
       "district": "南港區",
       "latitude": 25.0327,
       "longitude": 121.6112,
-      "recordCount": 13,
-      "surveyedHouseholds": 1733,
-      "positiveHouseholds": 19,
-      "inspectedContainersTotal": 276,
-      "positiveContainersTotal": 40,
-      "averageBreteauIndex": 1.8333333333333333,
-      "maxBreteauIndex": 8,
-      "maxBreteauLevel": 2,
-      "averageContainerIndex": 17,
-      "maxContainerIndex": 17,
-      "maxContainerLevel": 5,
+      "recordCount": 8,
+      "surveyedHouseholds": 1116,
+      "positiveHouseholds": 11,
+      "inspectedContainersTotal": 192,
+      "positiveContainersTotal": 14,
+      "averageBreteauIndex": 1.25,
+      "maxBreteauIndex": 3,
+      "maxBreteauLevel": 1,
       "topVillagesByBreteauIndex": [
         {
-          "village": "東新里",
-          "breteauIndex": 8,
-          "breteauLevel": 2
-        },
-        {
-          "village": "百福里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "中研里",
+          "village": "東明里",
           "breteauIndex": 3,
           "breteauLevel": 1
         },
         {
           "village": "鴻福里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        },
-        {
-          "village": "聯成里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        }
-      ],
-      "bySurveyType": [
-        {
-          "surveyType": "住宅",
-          "count": 12
-        },
-        {
-          "surveyType": "菜園",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "district": "文山區",
-      "latitude": 24.9886,
-      "longitude": 121.5736,
-      "recordCount": 22,
-      "surveyedHouseholds": 1727,
-      "positiveHouseholds": 14,
-      "inspectedContainersTotal": 176,
-      "positiveContainersTotal": 14,
-      "averageBreteauIndex": 0.7368421052631579,
-      "maxBreteauIndex": 4,
-      "maxBreteauLevel": 1,
-      "averageContainerIndex": 0,
-      "maxContainerIndex": 0,
-      "maxContainerLevel": 0,
-      "topVillagesByBreteauIndex": [
-        {
-          "village": "樟新里",
-          "breteauIndex": 4,
-          "breteauLevel": 1
-        },
-        {
-          "village": "萬美里",
-          "breteauIndex": 3,
-          "breteauLevel": 1
-        },
-        {
-          "village": "萬芳里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "樟林里",
+          "village": "仁福里",
           "breteauIndex": 2,
           "breteauLevel": 1
         },
         {
-          "village": "興旺里",
+          "village": "玉成里",
+          "breteauIndex": 1,
+          "breteauLevel": 1
+        },
+        {
+          "village": "西新里",
           "breteauIndex": 1,
           "breteauLevel": 1
         }
@@ -630,17 +604,92 @@
       "bySurveyType": [
         {
           "surveyType": "住宅",
-          "count": 19
+          "count": 8
+        }
+      ]
+    },
+    {
+      "district": "文山區",
+      "latitude": 24.9886,
+      "longitude": 121.5736,
+      "recordCount": 19,
+      "surveyedHouseholds": 1640,
+      "positiveHouseholds": 20,
+      "inspectedContainersTotal": 513,
+      "positiveContainersTotal": 21,
+      "averageBreteauIndex": 1.0588235294117647,
+      "maxBreteauIndex": 3,
+      "maxBreteauLevel": 1,
+      "averageContainerIndex": 2.5,
+      "maxContainerIndex": 5,
+      "maxContainerLevel": 2,
+      "topVillagesByBreteauIndex": [
+        {
+          "village": "樟林里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
         },
         {
-          "surveyType": "學校",
-          "count": 2
+          "village": "博嘉里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
         },
         {
-          "surveyType": "菜園",
+          "village": "木新里",
+          "breteauIndex": 3,
+          "breteauLevel": 1
+        },
+        {
+          "village": "興泰里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        },
+        {
+          "village": "萬美里",
+          "breteauIndex": 2,
+          "breteauLevel": 1
+        }
+      ],
+      "bySurveyType": [
+        {
+          "surveyType": "住宅",
+          "count": 17
+        },
+        {
+          "surveyType": "山區",
+          "count": 1
+        },
+        {
+          "surveyType": "機關",
           "count": 1
         }
       ]
     }
-  ]
+  ],
+  "sourceEdition": {
+    "key": "dengue-refresh",
+    "datasetId": "1ec5170f-8507-48ad-ad91-c50cb1493119",
+    "resourceId": "49bba5dd-5e65-4b2b-9417-54507640ab1b",
+    "title": "臺北市登革熱病媒蚊密度調查結果",
+    "resourceTitle": "臺北市115年10月登革熱病媒蚊密度調查結果表",
+    "publisher": "衛生局",
+    "catalogueUrl": "https://data.taipei/dataset/detail?id=1ec5170f-8507-48ad-ad91-c50cb1493119",
+    "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=49bba5dd-5e65-4b2b-9417-54507640ab1b",
+    "encoding": "UTF-8",
+    "resourceUpdatedAt": "2026-11-11 15:22:03",
+    "catalogueUpdatedAt": "2026-11-11 15:22:52",
+    "coverageStart": "2022-01-01",
+    "coverageEnd": "2026-07-16",
+    "originalFilename": "臺北市115年10月登革熱病媒蚊密度調查結果表.csv",
+    "license": "依政府資料開放授權條款-第1版",
+    "acquiredAt": "2026-12-03T06:05:17.378Z",
+    "path": "data/raw/dashboard-update-2026-12/dengue-refresh/49bba5dd-5e65-4b2b-9417-54507640ab1b.csv",
+    "bytes": 19826,
+    "sha256": "44d8a56d558f82a046918d47a5755ca72fdd5e853d26cda80881fc075e4398f4"
+  },
+  "quality": {
+    "dateParseWarnings": 0,
+    "invalidNumericValues": 0,
+    "missingNumericValues": 526
+  }
 }

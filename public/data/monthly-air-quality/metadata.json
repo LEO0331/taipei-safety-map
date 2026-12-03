@@ -1,0 +1,70 @@
+{
+  "kind": "monthly-air-quality",
+  "title": "臺北市環境空氣品質監測結果月報表",
+  "sources": [
+    {
+      "key": "monthly-air-quality",
+      "datasetId": "b31ac1ba-781a-4b8f-aef8-e92c2262abf4",
+      "resourceId": "2382aab0-6814-46bd-99e5-56a65eecace5",
+      "title": "臺北市環境空氣品質監測結果月報表",
+      "resourceTitle": "臺北市環境空氣品質年度每月監測結果數據",
+      "publisher": "臺北市政府環境保護局",
+      "catalogueUrl": "https://data.taipei/dataset/detail?id=b31ac1ba-781a-4b8f-aef8-e92c2262abf4",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=2382aab0-6814-46bd-99e5-56a65eecace5",
+      "encoding": "Big5",
+      "resourceUpdatedAt": "2026-11-03 11:25:21",
+      "catalogueUpdatedAt": "2026-11-24 17:09:54",
+      "coverageStart": "2020-12-01",
+      "coverageEnd": "2026-11-03",
+      "originalFilename": "臺北市環境空氣品質監測結果月報表_11510.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "acquiredAt": "2026-12-03T06:05:16.788Z",
+      "path": "data/raw/dashboard-update-2026-12/monthly-air-quality/2382aab0-6814-46bd-99e5-56a65eecace5.csv",
+      "bytes": 182,
+      "sha256": "3a1d532dfd024c8fca7784a2fef06812b9ea12d4b0efe4b6dbcc75892231c582"
+    }
+  ],
+  "fields": [
+    "年度",
+    "月",
+    "懸浮微粒數值（微克/立方公尺）",
+    "PM2.5數值（微克/立方公尺）",
+    "二氧化硫數值（ppb）",
+    "一氧化碳數值（ppm）",
+    "二氧化氮數值（ppb）",
+    "臭氧數值（ppb）"
+  ],
+  "numericFields": [
+    "懸浮微粒數值（微克/立方公尺）",
+    "PM2.5數值（微克/立方公尺）",
+    "二氧化硫數值（ppb）",
+    "一氧化碳數值（ppm）",
+    "二氧化氮數值（ppb）",
+    "臭氧數值（ppb）"
+  ],
+  "fieldsByTable": {
+    "air": [
+      "懸浮微粒數值（微克/立方公尺）",
+      "PM2.5數值（微克/立方公尺）",
+      "二氧化硫數值（ppb）",
+      "一氧化碳數值（ppm）",
+      "二氧化氮數值（ppb）",
+      "臭氧數值（ppb）"
+    ]
+  },
+  "recordCount": 1,
+  "publishedRecordCount": 1,
+  "reportingMonths": [
+    "2026-10"
+  ],
+  "quality": {
+    "missingNumericValues": 0,
+    "invalidNumericValues": 0,
+    "unpublishedRows": 0
+  },
+  "limitations": [
+    "The retained file contains one October 2026 observation; catalogue coverage is not an available time series.",
+    "Monthly pollutant values have different units. Do not sum pollutants, calculate AQI or infer current exposure or health advice.",
+    "There are no station identifiers or official coordinates; this module has no map."
+  ]
+}

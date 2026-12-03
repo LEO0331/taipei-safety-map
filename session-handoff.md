@@ -1,3 +1,12 @@
+# Current dataset handoff — 2026-12-03
+
+- feat-016 implemented on codex/december-safety-datasets: three new locally served modules plus October dengue and historical suspension refresh. See docs/dashboard-update-2026-12.md and progress.md.
+- Verification: ./init.sh passes, 180 tests; 34 real Edge browser checks including offline reload; 14 generated JSON files reproduce exactly. Retained source custody is data/raw/dashboard-update-2026-12/sources.json.
+- Existing uncommitted CCTV-loading and audit-artifact edits are preserved and excluded from the dataset commit. The existing bundle-size warning remains.
+- Restart with npm run data:fetch:dashboard-update (offline), npm run data:convert:dashboard-update and ./init.sh. Fetch --refresh stages a separate pending edition; it never silently replaces released bytes.
+
+---
+
 # Current closure handoff — 2026-11-03
 
 - Baseline: origin/main 11fb56a170d2d64bde05532cab4585801271d1b4, including merged PR #12. This correction is isolated on codex/safety-cache-and-notices; push only, no new PR, merge or deployment performed. Original checkout preserved clean.

@@ -5,11 +5,18 @@ import type {
   NaturalDisasterSuspensionSummary,
   WorkSchoolSuspensionDecisionCategory,
 } from '../src/types.ts';
-import { convertNaturalDisasterSuspensionRow, readCsv, writeJson } from './shared.ts';
+import { convertNaturalDisasterSuspensionRow, writeJson } from './shared.ts';
+import { readRetainedRefresh, type RefreshSource } from './refreshSafetySources.ts';
 
-const path = process.argv[2] ?? 'data/raw/natural-disaster-work-school-suspension-records/natural-disaster-work-school-suspension-records.csv';
-const rows = await readCsv(path);
-const records = rows.map(convertNaturalDisasterSuspensionRow).sort((a, b) => (a.date ?? '').localeCompare(b.date ?? ''));
+const headers = ['民國年', '月', '日', '天然災害名稱', '臺北市停止上班上課情形'];
+const { path, rows, source } = await readRetainedRefresh('disaster-suspensions-refresh', headers, process.argv[2]);
+const records = rows.map((row, index) => {
+  // Do not allow the shared legacy integer parser to accept decimal or signed date components.
+  const dateFields = ['民國年', '月', '日'];
+  const parsedRow = { ...row };
+  for (const field of dateFields) if (!/^\d+$/.test(row[field].trim())) parsedRow[field] = '';
+  return { ...convertNaturalDisasterSuspensionRow(parsedRow, index), raw: row };
+}).sort((a, b) => (a.date ?? '').localeCompare(b.date ?? ''));
 const byGroup = new Map<string, NaturalDisasterSuspensionEventGroup>();
 const duplicateKeys = new Set<string>();
 const duplicateExamples: string[] = [];
@@ -54,7 +61,8 @@ const byDisasterName = Object.entries(countBy(records, (item) => item.disasterNa
     lastDate: matching.flatMap((item) => (item.date ? [item.date] : [])).sort().at(-1),
   };
 });
-const summary: NaturalDisasterSuspensionSummary = {
+const summary: NaturalDisasterSuspensionSummary & { sourceEdition: RefreshSource | null } = {
+  sourceEdition: source ?? null,
   totalRecords: records.length,
   uniqueDisasterNameCount: new Set(records.flatMap((item) => (item.disasterName ? [item.disasterName] : []))).size,
   eventGroupCount: groups.length,
@@ -118,6 +126,7 @@ await writeJson('public/data/natural-disaster-work-school-suspension-conversion.
   duplicateRows: duplicateExamples.length,
   duplicateExamples,
   mixedOrUnclearExamples: records.filter((item) => item.decisionCategory === 'mixed_or_unclear').slice(0, 10).map((item) => item.suspensionMessageRaw),
+  sourceEdition: source ?? null,
 });
 
 console.log(`Converted ${records.length} natural disaster suspension rows.`);

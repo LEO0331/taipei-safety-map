@@ -5,6 +5,14 @@ const cacheUrl = (path) => new URL(path, self.registration.scope).toString();
 const BUILD_ASSETS = [];
 const APP_SHELL = [cacheUrl(''), cacheUrl('manifest.webmanifest'), cacheUrl('icons/icon.svg'), cacheUrl('THIRD_PARTY_NOTICES.txt')];
 const DATA_FILES = [
+  cacheUrl('data/hospital-beds/records.json'),
+  cacheUrl('data/hospital-beds/metadata.json'),
+  cacheUrl('data/monthly-fire-statistics/records.json'),
+  cacheUrl('data/monthly-fire-statistics/metadata.json'),
+  cacheUrl('data/monthly-air-quality/records.json'),
+  cacheUrl('data/monthly-air-quality/metadata.json'),
+  cacheUrl('data/fire-safety-equipment-inspection-declarations/records.json'),
+  cacheUrl('data/narrow-alley-red-yellow-registry/records.json'),
   cacheUrl('data/air-raid-shelters.json'),
   cacheUrl('data/residential-burglary-records.json'),
   cacheUrl('data/residential-burglary-summary.json'),

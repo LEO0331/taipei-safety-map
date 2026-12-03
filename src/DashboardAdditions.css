@@ -1,0 +1,53 @@
+.dashboard-additions { max-width: 1500px; margin-inline: auto; gap: 18px; }
+.dashboard-additions > * { min-width: 0; }
+.addition-heading h2 { margin: .25rem 0 .6rem; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.addition-heading p { margin: .3rem 0; }
+.addition-limit { border-left: 4px solid #0f766e; }
+.addition-limit p { margin: 0; line-height: 1.65; }
+.addition-filters { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; }
+.addition-filters label { display: flex; flex: 1 1 190px; flex-direction: column; gap: 7px; font-weight: 600; }
+.addition-filters select, .addition-filters input { min-width: 0; width: 100%; padding: 9px; }
+.addition-filters button, .addition-pagination button, .dashboard-additions > .panel > button { cursor: pointer; padding: 8px 16px; }
+.dashboard-additions button:disabled { cursor: default; opacity: .5; }
+.dashboard-additions small { display: block; margin-top: 7px; color: #526260; font-size: .8rem; line-height: 1.5; }
+.dashboard-additions .summary-grid { align-items: stretch; }
+.dashboard-additions .metric { min-width: 0; }
+.dashboard-additions .metric > span { line-height: 1.5; }
+.dashboard-additions .addition-period { display: block; font-size: 1.05rem; line-height: 1.7; overflow-wrap: anywhere; }
+.addition-air { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+.addition-chart > p, .addition-records > p, .addition-provenance > p { color: #526260; line-height: 1.6; }
+.addition-chart ul { list-style: none; padding: 0; margin: 0; }
+.addition-chart li { display: grid; grid-template-columns: 5rem minmax(30px, 1fr) minmax(5rem, auto); align-items: center; gap: 15px; padding: 8px 0; }
+.addition-chart li > div { background: #e4edeb; height: 12px; border-radius: 999px; }
+.addition-chart i { display: block; min-width: 0; background: #0f766e; height: 100%; border-radius: inherit; }
+.addition-chart li > span:last-child { text-align: right; }
+.addition-chart li small { margin: 0; }
+.dashboard-additions .table-wrap { overflow-x: auto; max-width: 100%; }
+.dashboard-additions table { width: 100%; border-collapse: collapse; }
+.dashboard-additions th, .dashboard-additions td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #e0e7e5; }
+.dashboard-additions thead th { background: #eef3f2; font-weight: 700; }
+.dashboard-additions tbody th { min-width: 150px; font-weight: 600; }
+.addition-records td { min-width: 110px; max-width: 340px; overflow-wrap: anywhere; }
+.addition-records details { min-width: 90px; }
+.addition-records summary { cursor: pointer; color: #0f766e; font-weight: 600; padding: 4px 0; }
+.addition-raw { margin: 12px 0; min-width: 220px; max-width: 340px; }
+.addition-raw > div { margin-bottom: 12px; }
+.addition-raw dt { font-size: .85rem; color: #526260; }
+.addition-raw dd { margin: 3px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.addition-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.addition-pagination span { color: #526260; font-size: .9rem; }
+.addition-provenance article { border-top: 1px solid #e0e7e5; margin-top: 18px; padding-top: 4px; }
+.addition-provenance h4 { margin: 14px 0; }
+.addition-provenance a { color: #0f766e; text-underline-offset: 3px; }
+.addition-provenance dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.addition-provenance dt { color: #526260; font-size: .82rem; }
+.addition-provenance dd { margin: 5px 0 0; overflow-wrap: anywhere; line-height: 1.5; }
+.dashboard-additions :is(button, input, select, summary, a):focus-visible { outline: 3px solid #e78b49; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .addition-filters { gap: 12px; }
+  .addition-filters label { flex-basis: 100%; }
+  .addition-filters button { width: 100%; }
+  .addition-chart li { gap: 9px; grid-template-columns: 4.5rem minmax(24px, 1fr) minmax(4rem, auto); }
+  .addition-provenance dl { grid-template-columns: 1fr; }
+  .addition-pagination { justify-content: center; }
+}

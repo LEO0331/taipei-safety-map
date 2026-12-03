@@ -1,0 +1,22 @@
+{
+  "exactOfflineRegeneration": true,
+  "generatedFiles": 14,
+  "unrelatedCombinedSummaryFieldsUnchanged": true,
+  "unrelatedSourceMetadataUnchanged": true,
+  "sha256": {
+    "public/data/conversion-report.json": "7047a9c52ef789e52b9be0e8f569291a485f48ad408e889c3b1f2b9f365b4288",
+    "public/data/dengue-vector-density-records.json": "857f95f2afb3c0e14b74c148ea656223d23aa0b0d6f7b70185eab974ce5efa87",
+    "public/data/dengue-vector-density-summary.json": "79a89d390aec5212b74e568d2b6517f5edbfd4bca48cb2c3dfd9305a1366bd9e",
+    "public/data/hospital-beds/metadata.json": "b23af0fa9481b0e8f81dd754f4e5351df3d1021646305df4c71db59752040938",
+    "public/data/hospital-beds/records.json": "b59635c3738365d59106b7b20697f10ba4af1a6ac9e2fbd58184bc01c9b6cf8a",
+    "public/data/monthly-air-quality/metadata.json": "6998464bdb7640fef33d39c70db118ed338a5ec3c8268a287b048b19bdc2fd4d",
+    "public/data/monthly-air-quality/records.json": "fd8b95c1b976fb2a34368c6c4422c71d04795b9359b0887c9e70b9ec633362dd",
+    "public/data/monthly-fire-statistics/metadata.json": "f93d09e2b889a703b6f39daec03c02cabddcc9d734fe7abcaea4e14005378353",
+    "public/data/monthly-fire-statistics/records.json": "793dabc5552584145b0fad813c24e4fada214f5540ce7bb750a7d74295216de3",
+    "public/data/natural-disaster-work-school-suspension-conversion.json": "0feb7c5cfe30ce042dfdeeb1874f9c6f61418e1445fd52e7aae1c7c6dd1924b1",
+    "public/data/natural-disaster-work-school-suspension-event-groups.json": "380917cc2b38debdc6dde344c90a93a706da5a0319eeb903c8977034a8d9766e",
+    "public/data/natural-disaster-work-school-suspension-records.json": "4813bf9527f1c55143912f0a47b5ff44f283546c3681101e95e6236e037b6589",
+    "public/data/natural-disaster-work-school-suspension-summary.json": "38491b7c01d69c9ddc05d805e7852f45b19413b97f6d601eebf44c8df63858c2",
+    "public/data/safety-dashboard-summary.json": "06845d59b10cb9275f88e679fea2c429489958bc6ee0dfb84d2d3aafff9daa99"
+  }
+}

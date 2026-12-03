@@ -11,7 +11,7 @@
     "fetch:data": "tsx scripts/fetchSafetyData.ts && tsx scripts/fetchAedLocations.ts && tsx scripts/fetchDengueVectorDensity.ts && tsx scripts/fetchEvacuationGates.ts && tsx scripts/fetchMedicalFacilities.ts && tsx scripts/fetchFireHydrants.ts && tsx scripts/fetchEmergencyShelters.ts && tsx scripts/fetchTrafficCctvFacilities.ts && tsx scripts/fetchSmartTrafficEnforcementEquipment.ts && tsx scripts/fetchVehicleTowingTopRoadSections.ts && tsx scripts/fetchPoliceCctvInstallationLocations.ts && tsx scripts/fetchFireDepartmentDonationInKindRecords.ts && tsx scripts/fetchManagedHikingTrails.ts && tsx scripts/fetchFireRescueDifficultAreas.ts && tsx scripts/fetchFireAccessRouteRegistry.ts && tsx scripts/fetchStreetRandomSnatchIncidents.ts && tsx scripts/fetchHistoricalFloodingRecords.ts && tsx scripts/fetchTobaccoControlInspectionResults.ts && tsx scripts/fetchDomesticViolenceReportStatistics.ts",
     "convert:data": "tsx scripts/convertShelters.ts && tsx scripts/convertResidentialBurglaries.ts && tsx scripts/convertBicycleTheftRecords.ts && tsx scripts/convertMotorcycleTheftRecords.ts && tsx scripts/convertStreetRandomSnatchIncidents.ts && tsx scripts/convertPoliceCctvInstallationLocations.ts && tsx scripts/convertFireDepartmentDonationInKindRecords.ts && tsx scripts/convertManagedHikingTrails.ts && tsx scripts/convertFireRescueDifficultAreas.ts && tsx scripts/convertFireAccessRouteRegistry.ts && tsx scripts/convertAedLocations.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertEvacuationGates.ts && tsx scripts/convertMedicalFacilities.ts && tsx scripts/convertFireHydrants.ts && tsx scripts/convertEmergencyShelters.ts && tsx scripts/convertTrafficCctvFacilities.ts && tsx scripts/convertSmartTrafficEnforcementEquipment.ts && tsx scripts/convertVehicleTowingTopRoadSections.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/convertHistoricalFloodingRecords.ts && tsx scripts/buildSafetySummaries.ts && tsx scripts/convertVehicleTowingTopRoadSections.ts && tsx scripts/buildFireAccessRouteRegistrySummary.ts && tsx scripts/convertTobaccoControlInspectionResults.ts && tsx scripts/buildTobaccoControlInspectionSummary.ts && tsx scripts/convertDomesticViolenceReportStatistics.ts && tsx scripts/buildDomesticViolenceReportSummary.ts",
     "data:convert:aed": "tsx scripts/convertAedLocations.ts",
-    "data:convert:dengue": "tsx scripts/convertDengueVectorDensity.ts",
+    "data:convert:dengue": "tsx scripts/convertDengueVectorDensity.ts && tsx scripts/refreshDashboardSummaries.ts",
     "data:fetch:aed": "tsx scripts/fetchAedLocations.ts",
     "data:fetch:dengue": "tsx scripts/fetchDengueVectorDensity.ts",
     "data:convert:evacuation-gates": "tsx scripts/convertEvacuationGates.ts",
@@ -38,7 +38,7 @@
     "data:convert:fire-rescue-difficult-areas": "tsx scripts/convertFireRescueDifficultAreas.ts && tsx scripts/buildSafetySummaries.ts",
     "data:fetch:fire-access-route-registry": "tsx scripts/fetchFireAccessRouteRegistry.ts",
     "data:convert:fire-access-route-registry": "tsx scripts/convertFireAccessRouteRegistry.ts && tsx scripts/buildFireAccessRouteRegistrySummary.ts",
-    "data:convert:disaster-suspensions": "tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/buildSafetySummaries.ts",
+    "data:convert:disaster-suspensions": "tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts",
     "data:convert:bicycle-theft": "tsx scripts/convertBicycleTheftRecords.ts && tsx scripts/buildSafetySummaries.ts",
     "data:convert:motorcycle-theft": "tsx scripts/convertMotorcycleTheftRecords.ts && tsx scripts/buildSafetySummaries.ts",
     "data:fetch:street-random-snatch": "tsx scripts/fetchStreetRandomSnatchIncidents.ts",
@@ -77,7 +77,10 @@
     "data:fetch:fire-rescue-access-policy": "tsx scripts/fetchFireRescueAccessPolicySources.ts",
     "data:audit:fire-rescue-access-policy": "tsx scripts/auditFireRescueAccessPolicySources.ts",
     "data:build:fire-rescue-access-policy": "tsx scripts/buildFireRescueAccessPolicySnapshot.ts",
-    "data:verify:fire-rescue-access-policy": "tsx scripts/verifyFireRescueAccessPolicy.ts"
+    "data:verify:fire-rescue-access-policy": "tsx scripts/verifyFireRescueAccessPolicy.ts",
+    "data:fetch:dashboard-update": "node scripts/fetchDashboardAdditions.mjs",
+    "data:convert:dashboard-additions": "tsx scripts/convertDashboardAdditions.ts",
+    "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

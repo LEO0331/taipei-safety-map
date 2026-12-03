@@ -4,3 +4,6 @@ public/data/bridge-policy/*.json -text
 
 data/raw/fire-rescue-access-policy/** -text whitespace=-blank-at-eol,-blank-at-eof
 public/data/fire-rescue-access-policy/*.json -text
+
+# Original portal downloads and their custody metadata for the December refresh.
+data/raw/dashboard-update-2026-12/** -text whitespace=-blank-at-eol,-blank-at-eof

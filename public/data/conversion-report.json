@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-13T03:46:33.831Z",
+  "generatedAt": "2026-12-03T06:05:17.834Z",
   "sources": [
     {
       "name": "北市警政APP_防空避難設備位置",
@@ -21,13 +21,6 @@
       "downloadUrl": "",
       "downloadedAt": null,
       "notes": "Generated from the uploaded UTF-8-SIG CSV."
-    },
-    {
-      "name": "臺北市登革熱病媒蚊密度調查結果",
-      "url": "https://data.taipei/dataset/detail?id=1ec5170f-8507-48ad-ad91-c50cb1493119",
-      "downloadUrl": "",
-      "downloadedAt": null,
-      "notes": "District and village survey results; no exact coordinates are provided."
     },
     {
       "name": "臺北市疏散門資訊",
@@ -85,15 +78,6 @@
       "fileSize": 6230,
       "encoding": "UTF-8-SIG with Big5 / CP950 fallback",
       "notes": "Smart traffic-enforcement equipment public records for safety-awareness lookup only; not real-time enforcement status, route advice, legal advice, or device-operation verification."
-    },
-    {
-      "name": "臺北市歷次天然災害停止上班上課訊息",
-      "url": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
-      "downloadUrl": "",
-      "downloadedAt": "2026-07-06T07:42:43.620Z",
-      "fileSize": 9542,
-      "encoding": "UTF-8-SIG",
-      "notes": "Historical natural-disaster work/school suspension messages from 人事處; raw decision text is preserved and classifications are auxiliary only."
     },
     {
       "name": "臺北市自行車竊盜點位資訊",
@@ -174,6 +158,120 @@
       "downloadedAt": "2026-07-13T02:14:18.800Z",
       "encoding": "UTF-8-SIG with Big5 / CP950 fallback",
       "notes": "Annual towing-ranking statistics; no exact locations or enforcement boundaries are inferred."
+    },
+    {
+      "name": "臺北市公私立醫院病床數統計",
+      "url": "https://data.taipei/dataset/detail?id=57080dc5-98da-4b5e-8f37-b10ca14d6ca2",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=5b1451b7-3be6-4d5e-97cd-97172d96ff3d",
+      "downloadedAt": "2026-12-03T06:05:12.134Z",
+      "fileSize": 5500,
+      "encoding": "Big5",
+      "datasetId": "57080dc5-98da-4b5e-8f37-b10ca14d6ca2",
+      "resourceId": "5b1451b7-3be6-4d5e-97cd-97172d96ff3d",
+      "resourceUpdatedAt": "2026-11-17 14:44:19",
+      "catalogueUpdatedAt": "2026-11-17 14:46:33",
+      "publisher": "臺北市政府衛生局",
+      "sha256": "1910e2cddfeb5547d8d115162053e18a499dc9e8547e7bda9686f54a43847e3c",
+      "coverageStart": "2026-03-17",
+      "coverageEnd": "2026-09-18",
+      "originalFilename": "臺北市公私立醫院病床數統計-115.11(修).csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "Published bed-category counts, not live vacant beds. Categories may overlap; no combined bed total or inferred coordinates."
+    },
+    {
+      "name": "115年火災統計月報表_1",
+      "url": "https://data.taipei/dataset/detail?id=fddbf5f6-83e6-4505-af5e-0f0dd299df92",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=ffab4032-90e2-4493-bc08-0b06896ea761",
+      "downloadedAt": "2026-12-03T06:05:12.898Z",
+      "fileSize": 19808,
+      "encoding": "UTF-8",
+      "datasetId": "fddbf5f6-83e6-4505-af5e-0f0dd299df92",
+      "resourceId": "ffab4032-90e2-4493-bc08-0b06896ea761",
+      "resourceUpdatedAt": "2026-11-13 16:00:29",
+      "catalogueUpdatedAt": "2026-11-13 16:01:05",
+      "publisher": "臺北市政府消防局",
+      "sha256": "5b504814307fee012bcf5c10ce63dfed5da9ade9ede1e269771aed53079f4a11",
+      "coverageStart": "2015-07-01",
+      "coverageEnd": "",
+      "originalFilename": "115年火災統計月報表_1.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "Complementary monthly fire tables; do not add their repeated fire totals together. Blank future rows and dash values remain unavailable."
+    },
+    {
+      "name": "115年火災統計月報表_2",
+      "url": "https://data.taipei/dataset/detail?id=fddbf5f6-83e6-4505-af5e-0f0dd299df92",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=a782ab12-3909-4dc3-afc6-da8406c5dd80",
+      "downloadedAt": "2026-12-03T06:05:13.129Z",
+      "fileSize": 27197,
+      "encoding": "UTF-8",
+      "datasetId": "fddbf5f6-83e6-4505-af5e-0f0dd299df92",
+      "resourceId": "a782ab12-3909-4dc3-afc6-da8406c5dd80",
+      "resourceUpdatedAt": "2026-11-13 16:00:41",
+      "catalogueUpdatedAt": "2026-11-13 16:01:05",
+      "publisher": "臺北市政府消防局",
+      "sha256": "ce2f380bdf0d478866f00beb8cfd47d207778315bf2ce5f448e717358ef5446e",
+      "coverageStart": "2015-07-01",
+      "coverageEnd": "",
+      "originalFilename": "115年火災統計月報表_2.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "Complementary monthly fire tables; do not add their repeated fire totals together. Blank future rows and dash values remain unavailable."
+    },
+    {
+      "name": "臺北市環境空氣品質年度每月監測結果數據",
+      "url": "https://data.taipei/dataset/detail?id=b31ac1ba-781a-4b8f-aef8-e92c2262abf4",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=2382aab0-6814-46bd-99e5-56a65eecace5",
+      "downloadedAt": "2026-12-03T06:05:16.788Z",
+      "fileSize": 182,
+      "encoding": "Big5",
+      "datasetId": "b31ac1ba-781a-4b8f-aef8-e92c2262abf4",
+      "resourceId": "2382aab0-6814-46bd-99e5-56a65eecace5",
+      "resourceUpdatedAt": "2026-11-03 11:25:21",
+      "catalogueUpdatedAt": "2026-11-24 17:09:54",
+      "publisher": "臺北市政府環境保護局",
+      "sha256": "3a1d532dfd024c8fca7784a2fef06812b9ea12d4b0efe4b6dbcc75892231c582",
+      "coverageStart": "2020-12-01",
+      "coverageEnd": "2026-11-03",
+      "originalFilename": "臺北市環境空氣品質監測結果月報表_11510.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "Only the retained October 2026 observation is available; no historical trend, real-time AQI or inferred station location."
+    },
+    {
+      "name": "臺北市115年10月登革熱病媒蚊密度調查結果表",
+      "url": "https://data.taipei/dataset/detail?id=1ec5170f-8507-48ad-ad91-c50cb1493119",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=49bba5dd-5e65-4b2b-9417-54507640ab1b",
+      "downloadedAt": "2026-12-03T06:05:17.378Z",
+      "fileSize": 19826,
+      "encoding": "UTF-8",
+      "datasetId": "1ec5170f-8507-48ad-ad91-c50cb1493119",
+      "resourceId": "49bba5dd-5e65-4b2b-9417-54507640ab1b",
+      "resourceUpdatedAt": "2026-11-11 15:22:03",
+      "catalogueUpdatedAt": "2026-11-11 15:22:52",
+      "publisher": "衛生局",
+      "sha256": "44d8a56d558f82a046918d47a5755ca72fdd5e853d26cda80881fc075e4398f4",
+      "coverageStart": "2022-01-01",
+      "coverageEnd": "2026-07-16",
+      "originalFilename": "臺北市115年10月登革熱病媒蚊密度調查結果表.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "October 2026 survey snapshot; survey records, not infections or individual risk. Catalogue coverage dates may lag the CSV. No exact coordinates are provided."
+    },
+    {
+      "name": "臺北市歷次天然災害停止上班上課訊息",
+      "url": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "downloadUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "downloadedAt": "2026-12-03T06:05:17.834Z",
+      "fileSize": 9843,
+      "encoding": "UTF-8",
+      "datasetId": "83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "resourceId": "7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "resourceUpdatedAt": "2026-10-29 09:48:28",
+      "catalogueUpdatedAt": "2026-11-24 10:32:55",
+      "publisher": "臺北市政府人事處",
+      "sha256": "17374d0331f207ea4d7c9d41fbb2fe16a7708a4ecc2fc0b4f6a0b554d407e9eb",
+      "coverageStart": "1998-10-16",
+      "coverageEnd": "2026-10-24",
+      "originalFilename": "臺北市歷次天然災害停止上班上課訊息1151024.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "notes": "Historical decision messages through 2026-10-24; classifications are auxiliary, not current closure instructions."
     }
   ],
   "shelters": {
@@ -728,10 +826,11 @@
     "recordsWithoutDistrict": 0
   },
   "dengue": {
-    "inputRows": 254,
-    "outputRows": 254,
+    "inputRows": 263,
+    "outputRows": 263,
     "dateParseWarnings": 0,
-    "numericParseWarnings": 0
+    "numericParseWarnings": 0,
+    "missingNumericValues": 526
   },
   "evacuationGates": {
     "inputRows": 36,
@@ -810,15 +909,36 @@
     "duplicateExamples": []
   },
   "naturalDisasterSuspensions": {
-    "inputRows": 123,
-    "outputRows": 123,
-    "fileSize": 9542,
+    "inputRows": 128,
+    "outputRows": 128,
+    "fileSize": 9843,
     "encoding": "UTF-8-SIG with Big5 fallback",
     "dateParseWarnings": [],
     "invalidNumberExamples": [],
     "duplicateRows": 0,
     "duplicateExamples": [],
-    "mixedOrUnclearExamples": []
+    "mixedOrUnclearExamples": [],
+    "sourceEdition": {
+      "key": "disaster-suspensions-refresh",
+      "datasetId": "83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "resourceId": "7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "title": "臺北市歷次天然災害停止上班上課訊息",
+      "resourceTitle": "臺北市歷次天然災害停止上班上課訊息",
+      "publisher": "臺北市政府人事處",
+      "catalogueUrl": "https://data.taipei/dataset/detail?id=83b013c2-35f3-4470-98d7-03dd68a372cb",
+      "resourceUrl": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=7a0b00b7-988e-4a45-9f4b-c1f910fea57c",
+      "encoding": "UTF-8",
+      "resourceUpdatedAt": "2026-10-29 09:48:28",
+      "catalogueUpdatedAt": "2026-11-24 10:32:55",
+      "coverageStart": "1998-10-16",
+      "coverageEnd": "2026-10-24",
+      "originalFilename": "臺北市歷次天然災害停止上班上課訊息1151024.csv",
+      "license": "依政府資料開放授權條款-第1版",
+      "acquiredAt": "2026-12-03T06:05:17.834Z",
+      "path": "data/raw/dashboard-update-2026-12/disaster-suspensions-refresh/7a0b00b7-988e-4a45-9f4b-c1f910fea57c.csv",
+      "bytes": 9843,
+      "sha256": "17374d0331f207ea4d7c9d41fbb2fe16a7708a4ecc2fc0b4f6a0b554d407e9eb"
+    }
   },
   "notes": [
     "Residential burglary records remain blurred and are never geocoded into exact household-level markers.",

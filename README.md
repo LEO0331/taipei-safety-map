@@ -43,6 +43,12 @@ See [dashboard decision-support advice](doc/dashboard-decision-support-and-desig
 
 ## Local data architecture
 
+### December 2026 additions and refresh
+
+Hospital Bed Statistics, Monthly Fire Statistics and Monthly Air Quality are independent, lazy-loaded modules. The retained editions contain 36 hospital rows, two complementary fire reports covering January–October 2026, and one October air-quality observation. Fire totals are counted from one report at a time; missing values stay unavailable. Hospital bed categories are not combined into a total or presented as vacant beds.
+
+Dengue surveys now cover October 2026 (263 rows), and historical work/school suspension records extend through 2026-10-24 (128 rows). Original source bytes, encodings, update timestamps and hashes are retained. Run `npm run data:fetch:dashboard-update` for offline hash verification and `npm run data:convert:dashboard-update` to reproduce these five datasets. See [source custody, interpretation and verification](docs/dashboard-update-2026-12.md).
+
 The customer-facing app reads generated static JSON from `public/data/`; it does not require a live Taipei Open Data request at runtime. Source snapshots and conversion scripts are stored under `data/raw/` and `scripts/`.
 
 Converters must preserve raw official fields, parse dates and counts conservatively, report quality issues, and avoid silently replacing missing values with zero. The production release should publish updated records, metadata, and PWA cache entries together.

@@ -1,0 +1,203 @@
+{
+  "checks": [
+    {
+      "name": "new dataset JSON is not requested on default entry",
+      "passed": true
+    },
+    {
+      "name": "36 hospital rows",
+      "passed": true
+    },
+    {
+      "name": "hospital pagination shows 15 rows",
+      "passed": true
+    },
+    {
+      "name": "hospital search updates selected category subtotal",
+      "passed": true
+    },
+    {
+      "name": "hospital raw fields preserved",
+      "passed": true
+    },
+    {
+      "name": "hospital next page",
+      "passed": true
+    },
+    {
+      "name": "air has one observation",
+      "passed": true
+    },
+    {
+      "name": "air PM2.5 is 9.99",
+      "passed": true
+    },
+    {
+      "name": "air six independent pollutants",
+      "passed": true
+    },
+    {
+      "name": "air source limitation visible",
+      "passed": true
+    },
+    {
+      "name": "fire has 120 published observations in selected report",
+      "passed": true
+    },
+    {
+      "name": "fire total counted once",
+      "passed": true
+    },
+    {
+      "name": "fire excludes blank November/December options",
+      "passed": true
+    },
+    {
+      "name": "complementary report does not double total",
+      "passed": true
+    },
+    {
+      "name": "fire monthly filter selects 12 district rows",
+      "passed": true
+    },
+    {
+      "name": "fire district filter selects one row",
+      "passed": true
+    },
+    {
+      "name": "filtered fire subtotal matches source",
+      "passed": true
+    },
+    {
+      "name": "closure latest date visible",
+      "passed": true
+    },
+    {
+      "name": "dengue October month filter present",
+      "passed": true
+    },
+    {
+      "name": "dengue 263 survey rows visible",
+      "passed": true
+    },
+    {
+      "name": "Chinese hospital heading",
+      "passed": true
+    },
+    {
+      "name": "醫院病床統計 mobile no document overflow",
+      "passed": true
+    },
+    {
+      "name": "空氣品質月報 mobile no document overflow",
+      "passed": true
+    },
+    {
+      "name": "Chinese fire mobile no document overflow",
+      "passed": true
+    },
+    {
+      "name": "failed dataset has a retry action",
+      "passed": true
+    },
+    {
+      "name": "retry recovers all hospital records",
+      "passed": true
+    },
+    {
+      "name": "no runtime Taipei source API requests",
+      "passed": true
+    },
+    {
+      "name": "no JavaScript page errors",
+      "passed": true
+    },
+    {
+      "name": "all six new JSON assets installed in the offline cache",
+      "passed": true
+    },
+    {
+      "name": "previously unvisited hospital module opens offline",
+      "passed": true
+    },
+    {
+      "name": "previously unvisited air module opens offline",
+      "passed": true
+    },
+    {
+      "name": "previously unvisited fire module opens offline",
+      "passed": true
+    },
+    {
+      "name": "whole application reloads offline",
+      "passed": true
+    },
+    {
+      "name": "no JavaScript errors including offline use",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Production Edge; isolated profiles; worker blocked for request/lazy checks plus a separate real-worker install/offline/reload check; external map tiles aborted; desktop 1440px and mobile 390px; no field-device or screen-reader certification. Final run used an export of the Git index, excluding pre-existing local edits; the staged-only init.sh also passed all 180 tests.",
+  "requests": [
+    "http://127.0.0.1:64923/",
+    "http://127.0.0.1:64923/assets/index-kamvI_32.js",
+    "http://127.0.0.1:64923/assets/jsx-runtime-CU_pEDDh.js",
+    "http://127.0.0.1:64923/assets/index-BY-oK_s1.css",
+    "http://127.0.0.1:64923/data/air-raid-shelters.json",
+    "http://127.0.0.1:64923/data/electrical-equipment-inspection-maintenance-businesses/records.json",
+    "http://127.0.0.1:64923/data/fire-safety-equipment-inspection-declarations/records.json",
+    "http://127.0.0.1:64923/data/lpg-facilities-and-gas-retailers/records.json",
+    "http://127.0.0.1:64923/data/narrow-alley-red-yellow-registry/records.json",
+    "http://127.0.0.1:64923/data/entertainment-business-noise-enforcement-records/records.json",
+    "http://127.0.0.1:64923/data/double-parking-enforcement-top-intersections/records.json",
+    "http://127.0.0.1:64923/data/emergency-operations-center-activations/records.json",
+    "http://127.0.0.1:64923/data/major-occupational-accidents/records.json",
+    "http://127.0.0.1:64923/data/domestic-violence-report-statistics/summary.json",
+    "http://127.0.0.1:64923/data/tobacco-control-inspection-results/records.json",
+    "http://127.0.0.1:64923/data/tobacco-control-inspection-results/summary.json",
+    "http://127.0.0.1:64923/data/residential-burglary-records.json",
+    "http://127.0.0.1:64923/data/bicycle-theft-records.json",
+    "http://127.0.0.1:64923/data/motorcycle-theft-records.json",
+    "http://127.0.0.1:64923/data/street-random-snatch-incidents.json",
+    "http://127.0.0.1:64923/data/police-cctv-installation-locations.json",
+    "http://127.0.0.1:64923/data/fire-department-donation-in-kind-records.json",
+    "http://127.0.0.1:64923/data/managed-hiking-trails.json",
+    "http://127.0.0.1:64923/data/fire-rescue-difficult-areas.json",
+    "http://127.0.0.1:64923/data/fire-access-route-registry.json",
+    "http://127.0.0.1:64923/data/fire-access-route-registry-summary.json",
+    "http://127.0.0.1:64923/data/aed-locations.json",
+    "http://127.0.0.1:64923/data/evacuation-gates.json",
+    "http://127.0.0.1:64923/data/medical-facilities.json",
+    "http://127.0.0.1:64923/data/emergency-shelters.json",
+    "http://127.0.0.1:64923/data/traffic-cctv-facilities.json",
+    "http://127.0.0.1:64923/data/smart-traffic-enforcement-equipment.json",
+    "http://127.0.0.1:64923/data/vehicle-towing-top-road-sections.json",
+    "http://127.0.0.1:64923/data/natural-disaster-work-school-suspension-records.json",
+    "http://127.0.0.1:64923/data/natural-disaster-work-school-suspension-event-groups.json",
+    "http://127.0.0.1:64923/data/historical-flooding-records.json",
+    "http://127.0.0.1:64923/data/dengue-vector-density-records.json",
+    "http://127.0.0.1:64923/data/safety-dashboard-summary.json",
+    "http://127.0.0.1:64923/data/vehicle-towing-top-road-sections-summary.json",
+    "http://127.0.0.1:64923/data/conversion-report.json",
+    "http://127.0.0.1:64923/icons/icon.svg",
+    "http://127.0.0.1:64923/assets/DashboardAdditions-BBEtzInF.js",
+    "http://127.0.0.1:64923/assets/DashboardAdditions-CVv6856I.css",
+    "http://127.0.0.1:64923/data/hospital-beds/records.json",
+    "http://127.0.0.1:64923/data/hospital-beds/metadata.json",
+    "http://127.0.0.1:64923/data/monthly-air-quality/records.json",
+    "http://127.0.0.1:64923/data/monthly-air-quality/metadata.json",
+    "http://127.0.0.1:64923/data/monthly-fire-statistics/records.json",
+    "http://127.0.0.1:64923/data/monthly-fire-statistics/metadata.json",
+    "http://127.0.0.1:64923/data/hospital-beds/records.json",
+    "http://127.0.0.1:64923/data/hospital-beds/metadata.json",
+    "http://127.0.0.1:64923/data/monthly-air-quality/records.json",
+    "http://127.0.0.1:64923/data/monthly-air-quality/metadata.json",
+    "http://127.0.0.1:64923/data/monthly-fire-statistics/records.json",
+    "http://127.0.0.1:64923/data/monthly-fire-statistics/metadata.json",
+    "http://127.0.0.1:64923/data/hospital-beds/records.json",
+    "http://127.0.0.1:64923/data/hospital-beds/metadata.json",
+    "http://127.0.0.1:64923/data/hospital-beds/records.json",
+    "http://127.0.0.1:64923/data/hospital-beds/metadata.json"
+  ]
+}
