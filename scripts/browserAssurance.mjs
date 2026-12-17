@@ -9,7 +9,6 @@ const url='http://127.0.0.1:4287/'+(process.env.GITHUB_ACTIONS?'taipei-safety-ma
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','4287','--strictPort'],{stdio:'ignore'});
 const baseline=JSON.parse(await readFile('src/test-fixtures/navigation-baseline.json','utf8'));
 let browser;
-const missing=[];
 try {
   for(let n=0;n<80;n++){try{if((await fetch(url)).ok)break;}catch{} await new Promise(r=>setTimeout(r,250));}
   browser=await chromium.launch({headless:true});
@@ -40,8 +39,7 @@ try {
     await page.evaluate(()=>document.fonts.ready);
     const image=await page.locator('.data-explorer').screenshot({animations:'disabled',caret:'hide'});
     const name=language+'-'+width+'.png',path='test/goldens/'+name;
-    try{assert.ok(image.equals(await readFile(path)),'Visual baseline mismatch: '+name);}
-    catch(error){if(error.code!=='ENOENT')throw error;missing.push(name);const text=image.toString('base64');for(let i=0;i<text.length;i+=12000)console.log('GOLDEN_CHUNK '+name+' '+i+' '+text.slice(i,i+12000));console.log('GOLDEN_END '+name+' '+text.length);}
+    assert.ok(image.equals(await readFile(path)), 'Visual baseline mismatch: '+name);
     // Fault isolation: failed module does not hide navigation, then retry.
     let fail=true;
     await page.route('**/data/police-cctv-installation-locations.json',route=>fail?route.fulfill({status:503,body:'synthetic'}):route.continue());
@@ -72,6 +70,5 @@ try {
   await offline.close();
   console.log('Direct policy isolation and real offline reload passed.');
   await mkdir('test-results',{recursive:true});
-  await writeFile('test-results/browser-assurance.json',JSON.stringify({browser:browser.version(),missingGoldens:missing},null,2));
-  if(missing.length)throw Error('Review and commit generated visual baselines: '+missing.join(', '));
+  await writeFile('test-results/browser-assurance.json',JSON.stringify({browser:browser.version(),goldensCompared:2},null,2));
 } finally {await browser?.close();server.kill();}
