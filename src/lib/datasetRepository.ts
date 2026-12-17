@@ -1,3 +1,4 @@
+import { assertDatasetFields } from './datasetContracts';
 import type { SafetyDataBundle } from '../types';
 
 type Spec = {path: string; member?: string; kind: 'array' | 'object'};
@@ -257,7 +258,9 @@ export function createDatasetRepository(fetcher: typeof fetch = fetch, base = `$
       try {
         const root = await load(spec.path);
         const value = spec.member ? (isObject(root) ? root[spec.member] : undefined) : root;
-        return [key, validateDatasetShape(value, spec.kind)] as const;
+        validateDatasetShape(value, spec.kind);
+        assertDatasetFields(key, value);
+        return [key, value] as const;
       } catch (error) {
         pending.delete(spec.path);
         throw error;

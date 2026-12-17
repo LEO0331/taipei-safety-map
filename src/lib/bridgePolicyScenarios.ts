@@ -1,4 +1,4 @@
-import { safeCsvCell as encodeCsvCell } from './csv';
+import { safePolicyCsvCell as encodeCsvCell } from './csv';
 import type { Candidate, Eligibility, PolicySnapshot, Scenario } from '../types/bridgePolicy';
 import { countValues } from './bridgePolicy';
 
@@ -50,7 +50,7 @@ export function exportScenario(snapshot: PolicySnapshot, scenario: Scenario) {
     assumptions: snapshot.assumptions, unavailableStructuralMetrics: snapshot.unavailableMetrics,
     disclaimer: 'Research documentation review only; not an official inspection order, repair worklist, safety ranking or engineering certification.' };
 }
-export function safeCsvCell(value: unknown) { return encodeCsvCell(value, true); }
+export function safeCsvCell(value: unknown) { return encodeCsvCell(value); }
 export function exportScenarioCsv(snapshot: PolicySnapshot, scenario: Scenario) {
   const report = exportScenario(snapshot, scenario);
   // Repeat provenance on each row, including the zero-selection case.

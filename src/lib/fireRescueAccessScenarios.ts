@@ -1,4 +1,4 @@
-import { safeCsvCell as encodeCsvCell } from './csv';
+import { safePolicyCsvCell as encodeCsvCell } from './csv';
 import type { Candidate, Config, Eligibility, Scenario, Selection, Snapshot } from '../types/fireRescueAccessPolicy';
 import { normalizeRoadText, primaryIssues } from './fireRescueAccessIdentity';
 export const METHOD_ID = 'fire-rescue-access-evidence-review-v1';
@@ -104,7 +104,7 @@ export async function accessBriefing(snapshot: Snapshot, scenario: Scenario, exa
     relationshipGateGrain: 'audit pair entries / unmatched left-source rows; separate from source-row filter exclusions',
     limitations: snapshot.limitations };
 }
-export function safeAccessCsvCell(value: unknown) { return encodeCsvCell(value, true); }
+export function safeAccessCsvCell(value: unknown) { return encodeCsvCell(value); }
 export async function accessBriefingCsv(snapshot: Snapshot, scenario: Scenario, exactHash: string) {
   const report = await accessBriefing(snapshot, scenario, exactHash), provenance = JSON.stringify({ ...report, selected: undefined });
   const header = ['id','source_ids','district','tier','issue_codes','reason','provenance_json'];
