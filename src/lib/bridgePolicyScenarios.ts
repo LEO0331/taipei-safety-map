@@ -1,3 +1,4 @@
+import { safeCsvCell as encodeCsvCell } from './csv';
 import type { Candidate, Eligibility, PolicySnapshot, Scenario } from '../types/bridgePolicy';
 import { countValues } from './bridgePolicy';
 
@@ -37,7 +38,7 @@ export function compareScenarios(a: Scenario, b: Scenario) {
   return { shared: [...first].filter(x => second.has(x)), added: [...second].filter(x => !first.has(x)), removed: [...first].filter(x => !second.has(x)), eligibleChange: b.eligibleCount - a.eligibleCount };
 }
 export function exportScenario(snapshot: PolicySnapshot, scenario: Scenario) {
-  if (snapshot.snapshotId !== scenario.snapshotId || scenario.selected.length > 10000) throw new Error('Invalid export scope');
+  if (snapshot.snapshotId !== scenario.snapshotId || scenario.selected.length > 10000 || JSON.stringify(runScenario(snapshot, scenario.capacity, scenario.strategy, scenario.eligibility, scenario.mode)) !== JSON.stringify(scenario)) throw new Error('Invalid export scope');
   return { policyId: snapshot.policyId, version: snapshot.version, objective: 'administrative documentation review',
     snapshotId: snapshot.snapshotId, methodId: snapshot.methodId, analysisDate: snapshot.analysisDate, sources: snapshot.sources,
     mode: scenario.mode, capacity: scenario.capacity, capacityUsed: scenario.selected.length, strategy: scenario.strategy,
@@ -49,11 +50,7 @@ export function exportScenario(snapshot: PolicySnapshot, scenario: Scenario) {
     assumptions: snapshot.assumptions, unavailableStructuralMetrics: snapshot.unavailableMetrics,
     disclaimer: 'Research documentation review only; not an official inspection order, repair worklist, safety ranking or engineering certification.' };
 }
-export function safeCsvCell(value: unknown) {
-  let text = String(value ?? '');
-  if (/^[\s\u0000-\u001f]*[=+@-]/.test(text) || /^[\t\r\n]/.test(text)) text = "'" + text;
-  return '"' + text.replaceAll('"', '""') + '"';
-}
+export function safeCsvCell(value: unknown) { return encodeCsvCell(value, true); }
 export function exportScenarioCsv(snapshot: PolicySnapshot, scenario: Scenario) {
   const report = exportScenario(snapshot, scenario);
   // Repeat provenance on each row, including the zero-selection case.

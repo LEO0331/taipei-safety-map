@@ -1,9 +1,9 @@
 const formulaPrefix = /^[\s\u0000-\u001f]*[=+@＝＋＠－\t\r\n-]/u;
 const signedNumber = /^[+-](?:\d+(?:\.\d+)?|\.\d+)(?:[eE][+-]?\d+)?$/;
 
-export function safeCsvCell(value: unknown): string {
-  const text = String(value ?? '');
+export function safeCsvCell(value: unknown, policyText = false): string {
+  const text = String(value ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '');
   // Keep plain signed numbers usable as numbers and mark formula-like text as text.
-  const prefix = formulaPrefix.test(text) && !signedNumber.test(text) ? "'" : '';
+  const prefix = formulaPrefix.test(text) && (policyText || !signedNumber.test(text)) ? "'" : '';
   return `"${prefix}${text.replaceAll('"', '""')}"`;
 }
