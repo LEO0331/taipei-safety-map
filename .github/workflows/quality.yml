@@ -19,6 +19,7 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm audit --audit-level=high
+      - run: node --check public/sw.js
       - run: npm run lint
       - name: Formatting migration baseline (advisory)
         run: npm run format:check

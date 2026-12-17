@@ -147,28 +147,7 @@ self.addEventListener('fetch', (event) => {
           if (pointerBytes.byteLength > 4096) throw Error('Policy pointer oversized');
           const pointer = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(pointerBytes));
           const prefix = url.pathname.includes('/bridge-policy/') ? 'bridge-policy' : 'fire-rescue-access-policy';
-          if (!pointer || typeof pointer.filename !== 'string' || !new RegExp('^'+prefix+'-v1-[a-f0-9]{64}\\.json
-    } else if (/\/(?:bridge-policy|fire-rescue-access-policy)-v1-[a-f0-9]{64}\.json$/.test(url.pathname)) {
-      event.respondWith(matchCurrent(event.request).then(cached => cached || fetch(event.request)));
-    }
-    return;
-  }
-  // A notice-file navigation must keep its own offline response, not the app shell.
-  if (url.href === cacheUrl('THIRD_PARTY_NOTICES.txt')) {
-    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
-    return;
-  }
-  if (event.request.mode === 'navigate') {
-    if (url.origin === self.location.origin && url.pathname === new URL(self.registration.scope).pathname) {
-      event.respondWith(matchCurrent(cacheUrl('')).then(cached => cached || fetch(event.request)));
-    }
-    return;
-  }
-  if (url.origin === self.location.origin && url.href.startsWith(self.registration.scope)) {
-    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
-  }
-});
-).test(pointer.filename) || pointer.filename !== pointer.snapshotId+'.json' || !/^[a-f0-9]{64}$/.test(pointer.sha256)) throw Error('Invalid policy pointer');
+          if (!pointer || typeof pointer.filename !== 'string' || !(/^(?:bridge-policy|fire-rescue-access-policy)-v1-[a-f0-9]{64}\.json$/.test(pointer.filename) && pointer.filename.startsWith(prefix+'-v1-')) || pointer.filename !== pointer.snapshotId+'.json' || !/^[a-f0-9]{64}$/.test(pointer.sha256)) throw Error('Invalid policy pointer');
           const snapshotUrl = new URL(pointer.filename, url).href;
           const snapshot = await cache.match(snapshotUrl) || await fetch(snapshotUrl);
           if (!snapshot.ok) throw Error('Policy snapshot unavailable');

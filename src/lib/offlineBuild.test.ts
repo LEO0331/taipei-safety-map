@@ -69,6 +69,38 @@ describe('production offline asset generation', () => {
     expect(deleted).toEqual([current]);
     expect(source).not.toContain('self.skipWaiting()');
   });
+  it('commits policy pointer only after verified snapshot bytes and preserves prior on corrupt refresh', async () => {
+    const handlers: Record<string,(event:unknown)=>void> = {};
+    const stored = new Map<string,Response>();
+    const scope='https://example.org/map/';
+    const pointerUrl=scope+'data/bridge-policy/current.json';
+    const id='bridge-policy-v1-'+'a'.repeat(64);
+    const snapshotUrl=scope+'data/bridge-policy/'+id+'.json';
+    const payload='{"synthetic":true}';
+    const digest=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(payload)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+    let good=false;
+    const requests:string[]=[];
+    const key=(request:Request|string)=>typeof request==='string'?request:request.url;
+    runInNewContext(readFileSync(new URL('../../public/sw.js',import.meta.url),'utf8'), {
+      URL, Response, TextDecoder, Uint8Array, crypto,
+      self:{registration:{scope},location:{origin:'https://example.org'},addEventListener:(name:string,handler:(event:unknown)=>void)=>{handlers[name]=handler;}},
+      caches:{open:async()=>({match:async(request:Request|string)=>stored.get(key(request))?.clone(),put:async(request:Request|string,response:Response)=>{stored.set(key(request),response.clone());}})},
+      fetch:async(request:Request|string)=>{requests.push(key(request));return key(request)===pointerUrl?new Response(JSON.stringify({version:1,filename:id+'.json',snapshotId:id,sha256:good?digest:'b'.repeat(64)})):new Response(payload);}
+    });
+    async function get() {
+      let response:Promise<Response>|undefined;
+      handlers.fetch({request:new Request(pointerUrl),respondWith:(value:Promise<Response>)=>{response=value;}});
+      return await response!;
+    }
+    expect((await get()).status).toBe(503);
+    expect(stored.has(pointerUrl)).toBe(false);
+    good=true;
+    expect((await get()).status).toBe(200);
+    expect([...stored.keys()]).toEqual([snapshotUrl,pointerUrl]);
+    good=false;
+    expect((await (await get()).json()).sha256).toBe(digest);
+    expect(requests.length).toBeGreaterThan(2);
+  });
   it('precaches every emitted JS/CSS file and changes cache identity with release bytes', () => {
     const root = mkdtempSync(join(tmpdir(), 'safety-offline-'));
     temporary.push(root);
