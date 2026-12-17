@@ -3,6 +3,7 @@ const CACHE_NAME = 'taipei-safety-map-v23';
 const ownsCache = (key) => key.startsWith(CACHE_PREFIX) && /^\d+(?:-[a-f0-9]{16})?$/.test(key.slice(CACHE_PREFIX.length));
 const cacheUrl = (path) => new URL(path, self.registration.scope).toString();
 const BUILD_ASSETS = [];
+const matchCurrent = (request, options) => caches.open(CACHE_NAME).then(cache => cache.match(request, options));
 const APP_SHELL = [cacheUrl(''), cacheUrl('manifest.webmanifest'), cacheUrl('icons/icon.svg'), cacheUrl('THIRD_PARTY_NOTICES.txt')];
 const DATA_FILES = [
   cacheUrl('data/hospital-beds/records.json'),
@@ -105,8 +106,15 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => Promise.allSettled([...APP_SHELL, ...DATA_FILES, ...BUILD_ASSETS].map((url) => cache.add(url))))
-      .then(() => self.skipWaiting())
+      .then(async (cache) => {
+        const urls = [...APP_SHELL, ...DATA_FILES, ...BUILD_ASSETS];
+        for (let offset = 0; offset < urls.length; offset += 6) {
+          await Promise.allSettled(urls.slice(offset, offset + 6).map(url => cache.add(url))).then(results => {
+            if (results.some(result => result.status === 'rejected')) throw Error('Offline release incomplete');
+          });
+        }
+      })
+      .catch(async (error) => { await caches.delete(CACHE_NAME); throw error; })
   );
 });
 
@@ -124,7 +132,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   // Hashed public build assets have one representation; module requests can add Origin.
   if (url.origin === self.location.origin && url.pathname.startsWith(new URL('assets/', self.registration.scope).pathname) && /-[A-Za-z0-9_-]+\.(?:js|css)$/.test(url.pathname)) {
-    event.respondWith(caches.match(event.request, { ignoreVary: true }).then((cached) => cached || fetch(event.request)));
+    event.respondWith(matchCurrent(event.request, { ignoreVary: true }).then((cached) => cached || fetch(event.request)));
     return;
   }
   // Policy payloads are acquired only on module entry, never during install.
@@ -133,9 +141,9 @@ self.addEventListener('fetch', (event) => {
       event.respondWith(fetch(event.request, { cache: 'no-cache' }).then(async (response) => {
         if (response.ok) { const cache = await caches.open(CACHE_NAME); await cache.put(event.request, response.clone()); }
         return response;
-      }).catch(() => caches.match(event.request)));
+      }).catch(() => matchCurrent(event.request)));
     } else if (/\/(?:bridge-policy|fire-rescue-access-policy)-v1-[a-f0-9]{64}\.json$/.test(url.pathname)) {
-      event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request).then(async (response) => {
+      event.respondWith(matchCurrent(event.request).then(cached => cached || fetch(event.request).then(async (response) => {
         if (response.ok) { const cache = await caches.open(CACHE_NAME); await cache.put(event.request, response.clone()); }
         return response;
       })));
@@ -144,12 +152,16 @@ self.addEventListener('fetch', (event) => {
   }
   // A notice-file navigation must keep its own offline response, not the app shell.
   if (url.href === cacheUrl('THIRD_PARTY_NOTICES.txt')) {
-    event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request)));
+    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
     return;
   }
   if (event.request.mode === 'navigate') {
-    event.respondWith(fetch(event.request).catch(() => caches.match(cacheUrl(''))));
+    if (url.origin === self.location.origin && url.pathname === new URL(self.registration.scope).pathname) {
+      event.respondWith(matchCurrent(cacheUrl('')).then(cached => cached || fetch(event.request)));
+    }
     return;
   }
-  event.respondWith(caches.match(event.request).then((cached) => cached || fetch(event.request)));
+  if (url.origin === self.location.origin && url.href.startsWith(self.registration.scope)) {
+    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
+  }
 });

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/buildThirdPartyNotices.mjs && node scripts/buildOfflineAssets.mjs",
+    "build": "tsc -b && vite build && node scripts/preparePublication.mjs && node scripts/buildThirdPartyNotices.mjs && node scripts/buildOfflineAssets.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "fetch:data": "tsx scripts/fetchSafetyData.ts && tsx scripts/fetchAedLocations.ts && tsx scripts/fetchDengueVectorDensity.ts && tsx scripts/fetchEvacuationGates.ts && tsx scripts/fetchMedicalFacilities.ts && tsx scripts/fetchFireHydrants.ts && tsx scripts/fetchEmergencyShelters.ts && tsx scripts/fetchTrafficCctvFacilities.ts && tsx scripts/fetchSmartTrafficEnforcementEquipment.ts && tsx scripts/fetchVehicleTowingTopRoadSections.ts && tsx scripts/fetchPoliceCctvInstallationLocations.ts && tsx scripts/fetchFireDepartmentDonationInKindRecords.ts && tsx scripts/fetchManagedHikingTrails.ts && tsx scripts/fetchFireRescueDifficultAreas.ts && tsx scripts/fetchFireAccessRouteRegistry.ts && tsx scripts/fetchStreetRandomSnatchIncidents.ts && tsx scripts/fetchHistoricalFloodingRecords.ts && tsx scripts/fetchTobaccoControlInspectionResults.ts && tsx scripts/fetchDomesticViolenceReportStatistics.ts",
@@ -80,7 +80,9 @@
     "data:verify:fire-rescue-access-policy": "tsx scripts/verifyFireRescueAccessPolicy.ts",
     "data:fetch:dashboard-update": "node scripts/fetchDashboardAdditions.mjs",
     "data:convert:dashboard-additions": "tsx scripts/convertDashboardAdditions.ts",
-    "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts"
+    "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts",
+    "check:architecture": "node scripts/checkArchitecture.mjs",
+    "check:budgets": "node scripts/checkBudgets.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
@@ -99,5 +101,8 @@
     "typescript": "~5.8.3",
     "vite": "^8.3.5",
     "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": "22.23.5"
   }
 }
