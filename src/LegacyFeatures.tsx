@@ -963,6 +963,7 @@ export function SafetyMap({
   const [cctvCity, setCctvCity] = useState('all');
   const [cctvCoordinateStatus, setCctvCoordinateStatus] = useState<CoordinateStatus | 'all'>('valid');
   const [fireHydrants, setFireHydrants] = useState<FireHydrant[] | null>(null);
+  const [hydrantError, setHydrantError] = useState(false);
   const [showBurglaries, setShowBurglaries] = useState(false);
   const [showDengue, setShowDengue] = useState(false);
   const [riversidePark, setRiversidePark] = useState('all');
@@ -1348,7 +1349,11 @@ export function SafetyMap({
   );
 
   async function ensureFireHydrants() {
-    if (!fireHydrants) setFireHydrants(await loadFireHydrants());
+    if (!fireHydrants) {
+      setHydrantError(false);
+      try { setFireHydrants(await loadFireHydrants()); }
+      catch { setHydrantError(true); }
+    }
   }
 
   function showOnlyDenseLayer(layer: DenseLayer) {
@@ -2003,6 +2008,7 @@ export function SafetyMap({
           </select>
         </label>
         {geoMessage && <p className="notice">{geoMessage}</p>}
+        {hydrantError && <p role="alert">{language === 'zh' ? '消防栓資料暫時無法載入' : 'Hydrant dataset temporarily unavailable'} <button type="button" onClick={() => void ensureFireHydrants()}>{language === 'zh' ? '重試' : 'Retry'}</button></p>}
         <p className="notice">{t.aedEmergencyNotice}</p>
         <p className="notice">{t.emergencyShelterNoCoordinateNotice}</p>
         <h2>{t.emergencyShelterDirectory}</h2>

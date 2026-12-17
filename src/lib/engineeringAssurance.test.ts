@@ -1,3 +1,4 @@
+import { localDiagnostics, recordOperation } from './operationTrace';
 import { describe, it, expect } from 'vitest';
 import { readFileSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,6 +12,11 @@ import { parseCapacity } from './safetyData';
 import { runScenario, DEFAULT_ELIGIBILITY, exportScenario } from './bridgePolicyScenarios';
 import type { PolicySnapshot } from '../types/bridgePolicy';
 describe('engineering contracts',()=>{
+  it('records bounded local operation outcomes without request data',()=>{
+    const prior=localDiagnostics().find(x=>x.kind==='offline-registration')?.completed??0;
+    recordOperation('offline-registration','completed');
+    expect(localDiagnostics().find(x=>x.kind==='offline-registration')).toEqual({kind:'offline-registration',completed:prior+1,unavailable:0});
+  });
   it('validates all retained repository fields without fetching live sources',()=>{
     const roots = new Map<string, unknown>();
     for(const [key, spec] of Object.entries(datasetSpecs)) {

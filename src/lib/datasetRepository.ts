@@ -1,3 +1,4 @@
+import { recordOperation } from './operationTrace';
 import { assertDatasetFields } from './datasetContracts';
 import type { SafetyDataBundle } from '../types';
 
@@ -245,7 +246,8 @@ export function createDatasetRepository(fetcher: typeof fetch = fetch, base = `$
   function load(path: string) {
     const existing = pending.get(path);
     if (existing) return existing;
-    const request = fetcher(base + path, {signal: AbortSignal.timeout(30_000)}).then(response => boundedJson(response)).catch(error => {
+    const request = fetcher(base + path, {signal: AbortSignal.timeout(30_000)}).then(response => boundedJson(response)).then(value => { recordOperation('dataset-load','completed'); return value; }).catch(error => {
+      recordOperation('dataset-load','unavailable');
       pending.delete(path);
       throw error;
     });
@@ -260,8 +262,10 @@ export function createDatasetRepository(fetcher: typeof fetch = fetch, base = `$
         const value = spec.member ? (isObject(root) ? root[spec.member] : undefined) : root;
         validateDatasetShape(value, spec.kind);
         assertDatasetFields(key, value);
+        recordOperation('dataset-validation','completed');
         return [key, value] as const;
       } catch (error) {
+        recordOperation('dataset-validation','unavailable');
         pending.delete(spec.path);
         throw error;
       }

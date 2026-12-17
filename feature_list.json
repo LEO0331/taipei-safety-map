@@ -12,7 +12,9 @@
       "id": "feat-002",
       "name": "Traffic Violation Appeal Trends",
       "description": "Customer-facing, locally cached Top-5 traffic-violation appeal-clause analytics module.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "35 official records converted; npm run build and npm test passed on 2026-08-12."
     },
@@ -20,7 +22,9 @@
       "id": "feat-003",
       "name": "Verification coverage",
       "description": "Maintain build, tests, and data-contract verification for changed modules.",
-      "dependencies": ["feat-002"],
+      "dependencies": [
+        "feat-002"
+      ],
       "status": "in-progress",
       "evidence": "2026-11-03 closure corrections: 14 files / 148 tests, production build and npm audit 0. Actual worker activation removes own legacy caches while preserving sibling applications; exact nine-package runtime notices plus project/adaptation MIT text are discoverable and readable online/offline. 45 Explorer destinations checked in both languages; data/policy/dependency versions unchanged. See docs/closure-cache-and-notices-2026-11-03.md."
     },
@@ -28,7 +32,9 @@
       "id": "feat-004",
       "name": "Dataset documentation",
       "description": "Keep README source attribution, conversion notes, limitations, and update dates aligned with local data.",
-      "dependencies": ["feat-003"],
+      "dependencies": [
+        "feat-003"
+      ],
       "status": "done",
       "evidence": "README updated for the traffic-violation appeal Top-5 dataset."
     },
@@ -36,7 +42,9 @@
       "id": "feat-005",
       "name": "Working-tree handoff",
       "description": "Review, stage, and commit the verified current changes when authorized.",
-      "dependencies": ["feat-004"],
+      "dependencies": [
+        "feat-004"
+      ],
       "status": "done",
       "evidence": "2026-11-02: original working tree verified clean; prior audit correction merged in PR #11 at 8ae4b050355de3fdba6576de6c8275a5d621edf3. Follow-up changes isolated on codex/reduce-safety-initial-bundle."
     },
@@ -44,7 +52,9 @@
       "id": "feat-006",
       "name": "Kindergarten child-transport vehicle registry",
       "description": "Historical Academic Year 109, Semester 1 directory and fleet-analysis module using locally generated official data.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Official CSV converted to 262 static records; npm run build and npm test (35 tests) passed on 2026-08-13."
     },
@@ -52,7 +62,9 @@
       "id": "feat-007",
       "name": "Soil and water conservation violation cases",
       "description": "Historical enforcement and land-safety analytics module using locally generated official administrative data.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Official CSV converted to 1,994 static records; npm run build and npm test (35 tests) passed on 2026-08-13."
     },
@@ -60,7 +72,9 @@
       "id": "feat-008",
       "name": "Tobacco and alcohol business inspections",
       "description": "Monthly aggregate inspection-activity analytics using locally generated Taipei Department of Finance data.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Official CSV converted to 79 static records; npm run build and npm test (35 tests) passed on 2026-08-13."
     },
@@ -68,7 +82,9 @@
       "id": "feat-009",
       "name": "Business hygiene violation cases",
       "description": "Historical public-health enforcement dashboard using locally generated official administrative data.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Official CSV converted to 47 static records; npm run build and npm test (35 tests) passed on 2026-08-14."
     },
@@ -76,7 +92,9 @@
       "id": "feat-010",
       "name": "Medical safety and welfare customer views",
       "description": "Local-static customer dashboards and directories for recently integrated medical and welfare datasets.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Navigation, local data conversion, PWA cache coverage, and district-level approximation fallback verified for demo release; npm run build and npm test (35 tests) passed on 2026-08-17."
     },
@@ -84,7 +102,9 @@
       "id": "feat-011",
       "name": "Bridge inspection and maintenance transparency",
       "description": "Local-static analytical dashboard for Taipei bridge inspection and maintenance records, with no inferred geography.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "416 official records converted into 415 unique bridges; npm run data:convert:bridge-inspection-maintenance, npm run build, and npm test (35 tests) passed on 2026-08-28."
     },
@@ -92,7 +112,9 @@
       "id": "feat-012",
       "name": "Dashboard interaction and bilingual consistency",
       "description": "Keep major navigation, module translations, filter-driven summaries, and directory layouts consistent across the customer dashboard.",
-      "dependencies": ["feat-001"],
+      "dependencies": [
+        "feat-001"
+      ],
       "status": "done",
       "evidence": "Major categories route to their first child; unused Infrastructure navigation removed; filter-driven cards/charts/tables now share the active record set across maps, traffic, fire, flooding, theft, donations, closures, and domestic-violence views; named modules render bilingual labels; Traffic Appeal and Kindergarten table/quality tabs use readable localized field labels. Production refresh was browser-verified. npm run build and npm test (35 tests) passed on 2026-08-28."
     },
@@ -135,6 +157,152 @@
       ],
       "status": "done",
       "evidence": "2026-12-03: 36 hospital rows; two complementary fire tables (120 published rows each, 862 fires counted once); one October air observation; 263 October dengue surveys; 128 suspension decisions through 2026-10-24. init.sh passes (17 files / 180 tests); 34 real Edge checks including bilingual/mobile/filter/retry and real offline install/unvisited modules/reload. All 14 JSON outputs reproduce exactly; unrelated summary/source metadata unchanged. See docs/dashboard-update-2026-12.md."
+    }
+  ],
+  "engineeringBacklog": [
+    {
+      "id": "TSM-01",
+      "name": "Required CI gates",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-02",
+      "name": "Runtime schemas",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-03",
+      "name": "Lazy loading",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-04",
+      "name": "Offline activation",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-05",
+      "name": "Source admission",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-06",
+      "name": "Publication allowlist",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-07",
+      "name": "App shell extraction",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-08",
+      "name": "Converter modules",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-09",
+      "name": "Refinement types",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-10",
+      "name": "Lint and formatting",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-11",
+      "name": "Architecture",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-12",
+      "name": "Browser/accessibility",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-13",
+      "name": "Reproducibility",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-14",
+      "name": "CSV contracts",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-15",
+      "name": "Performance budgets",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-16",
+      "name": "Generated properties",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-17",
+      "name": "Visual goldens",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-18",
+      "name": "Differential tests",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-19",
+      "name": "Codemod/cleanup",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-20",
+      "name": "Mutation tests",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-21",
+      "name": "Fault simulation",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-22",
+      "name": "Observability",
+      "status": "partial",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-23",
+      "name": "Formal verification",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
+    },
+    {
+      "id": "TSM-24",
+      "name": "Agent governance",
+      "status": "candidate",
+      "evidence": "See docs/engineering-readiness.md; final head acceptance required"
     }
   ]
 }

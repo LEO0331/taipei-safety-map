@@ -178,3 +178,12 @@ The PWA cache version was bumped to v13 for the two new appeal JSON files. Do no
 - Verification: final Git Bash ./init.sh passes (17 files / 180 tests); 34 production Edge checks cover bilingual navigation, filters, raw fields, retry, mobile no-overflow, lazy loading, real offline install/unvisited modules and full offline reload. Fourteen generated JSON files reproduce byte-for-byte; unrelated combined-summary fields and source entries verified against HEAD. Evidence and five screenshots: docs/evidence/dashboard-update-2026-12/.
 - Delivery branch: codex/december-safety-datasets. Only this request’s changes are staged; pre-existing local CCTV-loading and audit-artifact edits are preserved outside the commit. Main-chunk size warning remains. Browser scope: headless Edge, external map tiles blocked; real devices/screen readers not tested.
 - Restart: npm run data:fetch:dashboard-update (offline hashes), npm run data:convert:dashboard-update, then ./init.sh. Explicit fetch --refresh stages a separate pending edition for review, preserving the released sources. No dependency or policy-method changes.
+
+## 2026-12-17 engineering readiness (draft PR #16)
+- ae05ef5: shell extraction, typed panel projections/retry.
+- 50b6911: quality/deployment gate, 127-path allowlist, cache release identity and atomic install guard; audit exposed critical Vite advisory.
+- 18ace65: imported Dependabot Vite 8.4.4 lock, canonical CSV and atomic writes; audit 0, 184 tests passed; TypeScript detected CSV callback signature incompatibility corrected in 3ec4ce5.
+- 3ec4ce5 quality run 49948269290 passed: 189 tests / 19 files, audit 0, 127 approved assets, 60 modules/142 static edges, 739434-byte entry. Both policy reproduction checks passed. No source/data modifications.
+- 681dc3c: CI-resolved pinned Playwright/ESLint/Prettier/axe lock (resolver run 49948420990); full quality 49948630477 and policy checks passed.
+- a5b608d: expanded quality 49948899202 verification and formal jobs passed (189 tests, three targeted mutants killed, TLC 1675 generated/349 distinct states, no invariant error, SMT unsat); browser pending and formatting advisory.
+- Follow-up: local bounded counters, hydrant retry, bounded bridge pointer/snapshot reads, cache policy pointer after hash verification, updated governance. Final head requires independent verification. Golden baselines must be reviewed, not autoaccepted. See docs/engineering-readiness.md.

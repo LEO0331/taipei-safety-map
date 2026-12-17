@@ -74,3 +74,11 @@ If you encounter:
 - **Unclear requirements**: Check product/requirements docs if present, otherwise ask user
 - **Repeated test failures**: Update progress, flag for human review
 - **Scope ambiguity**: Re-read `feature_list.json` for definition of done
+
+## Engineering assurance additions
+- Read docs/engineering-readiness.md and engineeringBacklog in feature_list.json. Do not claim completion before final-head evidence.
+- Never auto-promote new source editions or turn unknown into zero, ambiguous into verified, or administrative review into infrastructure safety ranking.
+- All new publication paths require explicit allowlist review. Preserve retained official provenance, source hashes and limitations. Do not broaden detailed demographic/geographic exposure.
+- Use bounded loaders, independent panel errors, canonical CSV helpers and atomic per-file writes. Do not suppress evidence-integrity failures.
+- Run npm ci, npm run lint, npm test, npm run test:mutation, npm run build, npm run check:architecture, npm run check:budgets and npm run test:browser on the pinned toolchain. Review formal CI. Never regenerate golden baselines merely to pass CI.
+- No merge, deployment, source refresh or ruleset changes without explicit owner authorization.

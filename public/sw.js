@@ -138,10 +138,52 @@ self.addEventListener('fetch', (event) => {
   // Policy payloads are acquired only on module entry, never during install.
   if (url.origin === self.location.origin && (url.pathname.includes('/data/bridge-policy/') || url.pathname.includes('/data/fire-rescue-access-policy/'))) {
     if (url.pathname.endsWith('/current.json')) {
-      event.respondWith(fetch(event.request, { cache: 'no-cache' }).then(async (response) => {
-        if (response.ok) { const cache = await caches.open(CACHE_NAME); await cache.put(event.request, response.clone()); }
-        return response;
-      }).catch(() => matchCurrent(event.request)));
+      event.respondWith((async () => {
+        const cache = await caches.open(CACHE_NAME);
+        try {
+          const response = await fetch(event.request, {cache:'no-cache'});
+          if (!response.ok) throw Error('Policy pointer unavailable');
+          const pointerBytes = await response.clone().arrayBuffer();
+          if (pointerBytes.byteLength > 4096) throw Error('Policy pointer oversized');
+          const pointer = JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(pointerBytes));
+          const prefix = url.pathname.includes('/bridge-policy/') ? 'bridge-policy' : 'fire-rescue-access-policy';
+          if (!pointer || typeof pointer.filename !== 'string' || !new RegExp('^'+prefix+'-v1-[a-f0-9]{64}\\.json
+    } else if (/\/(?:bridge-policy|fire-rescue-access-policy)-v1-[a-f0-9]{64}\.json$/.test(url.pathname)) {
+      event.respondWith(matchCurrent(event.request).then(cached => cached || fetch(event.request)));
+    }
+    return;
+  }
+  // A notice-file navigation must keep its own offline response, not the app shell.
+  if (url.href === cacheUrl('THIRD_PARTY_NOTICES.txt')) {
+    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
+    return;
+  }
+  if (event.request.mode === 'navigate') {
+    if (url.origin === self.location.origin && url.pathname === new URL(self.registration.scope).pathname) {
+      event.respondWith(matchCurrent(cacheUrl('')).then(cached => cached || fetch(event.request)));
+    }
+    return;
+  }
+  if (url.origin === self.location.origin && url.href.startsWith(self.registration.scope)) {
+    event.respondWith(matchCurrent(event.request).then((cached) => cached || fetch(event.request)));
+  }
+});
+).test(pointer.filename) || pointer.filename !== pointer.snapshotId+'.json' || !/^[a-f0-9]{64}$/.test(pointer.sha256)) throw Error('Invalid policy pointer');
+          const snapshotUrl = new URL(pointer.filename, url).href;
+          const snapshot = await cache.match(snapshotUrl) || await fetch(snapshotUrl);
+          if (!snapshot.ok) throw Error('Policy snapshot unavailable');
+          const bytes = await snapshot.clone().arrayBuffer();
+          if (bytes.byteLength > 5000000 || (pointer.bytes !== undefined && pointer.bytes !== bytes.byteLength)) throw Error('Invalid policy size');
+          const digest = [...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
+          if (digest !== pointer.sha256) throw Error('Policy integrity mismatch');
+          await cache.put(snapshotUrl,snapshot);
+          // Commit the pointer only once its referenced bytes are available.
+          await cache.put(event.request,response.clone());
+          return response;
+        } catch {
+          return await cache.match(event.request) || new Response('Policy unavailable',{status:503});
+        }
+      })());
     } else if (/\/(?:bridge-policy|fire-rescue-access-policy)-v1-[a-f0-9]{64}\.json$/.test(url.pathname)) {
       event.respondWith(matchCurrent(event.request).then(cached => cached || fetch(event.request).then(async (response) => {
         if (response.ok) { const cache = await caches.open(CACHE_NAME); await cache.put(event.request, response.clone()); }
