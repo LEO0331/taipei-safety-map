@@ -15,8 +15,13 @@ concurrency:
 jobs:
   quality:
     uses: ./.github/workflows/quality.yml
+  bridge:
+    uses: ./.github/workflows/bridge-policy.yml
+  fire-rescue:
+    uses: ./.github/workflows/fire-rescue-access-policy.yml
   build:
-    needs: quality
+    if: github.ref == 'refs/heads/main'
+    needs: [quality, bridge, fire-rescue]
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout
@@ -40,11 +45,12 @@ jobs:
         run: npm run build
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: dist
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: read
       pages: write
@@ -57,4 +63,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
