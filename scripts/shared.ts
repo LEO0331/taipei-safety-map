@@ -1,6 +1,9 @@
 import { createHash } from 'node:crypto';
+import { decodeCsvBuffer, parseCsv } from './sourceCsv.ts';
+export { decodeCsvBuffer, parseCsv } from './sourceCsv.ts';
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
+import { atomicWrite } from './atomicWrite.ts';
 import {
   buildDistrictSafetySummary,
   buildDengueDistrictSummaries,
@@ -105,8 +108,6 @@ export const FIRE_HYDRANT_BOUNDS = {
   minLat: 24.85,
   maxLat: 25.25,
 };
-const utf8Decoder = new TextDecoder('utf-8', { fatal: false });
-const big5Decoder = new TextDecoder('big5', { fatal: false });
 
 export const sources = {
   shelters: {
@@ -140,62 +141,9 @@ export async function readCsv(path: string): Promise<Record<string, string>[]> {
     );
 }
 
-export function decodeCsvBuffer(buffer: Uint8Array): string {
-  const utf8Text = utf8Decoder.decode(buffer).replace(/^\uFEFF/, '');
-  if (!utf8Text.includes('\uFFFD')) return utf8Text;
-  return big5Decoder.decode(buffer).replace(/^\uFEFF/, '');
-}
-
-export function parseCsv(csv: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let value = '';
-  let quoted = false;
-
-  for (let index = 0; index < csv.length; index += 1) {
-    const char = csv[index];
-    const next = csv[index + 1];
-
-    if (char === '"' && quoted && next === '"') {
-      value += '"';
-      index += 1;
-      continue;
-    }
-
-    if (char === '"') {
-      quoted = !quoted;
-      continue;
-    }
-
-    if (char === ',' && !quoted) {
-      row.push(value);
-      value = '';
-      continue;
-    }
-
-    if ((char === '\n' || char === '\r') && !quoted) {
-      if (char === '\r' && next === '\n') index += 1;
-      row.push(value);
-      rows.push(row);
-      row = [];
-      value = '';
-      continue;
-    }
-
-    value += char;
-  }
-
-  if (value || row.length) {
-    row.push(value);
-    rows.push(row);
-  }
-
-  return rows;
-}
-
 export async function writeJson(path: string, value: unknown): Promise<void> {
   await mkdir(dirname(path), { recursive: true });
-  await writeFile(path, `${JSON.stringify(value, null, 2)}\n`);
+  await atomicWrite(path, `${JSON.stringify(value, null, 2)}\n`);
 }
 
 export async function downloadCsv(url: string | undefined, path: string, force: boolean): Promise<void> {

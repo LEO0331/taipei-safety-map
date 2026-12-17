@@ -118,3 +118,6 @@ Draft PR: https://github.com/LEO0331/taipei-safety-map/pull/10 — `feat: integr
 - Dedicated audit branch corrects the reproduced same-name bridge history mismatch using the existing name/district/authority identity.
 - Required test/build and production desktop/mobile regression checks passed; source and generated data unchanged.
 - Existing chunk-size warning is deferred. See progress.md and the external consolidated audit evidence.
+
+## TSM engineering assurance — PR #16
+Current branch engineering/taipei-safety-readiness, draft, no merge/deploy. See docs/engineering-readiness.md, feature_list.json engineeringBacklog, and progress.md. Prior quality and retained policy checks passed; advanced mutation/formal checks passed at a5b608d; browser baseline and final head verification pending. Do not promote live sources. Main ruleset not configured. Detailed domestic-violence output excluded from dist only; existing public repo history unchanged. Continue with reviewed golden images and unresolved scope, not a blanket completion claim.

@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
-import { parseCsv } from './shared.ts';
+import { strictCsv } from './sourceCsv.ts';
 
 export type RefreshSource = {
   key: string; datasetId: string; resourceId: string; title: string; resourceTitle: string;
@@ -19,24 +19,7 @@ export async function retainedRefreshSource(key: string): Promise<RefreshSource>
 /** Reject structural drift before a converter can silently truncate or rename official fields. */
 export function strictRefreshRows(bytes: Uint8Array, encoding: string, expected: readonly string[]): Record<string, string>[] {
   const text = new TextDecoder(encoding, { fatal: true }).decode(bytes).replace(/^\uFEFF/, '');
-  let state: 'start' | 'plain' | 'quoted' | 'closed' = 'start';
-  for (let index = 0; index < text.length; index++) {
-    const char = text[index];
-    if (state === 'quoted') {
-      if (char === '"' && text[index + 1] === '"') index++;
-      else if (char === '"') state = 'closed';
-    } else if (char === ',' || char === '\r' || char === '\n') state = 'start';
-    else if (char === '"') {
-      if (state !== 'start') throw new Error('Invalid CSV quote placement');
-      state = 'quoted';
-    } else {
-      if (state === 'closed') throw new Error('Invalid CSV quoted suffix');
-      state = 'plain';
-    }
-  }
-  if (state === 'quoted') throw new Error('Unclosed CSV quoted field');
-  const [header, ...rows] = parseCsv(text);
-  if (!header || JSON.stringify(header) !== JSON.stringify(expected)) throw new Error('Official source schema changed');
+  const [header, ...rows] = strictCsv(text, expected);
   return rows.filter(row => row.some(value => value.trim())).map((values, index) => {
     if (values.length !== header.length) throw new Error(`CSV width mismatch at data row ${index + 1}`);
     return Object.fromEntries(header.map((field, column) => [field, values[column]]));

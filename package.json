@@ -5,11 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node scripts/buildThirdPartyNotices.mjs && node scripts/buildOfflineAssets.mjs",
+    "build": "tsc -b && vite build && node scripts/preparePublication.mjs && node scripts/buildThirdPartyNotices.mjs && node scripts/buildOfflineAssets.mjs",
     "preview": "vite preview",
     "test": "vitest run",
     "fetch:data": "tsx scripts/fetchSafetyData.ts && tsx scripts/fetchAedLocations.ts && tsx scripts/fetchDengueVectorDensity.ts && tsx scripts/fetchEvacuationGates.ts && tsx scripts/fetchMedicalFacilities.ts && tsx scripts/fetchFireHydrants.ts && tsx scripts/fetchEmergencyShelters.ts && tsx scripts/fetchTrafficCctvFacilities.ts && tsx scripts/fetchSmartTrafficEnforcementEquipment.ts && tsx scripts/fetchVehicleTowingTopRoadSections.ts && tsx scripts/fetchPoliceCctvInstallationLocations.ts && tsx scripts/fetchFireDepartmentDonationInKindRecords.ts && tsx scripts/fetchManagedHikingTrails.ts && tsx scripts/fetchFireRescueDifficultAreas.ts && tsx scripts/fetchFireAccessRouteRegistry.ts && tsx scripts/fetchStreetRandomSnatchIncidents.ts && tsx scripts/fetchHistoricalFloodingRecords.ts && tsx scripts/fetchTobaccoControlInspectionResults.ts && tsx scripts/fetchDomesticViolenceReportStatistics.ts",
-    "convert:data": "tsx scripts/convertShelters.ts && tsx scripts/convertResidentialBurglaries.ts && tsx scripts/convertBicycleTheftRecords.ts && tsx scripts/convertMotorcycleTheftRecords.ts && tsx scripts/convertStreetRandomSnatchIncidents.ts && tsx scripts/convertPoliceCctvInstallationLocations.ts && tsx scripts/convertFireDepartmentDonationInKindRecords.ts && tsx scripts/convertManagedHikingTrails.ts && tsx scripts/convertFireRescueDifficultAreas.ts && tsx scripts/convertFireAccessRouteRegistry.ts && tsx scripts/convertAedLocations.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertEvacuationGates.ts && tsx scripts/convertMedicalFacilities.ts && tsx scripts/convertFireHydrants.ts && tsx scripts/convertEmergencyShelters.ts && tsx scripts/convertTrafficCctvFacilities.ts && tsx scripts/convertSmartTrafficEnforcementEquipment.ts && tsx scripts/convertVehicleTowingTopRoadSections.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/convertHistoricalFloodingRecords.ts && tsx scripts/buildSafetySummaries.ts && tsx scripts/convertVehicleTowingTopRoadSections.ts && tsx scripts/buildFireAccessRouteRegistrySummary.ts && tsx scripts/convertTobaccoControlInspectionResults.ts && tsx scripts/buildTobaccoControlInspectionSummary.ts && tsx scripts/convertDomesticViolenceReportStatistics.ts && tsx scripts/buildDomesticViolenceReportSummary.ts",
+    "convert:data": "tsx scripts/convertShelters.ts && tsx scripts/convertResidentialBurglaries.ts && tsx scripts/convertBicycleTheftRecords.ts && tsx scripts/convertMotorcycleTheftRecords.ts && tsx scripts/convertStreetRandomSnatchIncidents.ts && tsx scripts/convertPoliceCctvInstallationLocations.ts && tsx scripts/convertFireDepartmentDonationInKindRecords.ts && tsx scripts/convertManagedHikingTrails.ts && tsx scripts/convertFireRescueDifficultAreas.ts && tsx scripts/convertFireAccessRouteRegistry.ts && tsx scripts/convertAedLocations.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertEvacuationGates.ts && tsx scripts/convertMedicalFacilities.ts && tsx scripts/convertFireHydrants.ts && tsx scripts/convertEmergencyShelters.ts && tsx scripts/convertTrafficCctvFacilities.ts && tsx scripts/convertSmartTrafficEnforcementEquipment.ts && tsx scripts/convertVehicleTowingTopRoadSections.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/convertHistoricalFloodingRecords.ts && tsx scripts/buildSafetySummaries.ts && tsx scripts/buildFireAccessRouteRegistrySummary.ts && tsx scripts/convertTobaccoControlInspectionResults.ts && tsx scripts/buildTobaccoControlInspectionSummary.ts && tsx scripts/convertDomesticViolenceReportStatistics.ts && tsx scripts/buildDomesticViolenceReportSummary.ts",
     "data:convert:aed": "tsx scripts/convertAedLocations.ts",
     "data:convert:dengue": "tsx scripts/convertDengueVectorDensity.ts && tsx scripts/refreshDashboardSummaries.ts",
     "data:fetch:aed": "tsx scripts/fetchAedLocations.ts",
@@ -80,7 +80,15 @@
     "data:verify:fire-rescue-access-policy": "tsx scripts/verifyFireRescueAccessPolicy.ts",
     "data:fetch:dashboard-update": "node scripts/fetchDashboardAdditions.mjs",
     "data:convert:dashboard-additions": "tsx scripts/convertDashboardAdditions.ts",
-    "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts"
+    "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts",
+    "check:architecture": "node scripts/checkArchitecture.mjs",
+    "check:budgets": "node scripts/checkBudgets.mjs",
+    "lint": "eslint src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "format:check": "prettier --check src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "format": "prettier --write src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "test:browser": "node scripts/browserAssurance.mjs",
+    "test:mutation": "node scripts/mutationSmoke.mjs",
+    "check:codemod": "node scripts/codemodCsvImports.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
@@ -94,10 +102,19 @@
     "@types/node": "^24.0.0",
     "@types/react": "^19.1.8",
     "@types/react-dom": "^19.1.6",
+    "@typescript-eslint/parser": "8.48.1",
     "@vitejs/plugin-react": "^6.0.2",
+    "axe-core": "4.11.1",
+    "eslint": "9.39.1",
+    "eslint-plugin-react-hooks": "7.0.1",
+    "playwright": "1.58.2",
+    "prettier": "3.7.4",
     "tsx": "^4.20.3",
     "typescript": "~5.8.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": "22.23.5"
   }
 }
