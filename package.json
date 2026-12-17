@@ -82,7 +82,13 @@
     "data:convert:dashboard-additions": "tsx scripts/convertDashboardAdditions.ts",
     "data:convert:dashboard-update": "tsx scripts/convertDashboardAdditions.ts && tsx scripts/convertDengueVectorDensity.ts && tsx scripts/convertNaturalDisasterSuspensions.ts && tsx scripts/refreshDashboardSummaries.ts",
     "check:architecture": "node scripts/checkArchitecture.mjs",
-    "check:budgets": "node scripts/checkBudgets.mjs"
+    "check:budgets": "node scripts/checkBudgets.mjs",
+    "lint": "eslint src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "format:check": "prettier --check src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "format": "prettier --write src/DatasetPanel.tsx src/lib/datasetContracts.ts src/lib/datasetRepository.ts src/lib/csv.ts scripts/sourceCsv.ts scripts/atomicWrite.ts",
+    "test:browser": "node scripts/browserAssurance.mjs",
+    "test:mutation": "node scripts/mutationSmoke.mjs",
+    "check:codemod": "node scripts/codemodCsvImports.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
